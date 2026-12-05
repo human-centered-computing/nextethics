@@ -1,9 +1,9 @@
 # Next Ethics
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Durum:** Önerilen NextLife modülü; yalnızca dokümantasyon. Modülün ve menünün adı **Next Ethics**.
+Next Ethics, NextCouncil insan kurulunun kararlarının görüldüğü, sürümlü kurallara dönüştürüldüğü ve uygulanmasının kontrol edildiği alandır. Karar yetkisi NextCouncil insan kurulunda kalır. Mevcut arayüz salt okunur pilottur: canlı kurul karar bağlantısı, uydurulmuş karar veya otomatik onay yoktur. NextAI teknik gözlemleri kurul kararlarından ayrı gösterilir.
 
-Kişisel veri paylaşım talepleri ve diğer etik konular için insan incelemesi, yetkili onay ve takip alanı. NextData ile NextReport yalnızca onaylanan kapsamı uygular. Etik tartışmalar NextAgora’da sürer.
+[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
 
-[NextRoadmap analiz taslağı](https://github.com/human-centered-computing/nextroadmap/pull/59)
+[NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)

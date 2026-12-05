@@ -1,11 +1,9 @@
 # Next Ethics
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Status:** proposed NextLife module; documentation only. The product and menu display name is **Next Ethics**.
+Next Ethics is the workspace where NextCouncil human decisions are displayed, translated into versioned rules and checked for implementation. Human decision authority remains in NextCouncil. The current interface is a read-only pilot: no live Council decision connector, no fabricated decisions and no automatic approval. Technical NextAI observations are explicitly separate from Council decisions.
 
-Next Ethics is the workspace for human review and authorization of personal-data sharing and other ethics cases. It records purpose, affected groups, proposed safeguards, conflicts, authorized decisions and follow-up. NextData and NextReport enforce only the approved data scope. The workflow can reuse NextApproval primitives; authorized people remain the decision-makers. NextAgora hosts continuing ethical debate, starting with Data Ethics.
+[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
 
-[NextRoadmap analysis (draft)](https://github.com/human-centered-computing/nextroadmap/pull/59) · [NextAgora discussion (draft)](https://github.com/human-centered-computing/nextagora/pull/1)
-
-[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework)
+[NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)

@@ -1,9 +1,9 @@
 # Next Ethics
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-**Status:** vorgeschlagenes NextLife-Modul; nur Dokumentation. Modul und Menü heißen **Next Ethics**.
+Next Ethics zeigt menschliche NextCouncil-Beschlüsse, überführt sie in versionierte Regeln und prüft ihre Umsetzung. Die Entscheidungsbefugnis bleibt beim menschlichen Rat in NextCouncil. Die Oberfläche ist ein schreibgeschützter Pilot ohne aktive Ratsanbindung, erfundene Beschlüsse oder automatische Freigabe. Technische NextAI-Beobachtungen werden getrennt ausgewiesen.
 
-Arbeitsbereich für menschliche Prüfung, befugte Genehmigung und Nachverfolgung bei der Weitergabe personenbezogener Daten und anderen ethischen Fragen. NextData und NextReport halten den genehmigten Umfang ein. Offene Diskussionen finden in NextAgora statt.
+[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
 
-[Analyseentwurf in NextRoadmap](https://github.com/human-centered-computing/nextroadmap/pull/59)
+[NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)
