@@ -1,5 +1,7 @@
 # Next Ethics
 
+![Next Ethics: Kuralları ve önlemleri belgeler](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 Next Ethics, NextCouncil insan kurulunun kararlarının görüldüğü, sürümlü kurallara dönüştürüldüğü ve uygulanmasının kontrol edildiği alandır. Karar yetkisi NextCouncil insan kurulunda kalır. Mevcut arayüz salt okunur pilottur: canlı kurul karar bağlantısı, uydurulmuş karar veya otomatik onay yoktur. NextAI teknik gözlemleri kurul kararlarından ayrı gösterilir.
@@ -7,3 +9,7 @@ Next Ethics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml
 [Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
 
 [NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)
+
+## NextLife içindeki konumu
+
+![Next Ethics: Kuralları ve önlemleri belgeler. Kabul edilen önlemler.](assets/module-relationships.tr.svg)
