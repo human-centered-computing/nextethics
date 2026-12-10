@@ -1,10 +1,12 @@
-# Next Ethics
+# NextEthics
 
-![Next Ethics: Documents rules and safeguards](assets/module-cover.webp)
+**NextLife module.**
+
+![NextEthics: Documents rules and safeguards](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
-Next Ethics is the workspace where NextCouncil human decisions are displayed, translated into versioned rules and checked for implementation. Human decision authority remains in NextCouncil. The current interface is a read-only pilot: no live Council decision connector, no fabricated decisions and no automatic approval. Technical NextAI observations are explicitly separate from Council decisions.
+NextEthics is the workspace where NextCouncil human decisions are displayed, translated into versioned rules and checked for implementation. Human decision authority remains in NextCouncil. The current interface is a read-only pilot: no live Council decision connector, no fabricated decisions and no automatic approval. Technical NextAI observations are explicitly separate from Council decisions.
 
 [Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
 
@@ -12,4 +14,4 @@ Next Ethics is the workspace where NextCouncil human decisions are displayed, tr
 
 ## Place in NextLife
 
-![Next Ethics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
+![NextEthics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
