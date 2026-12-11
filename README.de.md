@@ -32,3 +32,5 @@ NextEthics zeigt menschliche NextCouncil-Beschlüsse, überführt sie in version
 ## Rolle in NextLife
 
 ![NextEthics: Dokumentiert Regeln und Schutzmaßnahmen. Vereinbarte Schutzmaßnahmen.](assets/module-relationships.de.svg)
+
+- [NextArticle-Ethik](NextArticle/README.de.md)

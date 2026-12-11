@@ -32,3 +32,5 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 ## Place in NextLife
 
 ![NextEthics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
+
+- [NextArticle ethics](NextArticle/README.md)
