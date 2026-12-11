@@ -32,3 +32,5 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 ## NextLife içindeki konumu
 
 ![NextEthics: Kuralları ve önlemleri belgeler. Kabul edilen önlemler.](assets/module-relationships.tr.svg)
+
+- [NextArticle etik kuralları](NextArticle/README.tr.md)
