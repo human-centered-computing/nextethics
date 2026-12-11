@@ -34,3 +34,5 @@ NextEthics zeigt menschliche NextCouncil-Beschlüsse, überführt sie in version
 ![NextEthics: Dokumentiert Regeln und Schutzmaßnahmen. Vereinbarte Schutzmaßnahmen.](assets/module-relationships.de.svg)
 
 - [NextArticle-Ethik](NextArticle/README.de.md)
+
+- [Ethikregeln für KI-Unterstützung](AI-ASSISTANCE.de.md)
