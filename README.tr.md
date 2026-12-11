@@ -34,3 +34,5 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 ![NextEthics: Kuralları ve önlemleri belgeler. Kabul edilen önlemler.](assets/module-relationships.tr.svg)
 
 - [NextArticle etik kuralları](NextArticle/README.tr.md)
+
+- [Yapay zekâ desteğinin etik kuralları](AI-ASSISTANCE.tr.md)

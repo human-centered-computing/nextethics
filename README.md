@@ -34,3 +34,5 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 ![NextEthics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
 
 - [NextArticle ethics](NextArticle/README.md)
+
+- [AI assistance rules](AI-ASSISTANCE.md)
