@@ -6,7 +6,7 @@
 
 1. Compare the pull request against the current target branch. Check whether the change is still needed, superseded, duplicated, or conflicting.
 2. Inspect the exact proposed revision. Run the required checks and relevant functional tests. State what passed, what remains unverified, and whether merging could deploy or change access, private data, or published artifacts.
-3. If the change should merge, show the responsible human the proposal and obtain explicit approval for that repository, target branch, and revision before merging. New substantive commits require fresh approval and relevant checks. Respect branch protection and the organization’s authorized roles.
+3. If the change should merge, show the responsible human the proposal and obtain explicit approval for that repository, target branch, and revision before merging. An explicit instruction to merge the identified, checked PR or clearly scoped set of PRs is itself approval; do not ask again for that same merge. If the approval clearly includes later merges within the stated scope, perform them after their checks as well. New substantive commits, an unclear scope, or consequences outside that approval need fresh authorization. Respect branch protection and the organization’s authorized roles.
 4. If the proposal is obsolete, duplicated, or no longer needed, explain why and close it without merging. Preserve the source branch unless deletion was authorized. If only part remains useful, propose a focused replacement.
 5. After merging or closing, verify the GitHub result. A merge, package publication, and deployment are separate actions; approval of one does not imply the others.
 
