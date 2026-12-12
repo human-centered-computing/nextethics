@@ -36,3 +36,7 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 - [NextArticle ethics](NextArticle/README.md)
 
 - [AI assistance rules](AI-ASSISTANCE.md)
+
+## Repository governance
+
+- [Pull request review and temporary exceptions](docs/governance/pull-requests.md) · [Türkçe](docs/governance/pull-requests.tr.md)
