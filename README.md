@@ -36,3 +36,5 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 - [NextArticle ethics](NextArticle/README.md)
 
 - [AI assistance rules](AI-ASSISTANCE.md)
+
+- [Human-Centered Computing principles](docs/HUMAN-CENTERED-PRINCIPLES.md) · [Türkçe](docs/HUMAN-CENTERED-PRINCIPLES.tr.md)
