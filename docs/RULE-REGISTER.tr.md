@@ -24,3 +24,13 @@ Yeni bir kural belirlendiğinde kapsamı, önerilen sürümü ve insan onayı du
 Güncel proje talimatına göre önceden görünür kılınan, düşük riskli ve geri alınabilir bir pilot, belirtilen inceleme süresinde yetkili bir insan itiraz etmezse **geçici olarak** uygulanabilir. Başlamadan önce kapsamı, sorumluyu, inceleme sonunu, geri alma adımını, bitiş tarihini ve görünür itiraz yolunu kaydet. Durumu **geçici — insan onayı kaydedilmedi** olarak göster; yürürlükteki Kurul kuralı gibi sunma. İtiraz pilotu durdurur ve geri alma adımını başlatır. Süre dolunca veya Konsey faaliyete geçince geçici yol sona erer. Bundan sonra bağlayıcı kuralı Konsey açıkça kabul eder, reddeder veya yeniden düzenler.
 
 Bu geçici talimat önemli sonuçlar doğuran işlemleri, canlı dağıtımı, yetki veya kimlik değişikliğini, izinli kitle dışına paylaşımı, özel bilgi açıklamayı, geri alınamaz değişiklikleri veya güvenlik kurallarına aykırı işlemleri yetkilendirmez. Bunlar için geçerli açık yetki gerekir. İtiraz olmaması olumlu onay sayılmaz.
+
+### İnsan kararı: birbirini dışlayan üç durum, sırayla işleyen adımlar değil
+
+| Durum | Anlamı ve sonucu |
+| --- | --- |
+| `HUMAN_APPROVED` | Yetkili insan bu kapsamı ve tam bu sürümü açıkça onayladı. Geçerlilik süresinde ve aynı kapsamda rutin olarak yeniden onay istenmez. Yetki ve karar dayanağı kaydedilir; uygulama denetlenir. Süre bitimi, iptal ve daha yeni ret dikkate alınır. Önemli sonuç doğuran işleme ayrıca gereken onayın yerini tutmaz. |
+| `NO_HUMAN_DECISION` | Ne onay ne ret kaydedildi. Konsey faaliyete geçene kadar yalnız yetkili insan sahibinin belirlediği, kapsamı açık bir kural yukarıdaki görünür, süreli, düşük riskli ve geri alınabilir pilot yoluna girebilir. Yapay zekâ önerisi sessizlikten yetki kazanmaz. Kararsızlık, onaydan ayrı görünür. |
+| `HUMAN_REJECTED` | Reddedilen sürümü uygulamayı durdur. Gerekçeyi yetkili kayda işle; geçici etkileri incele ve geri al. Düzeltilecekse yeni sürüm aç. Reddedilen sürümü sessizce canlandırma. |
+
+Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen kural yeni sürümdür; önceki sürümün kararı devralınmaz. Daha yeni geçerli ret, eski onaya üstün gelir. NextCouncil’in mevcut yetkisi ve yürürlük, hesap verebilirlik ve yayımlama kontrolleri değişmez.

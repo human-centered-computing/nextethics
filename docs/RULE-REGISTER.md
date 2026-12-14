@@ -37,3 +37,13 @@ Follow the [Council decision lifecycle](COUNCIL-DECISIONS.md). Before activation
 Per the current project instruction, a disclosed, low-risk and reversible pilot may proceed **provisionally** if no authorized human objects within its stated review window. Record the scope, owner, review deadline, rollback, expiry and visible objection route before it starts. Label it **provisional — no human approval recorded**, not effective Council policy. An objection stops the pilot and triggers rollback; expiry or the Council becoming operational ends this route. The Council then explicitly adopts, rejects or revises binding rules.
 
 This interim instruction does not authorize consequential actions, live deployment, permission or identity changes, sharing outside the authorized audience, disclosure of private data, irreversible changes, or action contrary to safety requirements. These still require the applicable explicit authorization. Silence never becomes a positive approval.
+
+### Human disposition: three alternatives, not steps
+
+| State | Meaning and effect |
+| --- | --- |
+| `HUMAN_APPROVED` | An authorized human explicitly approved this exact version and scope. Within scope and validity, no routine reapproval is needed. Record authority and decision evidence, audit use, and honor expiry, revocation and newer rejection. This does not replace approval independently required for a consequential action. |
+| `NO_HUMAN_DECISION` | Neither approval nor rejection has been recorded. Only a specifically scoped, human-owner-authored rule can enter the disclosed, time-limited, low-risk reversible pilot route above before the Council is operational. AI-generated proposals cannot derive any authority from silence. Keep this state visible separately from approval. |
+| `HUMAN_REJECTED` | Stop applying the rejected version. Record the reason in the authorized register, review and revert provisional effects, and create a new version if revised. Never revive the rejected version silently. |
+
+These states are mutually exclusive for an exact revision at a given time. A changed rule is a new version with no inherited disposition. A newer valid rejection prevails over earlier approval. Existing NextCouncil authority and the separate activation, accountability and publication checks remain unchanged.
