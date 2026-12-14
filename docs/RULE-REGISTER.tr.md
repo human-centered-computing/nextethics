@@ -18,3 +18,9 @@ Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kara
 Yeni bir kural belirlendiğinde kapsamı, önerilen sürümü ve insan onayı durumu kaydedilir. Öneri kayda girince yürürlüğe girmez. Yalnızca yetkili insanın tam o kapsam ve sürüm için verdiği açık karar yürürlüğe alma dayanağıdır. Sessizlik, genel araç izni, birleştirme ve yapay zekâ önerisi onay değildir.
 
 [Kurul karar akışına](COUNCIL-DECISIONS.tr.md) göre yetkili NextCouncil karar kaydı ve sürümü, karar sahibinin yetkisi, görünürlük ve yürürlük süresi doğrulanır. Önceki sürümler korunur; onay ve sahadaki uygulama ayrı izlenir. Kamuya yalnız paylaşımı onaylı bilgiler yazılır. Özel konuşmalar, kişisel veriler ve kısıtlı kanıtlar yayımlanmaz. Onay yoksa veya doğrulanamıyorsa kayıt beklemede kalır.
+
+### İnsan Konseyi faaliyete geçene kadar geçici uygulama
+
+Güncel proje talimatına göre önceden görünür kılınan, düşük riskli ve geri alınabilir bir pilot, belirtilen inceleme süresinde yetkili bir insan itiraz etmezse **geçici olarak** uygulanabilir. Başlamadan önce kapsamı, sorumluyu, inceleme sonunu, geri alma adımını, bitiş tarihini ve görünür itiraz yolunu kaydet. Durumu **geçici — insan onayı kaydedilmedi** olarak göster; yürürlükteki Kurul kuralı gibi sunma. İtiraz pilotu durdurur ve geri alma adımını başlatır. Süre dolunca veya Konsey faaliyete geçince geçici yol sona erer. Bundan sonra bağlayıcı kuralı Konsey açıkça kabul eder, reddeder veya yeniden düzenler.
+
+Bu geçici talimat önemli sonuçlar doğuran işlemleri, canlı dağıtımı, yetki veya kimlik değişikliğini, izinli kitle dışına paylaşımı, özel bilgi açıklamayı, geri alınamaz değişiklikleri veya güvenlik kurallarına aykırı işlemleri yetkilendirmez. Bunlar için geçerli açık yetki gerekir. İtiraz olmaması olumlu onay sayılmaz.
