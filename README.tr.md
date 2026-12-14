@@ -37,3 +37,4 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 - [NextTeach öğrenme etiği](NextTeach/README.tr.md)
 
 - [Yapay zekâ desteğinin etik kuralları](AI-ASSISTANCE.tr.md)
+- [Katkı etiği: zamandan bağımsız emek ve paylaşım izni](docs/CONTRIBUTION-ETHICS.md#tr)
