@@ -37,3 +37,5 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 - [NextTeach öğrenme etiği](NextTeach/README.tr.md)
 
 - [Yapay zekâ desteğinin etik kuralları](AI-ASSISTANCE.tr.md)
+
+- [Kural kaydı: dil ve insan onayı](docs/RULE-REGISTER.tr.md) · [English](docs/RULE-REGISTER.md)
