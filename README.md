@@ -36,3 +36,4 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 - [NextArticle ethics](NextArticle/README.md)
 
 - [AI assistance rules](AI-ASSISTANCE.md)
+- [Contribution ethics](docs/CONTRIBUTION-ETHICS.md)
