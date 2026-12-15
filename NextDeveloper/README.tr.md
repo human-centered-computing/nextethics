@@ -31,3 +31,11 @@ Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 [NextDesign: Tasarım kuralı](../NextDesign/README.tr.md)
 
 [İnsan ön onayı ve sonradan onay](APPROVAL-AND-PREAPPROVAL.tr.md).
+
+## Kural: Test ve dağıtım koşulları doğrulanabilir olmalı
+
+İnsan testinden önce gösterilen sürümü, yerel değişiklikleri, Docker imajını, etkin özellik anahtarlarını, servis profilini ve sonucu etkileyen ayar farklarını görünür şekilde kaydet. Parola ve özel verileri kayda koyma. İnsana bildirilmeyen bir ayar, ek servis, hazır imaj ya da özel yönlendirme ile test sonucunu değiştirme.
+
+Yerel çalışma ile GitHub/NextSetup kurulumu aynı onaylı kod ve davranışı etkileyen eşdeğer koşullarda aynı kullanıcı akışını vermeli. Deney ayrı koşul gerektiriyorsa önce açıkça belirt ve sonucu dağıtım kanıtı sayma. GitHub'dan onaylı sürümü temiz kurulumla tekrar çalıştırıp aynı akışı doğrulamadan eşdeğerlik iddiasında bulunma. Depo sürümünün güncel olması, servisin çalıştığı anlamına gelmez.
+
+Deneyim ve kanıt: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (erişim kısıtlı).
