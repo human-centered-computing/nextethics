@@ -6,12 +6,12 @@ This register distinguishes a project instruction confirmed by a human from an e
 
 | Rule ID / revision | Scope | Human confirmation | Council activation |
 | --- | --- | --- | --- |
-| HCC-LANG-001 / 1 | Public documentation and user-facing interfaces | Confirmed as a project standard | No verified Council decision recorded here |
+| HCC-LANG-001 / 2 | HCC-wide: user interfaces, public documentation and stories | Confirmed as a project standard | No verified Council decision recorded here |
 | HCC-GOV-001 / 1 | Intake and activation of proposed rules | Proposal captured; formal decision not recorded | Pending; not a new effective Council rule |
 
 ## HCC-LANG-001: Default and supported languages
 
-English is the canonical, default and fallback language. The standard is **eight languages in total**, not English plus eight:
+English is the canonical, default and fallback language. The standard is **ten languages in total**:
 
 | Language | Locale |
 | --- | --- |
@@ -22,9 +22,11 @@ English is the canonical, default and fallback language. The standard is **eight
 | Kurmanji (Kurmancî) | `ku` |
 | Spanish | `es` |
 | Japanese | `ja` |
-| Simplified Chinese | `zh-Hans` |
+| Simplified Chinese | `zh-CN` |
+| French | `fr` |
+| Russian | `ru` |
 
-Users can explicitly select any supported language. Arabic presentation is right-to-left. Missing translations fall back to English without labeling the English content as translated. Use the canonical locale codes in new integrations; existing filenames are not renamed by this record. Support and deployment must be verified separately for each application.
+Users can explicitly select any supported language. Arabic presentation is right-to-left. Missing translations fall back to English without labeling the English content as translated. Use the canonical locale codes in new integrations; existing filenames are not renamed by this record. This is a project-wide target, not evidence that every module already supports all ten languages. Report verified support or gaps separately for each module and surface (interface, documentation and stories). Preserve existing public links. Revision 2 supersedes revision 1; the original eight-language list remains in the repository history. Existing zh-Hans locale keys remain valid aliases for Simplified Chinese; they do not create an eleventh language.
 
 ## HCC-GOV-001: Recording a proposal and proving approval
 

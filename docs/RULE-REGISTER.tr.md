@@ -6,12 +6,12 @@ Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kara
 
 | Kural / sürüm | Kapsam | İnsan onayı | Kurul yürürlüğü |
 | --- | --- | --- | --- |
-| HCC-LANG-001 / 1 | Kamuya açık belgeler ve kullanıcı arayüzleri | Proje standardı olarak teyit edildi | Doğrulanmış Kurul kararı bu kayıtta yok |
+| HCC-LANG-001 / 2 | İnsan Merkezli Bilişim genelinde: arayüzler, kamuya açık belgeler ve hikâyeler | Proje standardı olarak teyit edildi | Doğrulanmış Kurul kararı bu kayıtta yok |
 | HCC-GOV-001 / 1 | Kural önerilerini kaydetme ve yürürlüğe alma | Öneri kaydedildi; resmî karar kaydedilmedi | Beklemede; yeni bir yürürlükteki Kurul kuralı değil |
 
 ## HCC-LANG-001: Varsayılan dil ve desteklenen diller
 
-İngilizce ana dil, varsayılan dil ve çeviri eksikse kullanılan yedek dildir. Standart **İngilizce dahil toplam sekiz dil** kapsar: İngilizce (`en`), Türkçe (`tr`), Almanca (`de`), Arapça (`ar`), Kurmancî (`ku`), İspanyolca (`es`), Japonca (`ja`) ve Basitleştirilmiş Çince (`zh-Hans`). Kullanıcı desteklenen dili seçebilir. Arapça sağdan sola gösterilir. İngilizceye dönülen içerik çevrilmiş gibi gösterilmez. Mevcut dosya adları bu kayıtla değiştirilmez. Dil desteği her uygulamada ayrıca sınanır.
+İngilizce ana dil, varsayılan dil ve çeviri eksikse kullanılan yedek dildir. Standart **İngilizce dahil toplam on dil** kapsar: İngilizce (`en`), Türkçe (`tr`), Almanca (`de`), Arapça (`ar`), Kurmancî (`ku`), İspanyolca (`es`), Japonca (`ja`), Basitleştirilmiş Çince (`zh-CN`), Fransızca (`fr`) ve Rusça (`ru`). Kullanıcı desteklenen dili seçebilir. Arapça sağdan sola gösterilir. İngilizceye dönülen içerik çevrilmiş gibi gösterilmez. Mevcut dosya adları bu kayıtla değiştirilmez. Bu, proje genelinde bir hedeftir; her modülde on dilin hazır olduğu anlamına gelmez. Arayüz, belge ve hikâye desteğini her modülde ayrı doğrula; eksikleri açıkça bildir. Mevcut kamuya açık bağlantıları koru. İkinci sürüm birinci sürümün yerini alır; ilk sekiz dilli liste depo geçmişinde korunur. Mevcut zh-Hans dil kodu, Basitleştirilmiş Çince için geçerli bir diğer koddur; on birinci dil oluşturmaz.
 
 ## HCC-GOV-001: Öneri kaydı ve onay kanıtı
 
