@@ -39,3 +39,9 @@ Before human testing, disclose and record the revision, local edits, Docker imag
 Local work and the GitHub/NextSetup installation must reproduce the same user flow from the approved code under equivalent behavior-affecting conditions. If an experiment needs different conditions, disclose them beforehand and do not use its result as release evidence. Reinstall the approved GitHub version cleanly and repeat the same user flow before claiming parity. A current checkout is not evidence that a service is operational.
 
 Case and evidence: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (restricted access).
+
+## Rule: Verify local development and NextSetup installation separately
+
+- **Local development**: Run and develop modules one at a time in Docker at `http://nextlife.localhost/`, using the assigned canonical source checkouts. Manually starting a local module does not count as installation by NextSetup. NextLife verifies service status automatically. Navigation includes only running modules the current user can access; a separate catalog may show the complete inventory.
+- **Institutional installation**: NextSetup installs approved GitHub versions or pinned images for a separate institution profile. Repeat service health, sign-in, and essential workflows in a clean installation. Local success is not evidence that the installer or institutional deployment succeeds. Installer readiness does not block local development.
+- Report the environments separately. Do not equate health checks with user access, or a plan with an installation. Record successes and failures, storing case evidence in NextEvidence.
