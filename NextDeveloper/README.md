@@ -31,3 +31,11 @@ Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 [NextDesign: Design guidance](../NextDesign/README.md)
 
 [Human advance and subsequent approval](APPROVAL-AND-PREAPPROVAL.md).
+
+## Rule: Test and release conditions must be verifiable
+
+Before human testing, disclose and record the revision, local edits, Docker image, active feature flags, service profile, and configuration differences that affect the result. Do not record credentials or private data. Do not change test behavior with an undisclosed setting, added service, prebuilt image, or special route.
+
+Local work and the GitHub/NextSetup installation must reproduce the same user flow from the approved code under equivalent behavior-affecting conditions. If an experiment needs different conditions, disclose them beforehand and do not use its result as release evidence. Reinstall the approved GitHub version cleanly and repeat the same user flow before claiming parity. A current checkout is not evidence that a service is operational.
+
+Case and evidence: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (restricted access).
