@@ -10,4 +10,12 @@ When a development preview uses synthetic data for a planned module whose real i
 
 This documents a development rule. It does not approve a deployment, grant access, or record a NextCouncil decision.
 
+## Default: development and test only
+
+NextLife work remains in development and test until Murat Delen explicitly announces a move to production and states what will go live and where. Continue ordinary development and verification in test while awaiting that decision. Passing tests, merging a pull request, or using a university-branded URL does not authorize a production rollout.
+
+- Use synthetic data and dedicated test accounts for routine testing. Use test credentials only where needed, in their intended test environment and with the minimum permissions necessary. Do not copy them into source code, commits, reports, prompts, screenshots, or external AI services. Do not use production credentials or actual institutional records as fixtures.
+- Use synthetic inputs for AI routing tests. When testing whether institutional-only content stays inside the institution, label a synthetic fixture as internal and use a mock external connector to verify rejection without sending real data. A provider label or successful test by itself does not prove that the data stayed inside.
+- Keep deployments, migrations, real notifications, and production configuration changes out of development tests. Record the environment and whether evidence comes from a fixture, isolated integration, or an authorized production check.
+
 [NextDesign: Design guidance](../NextDesign/README.md)
