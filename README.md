@@ -37,6 +37,10 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 
 - [AI assistance rules](AI-ASSISTANCE.md)
 
+## Repository governance
+
+- [Pull request review and temporary exceptions](docs/governance/pull-requests.md) · [Türkçe](docs/governance/pull-requests.tr.md)
+
 - [NextDeveloper: Synthetic-data preview rule](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
 
 - [NextDesign: Mark missing integrations in previews](NextDesign/README.md) · [Türkçe](NextDesign/README.tr.md)
