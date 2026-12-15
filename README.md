@@ -40,3 +40,9 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 ## Repository governance
 
 - [Pull request review and temporary exceptions](docs/governance/pull-requests.md) · [Türkçe](docs/governance/pull-requests.tr.md)
+
+- [Rule register: language and human approval](docs/RULE-REGISTER.md) · [Türkçe](docs/RULE-REGISTER.tr.md)
+- [Human-Centered Computing principles](docs/HUMAN-CENTERED-PRINCIPLES.md) · [Türkçe](docs/HUMAN-CENTERED-PRINCIPLES.tr.md)
+- [Contribution ethics](docs/CONTRIBUTION-ETHICS.md)
+- [NextDeveloper: Synthetic-data preview rule](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
+- [NextDesign: Mark missing integrations in previews](NextDesign/README.md) · [Türkçe](NextDesign/README.tr.md)
