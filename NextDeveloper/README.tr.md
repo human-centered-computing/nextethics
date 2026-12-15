@@ -9,3 +9,5 @@ Planlanan bir modülün gerçek bağlantısı eksikse veya henüz doğrulanmadı
 - Normal özelliğe geçmeden önce gerçek akışı, erişim sınırlarını ve hata durumlarını yetkili testlerle doğrulayın. İzole örnekler geliştirme için kalabilir. Örnek veri, yayına hazır olunduğunun kanıtı değildir.
 
 Bu bir geliştirme kuralıdır; yayın onayı, erişim yetkisi veya NextCouncil kararı değildir.
+
+[NextDesign: Tasarım kuralı](../NextDesign/README.tr.md)

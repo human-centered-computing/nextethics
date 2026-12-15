@@ -9,3 +9,5 @@ When a development preview uses synthetic data for a planned module whose real i
 - Remove the sample marker from the normal feature only after authorized tests verify the real flow, access restrictions and failure states. Keep isolated fixtures available for development. An example is not release evidence.
 
 This documents a development rule. It does not approve a deployment, grant access, or record a NextCouncil decision.
+
+[NextDesign: Design guidance](../NextDesign/README.md)

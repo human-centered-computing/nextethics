@@ -39,3 +39,5 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 - [Yapay zekâ desteğinin etik kuralları](AI-ASSISTANCE.tr.md)
 
 - [NextDeveloper: Örnek veri önizleme kuralı](NextDeveloper/README.tr.md) · [English](NextDeveloper/README.md)
+
+- [NextDesign: Önizlemede eksik bağlantıyı işaretleme](NextDesign/README.tr.md) · [English](NextDesign/README.md)
