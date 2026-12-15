@@ -39,3 +39,9 @@ Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 Yerel çalışma ile GitHub/NextSetup kurulumu aynı onaylı kod ve davranışı etkileyen eşdeğer koşullarda aynı kullanıcı akışını vermeli. Deney ayrı koşul gerektiriyorsa önce açıkça belirt ve sonucu dağıtım kanıtı sayma. GitHub'dan onaylı sürümü temiz kurulumla tekrar çalıştırıp aynı akışı doğrulamadan eşdeğerlik iddiasında bulunma. Depo sürümünün güncel olması, servisin çalıştığı anlamına gelmez.
 
 Deneyim ve kanıt: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (erişim kısıtlı).
+
+## Kural: Yerel geliştirme ile NextSetup kurulumu ayrı doğrulanır
+
+- **Yerel geliştirme**: `http://nextlife.localhost/` içindeki modülleri belirlenen kanonik kaynak klasörlerinden Docker’da başlat ve modül modül geliştir. El ile yapılan yerel başlatma, NextSetup tarafından yapılmış kurulum sayılmaz. NextLife servis durumunu otomatik doğrulasın; gezinti menüsünde yalnızca çalışır ve mevcut kullanıcının erişimine açık modüller görünsün. Tüm modüllerin envanteri ayrı katalogda kalabilir.
+- **Kurum kurulumu**: NextSetup, onaylı GitHub sürümleri veya sabitlenmiş imajlarla ayrı bir kurum kurulumu yapar. Her modülün sağlık, giriş ve temel kullanım kontrolleri temiz kurulumda tekrarlanır. Yerel başarı, kurucunun veya kurum ortamının başarı kanıtı değildir; NextSetup’ın hazır olmaması da yerel geliştirmeyi durdurmaz.
+- İki ortamın durumu ayrı raporlanır. Sağlık kontrolü ile kullanıcı erişimini, kurulum planı ile tamamlanmış kurulumu karıştırma. Başarıları ve başarısızlıkları kaydet; vaka ve kanıtları NextEvidence’da tut.
