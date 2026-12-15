@@ -19,3 +19,5 @@ NextLife work remains in development and test until Murat Delen explicitly annou
 - Keep deployments, migrations, real notifications, and production configuration changes out of development tests. Record the environment and whether evidence comes from a fixture, isolated integration, or an authorized production check.
 
 [NextDesign: Design guidance](../NextDesign/README.md)
+
+[Human advance and subsequent approval](APPROVAL-AND-PREAPPROVAL.md).
