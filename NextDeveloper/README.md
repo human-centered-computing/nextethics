@@ -18,6 +18,16 @@ NextLife work remains in development and test until Murat Delen explicitly annou
 - Use synthetic inputs for AI routing tests. When testing whether institutional-only content stays inside the institution, label a synthetic fixture as internal and use a mock external connector to verify rejection without sending real data. A provider label or successful test by itself does not prove that the data stayed inside.
 - Keep deployments, migrations, real notifications, and production configuration changes out of development tests. Record the environment and whether evidence comes from a fixture, isolated integration, or an authorized production check.
 
+## Human-centered software development with AI
+
+1. **One working root.** Keep module checkouts in the agreed Human Centered Computing workspace. Use each module's named checkout as its source of truth. Use the designated `CHATGPT` folder for ChatGPT scratch work and `GEMINE` for Gemini scratch work; do not create parallel working roots or build from scratch, archive, or temporary copies.
+2. **Start from GitHub.** Synchronize the intended branch without overwriting local work. Apply changes to the owning module checkout. NextLife owns its Java backend, and NextDesign owns the shared Angular UI.
+3. **Rebuild and verify on `http://nextlife.localhost/`.** Build Docker from those exact checkouts, then verify that the browser serves the new revision. The assistant and human each review the real entry point. Distinguish catalog visibility, container status, and functional verification; an unavailable module must not appear healthy. Use synthetic data and local test accounts only.
+4. **Publish only after human approval.** Do not push a local change, open a pull request for it, or merge it without approval covering the change and the proposed operation. Record the exact source revision, tests, and limitations. Do not send private archives, credentials, or institutional data to GitHub.
+5. **Reinstall from the approved release.** Use NextSetup with an approved, traceable GitHub release for the institution. Verify that the institution's NextLife address serves that revision and validate sign-in and the affected modules. A local test or a GitHub merge does not authorize a production rollout. Keep existing data volumes and verified backups; do not reuse the archive as a build source.
+
+Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (restricted access). Keep case records in NextEvidence; NextEthics records the rule and the reference only.
+
 [NextDesign: Design guidance](../NextDesign/README.md)
 
 [Human advance and subsequent approval](APPROVAL-AND-PREAPPROVAL.md).

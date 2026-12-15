@@ -18,6 +18,16 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 - Yapay zekâ yönlendirmesini sentetik girdilerle sınayın. Kurum içi verinin dışarı çıkmadığını denetlemek için sentetik girdiyi kurum içi olarak işaretleyin ve harici sağlayıcıyı taklit eden bir bağlantıyla isteğin reddedildiğini doğrulayın. Sağlayıcı etiketi veya başarılı test tek başına verinin kurumda kaldığını kanıtlamaz.
 - Canlı kurulumları, veri taşımayı, gerçek bildirimleri ve üretim ayarı değişikliklerini geliştirme testlerinden ayrı tutun. Kanıtın sentetik örnekten, yalıtılmış entegrasyon testinden veya yetkili bir canlı kontrolden geldiğini belirtin.
 
+## Yapay zekâyla insan merkezli yazılım geliştirme kuralları
+
+1. **Tek çalışma kökü.** Modüllerin kopyalarını belirlenen Human Centered Computing çalışma alanında tut. Her modülün kaynağı kendi adlı klasörüdür. Taslaklar için ChatGPT’ye ayrılmış `CHATGPT` veya Gemini’ye ayrılmış `GEMINE` klasörünü kullan; paralel çalışma kökü açma. Taslak, arşiv veya geçici kopyalardan derleme yapma.
+2. **GitHub’dan başla.** Yerel işlerin üzerine yazmadan ilgili dalı eşitle ve değişikliği modülün kendi klasöründe yap. NextLife Java arka ucu, NextDesign ortak Angular arayüzü yönetir.
+3. **`http://nextlife.localhost/` adresinde yeniden derle ve doğrula.** Docker’ı tam bu klasörlerden derle. Tarayıcıda yeni sürümün sunulduğunu doğrula. Hem yapay zekâ hem insan gerçek kullanım noktasından ayrı ayrı test eder. Menüde görünme, konteynerin çalışması ve işlevin doğrulanması farklıdır; hazır olmayan modülü sağlıklı gösterme. Yalnız sentetik veri ve yerel test hesabı kullan.
+4. **İnsan onayından sonra yayımla.** Değişiklik ve yapılacak işlem onaylanmadan GitHub’a gönderme, PR açma veya ana dala birleştirme yapma. Kesin sürümü, testleri ve eksikleri kaydet. Özel arşiv, parola ve kurum verisini GitHub’a gönderme.
+5. **Onaylı sürümü NextSetup ile yeniden kur ve doğrula.** Kurum için izlenebilir, onaylı GitHub sürümünü kullan. Kurumun NextLife adresinde (Harran için `nextlife.harran.edu.tr`) o sürümün sunulduğunu, girişin ve değişen modüllerin çalıştığını doğrula. Yerel test veya GitHub birleştirmesi canlıya geçiş onayı değildir. Veri birimlerini ve doğrulanmış yedekleri koru; arşivi kaynak olarak kullanma.
+
+Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (erişim kısıtlı). Deneyim ve kanıtları NextEvidence’da sakla; NextEthics’e yalnız kuralı ve referansı yaz.
+
 [NextDesign: Tasarım kuralı](../NextDesign/README.tr.md)
 
 [İnsan ön onayı ve sonradan onay](APPROVAL-AND-PREAPPROVAL.tr.md).
