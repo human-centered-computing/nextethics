@@ -4,7 +4,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 STATES = {"HUMAN_APPROVED", "NO_HUMAN_DECISION", "HUMAN_REJECTED"}
-LOCALES = {"en","tr","de","ar","ku","es","ja","zh-Hans"}
+LOCALES = {"en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"}
 
 class RuleRegisterTest(unittest.TestCase):
     def test_both_editions_have_all_states_and_locales(self):
