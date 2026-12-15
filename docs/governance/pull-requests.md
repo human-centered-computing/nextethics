@@ -13,3 +13,9 @@
 ## Temporary exceptions
 
 In a special work session, an authorized human may explicitly approve a temporary change to the review process. Record the repositories and branches, exactly which steps can be changed, the authorized person, and the expiry time or end condition. Ambiguous instructions do not create exceptions. The approver may revoke the exception at any time; the default rules resume at expiry. Exceptions do not override privacy, security, required authorization, or branch controls, and do not permit secret disclosure or unauthorized deployment.
+
+## Murat Delen’s authority and default-branch merges
+
+- Project rules, bots, and automation must not restrict, revoke, or transfer the existing administrator and pull-request merge authority of Murat Delen’s personal GitHub account (`muratdelen`). Additional human review may be defined later by a separate decision; it must not reduce his administrator or merge role.
+- In NextEthics, default-branch merge authority is limited to Murat Delen and the explicitly identified GitHub apps: ChatGPT Codex Connector and Google Antigravity’s GitHub integration for Gemini. Other contributors may propose changes; opening a PR does not grant merge authority.
+- Merge authority is not automatic merging. Use pull requests, attributable records, and applicable checks rather than direct pushes to the default branch. An app must not present its own work as an independent human review. When GitHub blocks an operation, establish the failing condition; do not fix it by reducing the owner’s authority or indiscriminately removing safeguards.

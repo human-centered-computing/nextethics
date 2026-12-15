@@ -13,3 +13,9 @@
 ## Geçici istisnalar
 
 Özel bir çalışma oturumunda yetkili kişi inceleme sürecinin belirli adımları için açıkça ve geçici esneklik verebilir. Depoları, dalları, esnetilen adımları, onayı veren kişiyi ve bitiş saatini veya koşulunu kaydet. Belirsiz ifadeleri istisna sayma. Onay veren kişi izni her an geri çekebilir; süre bitince varsayılan kurallara dön. İstisnalar güvenlik, gizlilik, yetki veya dal korumalarını geçersiz kılmaz; gizli bilgi paylaşımına ya da yetkisiz dağıtıma izin vermez.
+
+## Murat Delen’in yetkileri ve ana dala birleştirme
+
+- Murat Delen’in kişisel GitHub hesabının (`muratdelen`) mevcut yönetici ve PR birleştirme yetkileri, proje kuralları, botlar veya otomasyon tarafından kısıtlanmaz, kaldırılmaz ya da başka bir aktöre devredilmez. Ek insan incelemesi gelecekte ayrı bir kararla tanımlanabilir; bu, Murat Delen’in yönetici veya birleştirme rolünü daraltmaz.
+- NextEthics’te ana dala birleştirme yetkisi Murat Delen ve açıkça tanımlanmış GitHub uygulamalarıyla sınırlıdır: ChatGPT Codex Connector ve Gemini için Google Antigravity’nin GitHub bağlantısı. Başka kullanıcılar değişiklik önerebilir, ancak sırf PR açtıkları için birleştirme yetkisi kazanmazlar.
+- Yetki, her PR’ın otomatik birleşmesi demek değildir. Doğrudan ana dala yazmak yerine PR, doğrulanabilir işlem kaydı ve geçerli kontroller kullanılır. Uygulamalar kendi işlerini bağımsız insan incelemesi gibi göstermez. GitHub bir işlemi engellerse hangi koşulun etkili olduğunu doğrula; sorunu çözmek için sahibin yetkisini daraltma veya güvenlik kurallarını rastgele kaldırma.
