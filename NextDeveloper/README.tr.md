@@ -19,3 +19,5 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 - Canlı kurulumları, veri taşımayı, gerçek bildirimleri ve üretim ayarı değişikliklerini geliştirme testlerinden ayrı tutun. Kanıtın sentetik örnekten, yalıtılmış entegrasyon testinden veya yetkili bir canlı kontrolden geldiğini belirtin.
 
 [NextDesign: Tasarım kuralı](../NextDesign/README.tr.md)
+
+[İnsan ön onayı ve sonradan onay](APPROVAL-AND-PREAPPROVAL.tr.md).
