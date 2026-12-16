@@ -11,6 +11,10 @@
 
 **Reference check order:** First verify that each reference exists and establish its provenance: authors, year, DOI or other stable identifier, cited version, and corrections or retractions. Then check subject relevance and how well the evidence supports the specific claim. The author checks first; an authorized independent reviewer assigned after readiness follows the same order. This rule does not authorize assigning a reviewer before readiness.
 
+## Citation checks for NextAgora translations
+
+For each language and each translated revision, check every citation against the cited source and the corresponding claim in that language. Keep the DOI or other stable reference identifier and the citation key unchanged unless a verified correction is needed. An authorized human confirms that the translated claim preserves meaning, scope, uncertainty and qualifiers and that the cited text actually supports it. A matching identifier or automated check is not semantic verification or acceptance. Keep any unverified translation on hold; do not publish it or accept it automatically.
+
 ## Discussion ceiling
 
 An authorized, open topic may have at most **1,000 deliberation rounds**. A round is a question or objection and its corresponding set of assessments; not every message or model answer is a new round. This is a ceiling, not a target, an automatic execution order, or permission to restart a paused topic. Stop earlier when there is no new evidence, unresolved objection, or changed assumption. Record what moved and what remains open. A human stop takes precedence.

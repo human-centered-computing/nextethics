@@ -13,6 +13,10 @@
 
 **Kaynak kontrol sırası:** Önce her kaynağın varlığını ve kökenini doğrula: yazar, yıl, DOI veya kalıcı kimlik, kullanılan sürüm ve düzeltme ya da geri çekme kaydı. Ardından konuyla ilgisini ve hangi iddiayı ne ölçüde desteklediğini değerlendir. Yazar önce kontrolü yapar; hazırlık eşiğinden sonra görevlendirilen yetkili, bağımsız hakem aynı sırayı izler. Bu kural hazırlık öncesi hakem görevlendirme izni vermez.
 
+## NextAgora çevirilerinde atıf kontrolü
+
+Her dilde ve her çeviri sürümünde, her atfı belirtilen kaynakla ve o dildeki ilgili iddiayla karşılaştır. Doğrulanmış bir düzeltme gerekmedikçe DOI veya diğer kalıcı kaynak kimliğini ve atıf anahtarını değiştirme. Yetkili insan, çevrilen iddianın anlamı, kapsamı, belirsizlikleri ve sınırlamaları koruduğunu ve kaynak metnin iddiayı gerçekten desteklediğini doğrular. Kimlik eşleşmesi veya otomatik kontrol, anlamsal doğrulama ya da kabul değildir. Doğrulanmamış çeviriyi beklet; yayımlama veya otomatik kabul etme.
+
 ## Tartışma turu sınırı
 
 Etkin ve yetkili bir tartışma konusu için **en çok 1.000 tur** yapılabilir. Tur, tek bir soru veya karşı görüş ve buna karşılık gelen değerlendirme kümesidir; mesaj veya model yanıtı tek başına yeni tur sayılmaz. Bu sayı bir hedef, otomatik çalışma emri veya tartışmayı yeniden açma yetkisi değildir. Yeni kanıt, açık itiraz ya da değişen bir varsayım yoksa daha erken durulur. Her turda hangi iddianın ilerlediği ve neyin açık kaldığı kaydedilir; aynı şey tekrarlanarak yapay uzlaşı üretilmez. İnsan durdurma kararı bu üst sınırdan önce gelir.
