@@ -62,7 +62,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 ### Katılım, araştırma ve öğrenme
 
 - [NextContribution: Katkı, emek ve paylaşım izni](NextContribution/CONTRIBUTION-ETHICS.md#tr)
-- [NextAgora: Tartışma akışı, kanıt ve makale](NextAgora/README.tr.md)
+- [NextAgora: Tartışma akışı, diller, kanıt ve makale](NextAgora/README.tr.md)
 - [NextArticle: Yayın etiği](NextArticle/README.tr.md)
 - [NextArticle: Yazar kuralları](NextArticle/Authors/README.tr.md)
 - [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
