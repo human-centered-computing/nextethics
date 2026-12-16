@@ -1,0 +1,36 @@
+# İnsan Merkezli Bilişim kural kaydı
+
+[English](RULE-REGISTER.md) · [Türkçe](RULE-REGISTER.tr.md)
+
+Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kararından ayırır. Depoda yayımlamak tek başına kuralı yürürlüğe sokmaz ve uygulamada denetlendiğini göstermez.
+
+| Kural / sürüm | Kapsam | İnsan onayı | Kurul yürürlüğü |
+| --- | --- | --- | --- |
+| HCC-LANG-001 / 2 | İnsan Merkezli Bilişim genelinde: arayüzler, kamuya açık belgeler ve hikâyeler | Proje standardı olarak teyit edildi | Doğrulanmış Kurul kararı bu kayıtta yok |
+| HCC-GOV-001 / 1 | Kural önerilerini kaydetme ve yürürlüğe alma | Öneri kaydedildi; resmî karar kaydedilmedi | Beklemede; yeni bir yürürlükteki Kurul kuralı değil |
+
+## HCC-LANG-001: Varsayılan dil ve desteklenen diller
+
+İngilizce ana dil, varsayılan dil ve çeviri eksikse kullanılan yedek dildir. Standart **İngilizce dahil toplam on dil** kapsar: İngilizce (`en`), Türkçe (`tr`), Almanca (`de`), Arapça (`ar`), Kurmancî (`ku`), İspanyolca (`es`), Japonca (`ja`), Basitleştirilmiş Çince (`zh-CN`), Fransızca (`fr`) ve Rusça (`ru`). Kullanıcı desteklenen dili seçebilir. Arapça sağdan sola gösterilir. İngilizceye dönülen içerik çevrilmiş gibi gösterilmez. Mevcut dosya adları bu kayıtla değiştirilmez. Bu, proje genelinde bir hedeftir; her modülde on dilin hazır olduğu anlamına gelmez. Arayüz, belge ve hikâye desteğini her modülde ayrı doğrula; eksikleri açıkça bildir. Mevcut kamuya açık bağlantıları koru. İkinci sürüm birinci sürümün yerini alır; ilk sekiz dilli liste depo geçmişinde korunur. Mevcut zh-Hans dil kodu, Basitleştirilmiş Çince için geçerli bir diğer koddur; on birinci dil oluşturmaz.
+
+## HCC-GOV-001: Öneri kaydı ve onay kanıtı
+
+Yeni bir kural belirlendiğinde kapsamı, önerilen sürümü ve insan onayı durumu kaydedilir. Öneri kayda girince yürürlüğe girmez. Yalnızca yetkili insanın tam o kapsam ve sürüm için verdiği açık karar yürürlüğe alma dayanağıdır. Sessizlik, genel araç izni, birleştirme ve yapay zekâ önerisi onay değildir.
+
+[Kurul karar akışına](../NextCouncil/COUNCIL-DECISIONS.tr.md) göre yetkili NextCouncil karar kaydı ve sürümü, karar sahibinin yetkisi, görünürlük ve yürürlük süresi doğrulanır. Önceki sürümler korunur; onay ve sahadaki uygulama ayrı izlenir. Kamuya yalnız paylaşımı onaylı bilgiler yazılır. Özel konuşmalar, kişisel veriler ve kısıtlı kanıtlar yayımlanmaz. Onay yoksa veya doğrulanamıyorsa kayıt beklemede kalır.
+
+### İnsan Konseyi faaliyete geçene kadar geçici uygulama
+
+Güncel proje talimatına göre önceden görünür kılınan, düşük riskli ve geri alınabilir bir pilot, belirtilen inceleme süresinde yetkili bir insan itiraz etmezse **geçici olarak** uygulanabilir. Başlamadan önce kapsamı, sorumluyu, inceleme sonunu, geri alma adımını, bitiş tarihini ve görünür itiraz yolunu kaydet. Durumu **geçici — insan onayı kaydedilmedi** olarak göster; yürürlükteki Kurul kuralı gibi sunma. İtiraz pilotu durdurur ve geri alma adımını başlatır. Süre dolunca veya Konsey faaliyete geçince geçici yol sona erer. Bundan sonra bağlayıcı kuralı Konsey açıkça kabul eder, reddeder veya yeniden düzenler.
+
+Bu geçici talimat önemli sonuçlar doğuran işlemleri, canlı dağıtımı, yetki veya kimlik değişikliğini, izinli kitle dışına paylaşımı, özel bilgi açıklamayı, geri alınamaz değişiklikleri veya güvenlik kurallarına aykırı işlemleri yetkilendirmez. Bunlar için geçerli açık yetki gerekir. İtiraz olmaması olumlu onay sayılmaz.
+
+### İnsan kararı: birbirini dışlayan üç durum, sırayla işleyen adımlar değil
+
+| Durum | Anlamı ve sonucu |
+| --- | --- |
+| `HUMAN_APPROVED` | Yetkili insan bu kapsamı ve tam bu sürümü açıkça onayladı. Geçerlilik süresinde ve aynı kapsamda rutin olarak yeniden onay istenmez. Yetki ve karar dayanağı kaydedilir; uygulama denetlenir. Süre bitimi, iptal ve daha yeni ret dikkate alınır. Önemli sonuç doğuran işleme ayrıca gereken onayın yerini tutmaz. |
+| `NO_HUMAN_DECISION` | Ne onay ne ret kaydedildi. Konsey faaliyete geçene kadar yalnız yetkili insan sahibinin belirlediği, kapsamı açık bir kural yukarıdaki görünür, süreli, düşük riskli ve geri alınabilir pilot yoluna girebilir. Yapay zekâ önerisi sessizlikten yetki kazanmaz. Kararsızlık, onaydan ayrı görünür. |
+| `HUMAN_REJECTED` | Reddedilen sürümü uygulamayı durdur. Gerekçeyi yetkili kayda işle; geçici etkileri incele ve geri al. Düzeltilecekse yeni sürüm aç. Reddedilen sürümü sessizce canlandırma. |
+
+Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen kural yeni sürümdür; önceki sürümün kararı devralınmaz. Daha yeni geçerli ret, eski onaya üstün gelir. NextCouncil’in mevcut yetkisi ve yürürlük, hesap verebilirlik ve yayımlama kontrolleri değişmez.

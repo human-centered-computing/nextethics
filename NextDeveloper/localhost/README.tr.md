@@ -6,6 +6,8 @@
 
 Her modülü belirlenen kanonik Git klasöründen derle. Depoyu, dalı, commit’i, paket kimliğini ve tam adresi kaydet. Sonucu kullanıcının gerçek NextLife localhost adresinden tarayıcıda doğrula. Başka kopya, eski paket ve ayrı porttaki ön test, teslim değildir. Korunan mevcut değişiklikleri silme. Geçici dosyaları, testleri ve raporları kullanıcının belirlediği çalışma alanında tut.
 
+Değişiklikleri modülün kendi Git çalışma kopyasına uygulayın ve yerel düzenlemelerin üzerine yazmadan ilgili dalı eşitleyin. NextLife Java arka ucunu, NextDesign ortak Angular arayüzünü yönetir. ChatGPT taslakları için ayrılan `CHATGPT`, Gemini taslakları için ayrılan `GEMINE` klasörünü kullanın. Ayrı çalışma kökleri oluşturmayın, taslak veya arşivlerden derlemeyin.
+
 ## Kullanıcıya gösterim
 
 Modül değiştiğinde doğrulanmış gerçek localhost bağlantısını sonuçla birlikte ver. NextAPI gibi alanlarda bir ön test adresini ürün bağlantısı gibi sunma. Canlı durum, izole test ve hazır olmayan bağımlılıkları ayrı göster.

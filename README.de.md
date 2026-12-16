@@ -25,7 +25,7 @@ Dokumentiert den erwarteten Nutzen, mögliche Schäden, Schutzmaßnahmen und Fol
 
 NextEthics zeigt menschliche NextCouncil-Beschlüsse, überführt sie in versionierte Regeln und prüft ihre Umsetzung. Die Entscheidungsbefugnis bleibt beim menschlichen Rat in NextCouncil. Die Oberfläche ist ein schreibgeschützter Pilot ohne aktive Ratsanbindung, erfundene Beschlüsse oder automatische Freigabe. Technische NextAI-Beobachtungen werden getrennt ausgewiesen.
 
-[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
+[Decision and control contract](NextCouncil/COUNCIL-DECISIONS.md) · [Türkçe](NextCouncil/COUNCIL-DECISIONS.tr.md)
 
 [NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)
 
@@ -35,4 +35,4 @@ NextEthics zeigt menschliche NextCouncil-Beschlüsse, überführt sie in version
 
 - [NextArticle-Ethik](NextArticle/README.de.md)
 
-- [Ethikregeln für KI-Unterstützung](AI-ASSISTANCE.de.md)
+- [Ethikregeln für KI-Unterstützung](NextEthics/AI-ASSISTANCE.de.md)

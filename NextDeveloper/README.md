@@ -1,14 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md)
 
-# NextDeveloper: Synthetic-data preview rule
+# NextDeveloper working rules
 
-When a development preview uses synthetic data for a planned module whose real integration is missing or not yet verified, put a compact red label beside the sample content. The only visible text in the label is the canonical module name, for example `NextMessage`. The label marks the integration gap; it does not say the live service is offline. Describe its meaning in a localized accessible name or tooltip, not in a repeated paragraph.
-
-- Enable examples only in explicitly selected development previews. Do not substitute them for real account data, unread counts, approvals or delivery receipts in a normal session. They must not send real messages, create real approvals or affect operational metrics.
-- In reviews, verify both paths: the sample has its marker, while the normal route has no synthetic content. Cover keyboard use, theme contrast and text alternatives so color is not the only way to understand the state.
-- Remove the sample marker from the normal feature only after authorized tests verify the real flow, access restrictions and failure states. Keep isolated fixtures available for development. An example is not release evidence.
-
-This documents a development rule. It does not approve a deployment, grant access, or record a NextCouncil decision.
+Follow the [NextDesign labeling rule for synthetic previews](../NextDesign/README.md). Do not treat synthetic data as real records or release evidence.
 
 ## Default: development and test only
 
@@ -20,11 +14,10 @@ NextLife work remains in development and test until Murat Delen explicitly annou
 
 ## Human-centered software development with AI
 
-1. **One working root.** Keep module checkouts in the agreed Human Centered Computing workspace. Use each module's named checkout as its source of truth. Use the designated `CHATGPT` folder for ChatGPT scratch work and `GEMINE` for Gemini scratch work; do not create parallel working roots or build from scratch, archive, or temporary copies.
-2. **Start from GitHub.** Synchronize the intended branch without overwriting local work. Apply changes to the owning module checkout. NextLife owns its Java backend, and NextDesign owns the shared Angular UI.
-3. **Rebuild and verify on `http://nextlife.localhost/`.** Build Docker from those exact checkouts, then verify that the browser serves the new revision. The assistant and human each review the real entry point. Distinguish catalog visibility, container status, and functional verification; an unavailable module must not appear healthy. Use synthetic data and local test accounts only.
-4. **Publish only after human approval.** Do not push a local change, open a pull request for it, or merge it without approval covering the change and the proposed operation. Record the exact source revision, tests, and limitations. Do not send private archives, credentials, or institutional data to GitHub.
-5. **Reinstall from the approved release.** Use NextSetup with an approved, traceable GitHub release for the institution. Verify that the institution's NextLife address serves that revision and validate sign-in and the affected modules. A local test or a GitHub merge does not authorize a production rollout. Keep existing data volumes and verified backups; do not reuse the archive as a build source.
+1. [Local source, Docker and browser verification](localhost/README.md).
+2. [Human advance approval and its scope](APPROVAL-AND-PREAPPROVAL.md).
+3. [GitHub review and main-branch safeguards](github/pull-requests.md).
+4. **Verify installation from the approved NextSetup release.** At the institution’s target address, validate the revision, sign-in and affected modules. A local test or merge is not production authorization. Preserve existing data volumes and verified backups.
 
 Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (restricted access). Keep case records in NextEvidence; NextEthics records the rule and the reference only.
 

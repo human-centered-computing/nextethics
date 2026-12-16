@@ -6,6 +6,8 @@
 
 Build each module from its assigned canonical Git checkout. Record the repository, branch, commit, artifact identifier, and exact address. Verify the result in a browser at the actual NextLife localhost address used by the person. A separate checkout, old artifact, or different-port pretest is not delivery. Preserve existing edits. Keep temporary files, tests, and reports in the user-designated workspace.
 
+Apply changes to the owning repository and synchronize the intended branch without overwriting local edits. NextLife owns the Java backend; NextDesign owns the shared Angular UI. Use designated `CHATGPT` or `GEMINE` folders for scratch work. Do not create parallel working roots or build from scratch copies or archives.
+
 ## Showing the result
 
 After a module update, give the verified result with its actual localhost link. Do not present a NextAPI pretest or any other alternate port as the product address. Distinguish live status, isolated tests, and unavailable dependencies.

@@ -25,7 +25,7 @@ Beklenen faydayı, olası zararları, koruyucu önlemleri ve takip adımlarını
 
 NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürümlü kurallara dönüştürüldüğü ve uygulanmasının kontrol edildiği alandır. Karar yetkisi NextCouncil insan kurulunda kalır. Mevcut arayüz salt okunur pilottur: canlı kurul karar bağlantısı, uydurulmuş karar veya otomatik onay yoktur. NextAI teknik gözlemleri kurul kararlarından ayrı gösterilir.
 
-[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
+[Decision and control contract](NextCouncil/COUNCIL-DECISIONS.md) · [Türkçe](NextCouncil/COUNCIL-DECISIONS.tr.md)
 
 [NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)
 
@@ -33,13 +33,33 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 
 ![NextEthics: Kuralları ve önlemleri belgeler. Kabul edilen önlemler.](assets/module-relationships.tr.svg)
 
-- [NextArticle etik kuralları](NextArticle/README.tr.md)
-- [NextTeach öğrenme etiği](NextTeach/README.tr.md)
+## Kategorili kural dizini
 
-- [Yapay zekâ desteğinin etik kuralları](AI-ASSISTANCE.tr.md)
+Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. Kural eklenir, taşınır veya değiştirilirse aynı değişiklikte bu dizini iki dilde güncelleyin. İnsan onayı, Kurul yürürlüğü ve uygulama kanıtı ayrı kayıtlardır.
 
-- [Kural kaydı: dil ve insan onayı](docs/RULE-REGISTER.tr.md) · [English](docs/RULE-REGISTER.md)
-- [İnsan Merkezli Bilişim ilkeleri](docs/HUMAN-CENTERED-PRINCIPLES.tr.md) · [English](docs/HUMAN-CENTERED-PRINCIPLES.md)
-- [Katkı etiği: zamandan bağımsız emek ve paylaşım izni](docs/CONTRIBUTION-ETHICS.md#tr)
-- [NextDeveloper: Örnek veri önizleme kuralı](NextDeveloper/README.tr.md) · [English](NextDeveloper/README.md)
-- [NextDesign: Önizlemede eksik bağlantıyı işaretleme](NextDesign/README.tr.md) · [English](NextDesign/README.md)
+### Ortak ilkeler ve yapay zekâ etiği
+
+- [İnsan Merkezli Bilişim ilkeleri](NextEthics/HUMAN-CENTERED-PRINCIPLES.tr.md)
+- [Yapay zekâ desteği](NextEthics/AI-ASSISTANCE.tr.md)
+- [Dil standardı ve kural kaydı (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.tr.md)
+
+### Kurul kararları ve insan onayı
+
+- [NextCouncil karar akışı ve yürürlük](NextCouncil/COUNCIL-DECISIONS.tr.md)
+- [NextDeveloper: Ön onay ve sonraki onay](NextDeveloper/APPROVAL-AND-PREAPPROVAL.tr.md)
+
+### Geliştirme, GitHub ve önizleme
+
+- [NextDeveloper: Geliştirme ve test](NextDeveloper/README.tr.md)
+- [NextDeveloper: Localhost çalışma kuralları](NextDeveloper/localhost/README.tr.md)
+- [NextDeveloper: PR inceleme ve ana dal korumaları](NextDeveloper/github/pull-requests.tr.md)
+- [NextDesign: Önizlemede bağlantı eksiğini işaretleme](NextDesign/README.tr.md)
+
+### Katılım, araştırma ve öğrenme
+
+- [NextContribution: Katkı, emek ve paylaşım izni](NextContribution/CONTRIBUTION-ETHICS.md#tr)
+- [NextAgora: Tartışma, kanıt ve itiraz](NextAgora/README.tr.md)
+- [NextArticle: Yayın etiği](NextArticle/README.tr.md)
+- [NextArticle: Yazar kuralları](NextArticle/Authors/README.tr.md)
+- [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
+- [NextTeach: Öğrenme etiği](NextTeach/README.tr.md)

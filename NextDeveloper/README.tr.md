@@ -1,14 +1,8 @@
 [English](README.md) · [Türkçe](README.tr.md)
 
-# NextDeveloper: Örnek veri önizleme kuralı
+# NextDeveloper çalışma kuralları
 
-Planlanan bir modülün gerçek bağlantısı eksikse veya henüz doğrulanmadıysa ve geliştirme önizlemesinde örnek veri kullanılıyorsa, içeriğin yanına küçük kırmızı bir etiket koy. Etikette yalnız modülün standart adı görünür: örneğin `NextMessage`. Etiket bağlantı eksiğini gösterir; canlı servisin çevrimdışı olduğu anlamına gelmez. Açıklamayı sayfaya tekrar tekrar yazma; erişilebilir ada veya araç ipucuna ekle.
-
-- Örnekleri yalnızca bilerek açılan geliştirme önizlemelerinde göster. Normal oturumda gerçek kayıt, okunmamış sayısı, onay veya teslim bilgisi yerine kullanma. Örnekler gerçek mesaj göndermemeli, onay oluşturmamalı ve ölçümleri etkilememeli.
-- İncelemede iki yolu da sınayın: Önizlemede etiket görünür, normal ekranda örnek veri görünmez. Klavyeyle kullanımı, tema kontrastını ve rengin tek başına anlam taşımamasını kontrol edin.
-- Normal özelliğe geçmeden önce gerçek akışı, erişim sınırlarını ve hata durumlarını yetkili testlerle doğrulayın. İzole örnekler geliştirme için kalabilir. Örnek veri, yayına hazır olunduğunun kanıtı değildir.
-
-Bu bir geliştirme kuralıdır; yayın onayı, erişim yetkisi veya NextCouncil kararı değildir.
+Geliştirme önizlemelerinde [örnek veri etiketi için NextDesign kuralını](../NextDesign/README.tr.md) uygulayın. Sentetik veriyi gerçek kayıt veya yayın kanıtı olarak sunmayın.
 
 ## Varsayılan: geliştirme ve test ortamı
 
@@ -20,11 +14,10 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 
 ## Yapay zekâyla insan merkezli yazılım geliştirme kuralları
 
-1. **Tek çalışma kökü.** Modüllerin kopyalarını belirlenen Human Centered Computing çalışma alanında tut. Her modülün kaynağı kendi adlı klasörüdür. Taslaklar için ChatGPT’ye ayrılmış `CHATGPT` veya Gemini’ye ayrılmış `GEMINE` klasörünü kullan; paralel çalışma kökü açma. Taslak, arşiv veya geçici kopyalardan derleme yapma.
-2. **GitHub’dan başla.** Yerel işlerin üzerine yazmadan ilgili dalı eşitle ve değişikliği modülün kendi klasöründe yap. NextLife Java arka ucu, NextDesign ortak Angular arayüzü yönetir.
-3. **`http://nextlife.localhost/` adresinde yeniden derle ve doğrula.** Docker’ı tam bu klasörlerden derle. Tarayıcıda yeni sürümün sunulduğunu doğrula. Hem yapay zekâ hem insan gerçek kullanım noktasından ayrı ayrı test eder. Menüde görünme, konteynerin çalışması ve işlevin doğrulanması farklıdır; hazır olmayan modülü sağlıklı gösterme. Yalnız sentetik veri ve yerel test hesabı kullan.
-4. **İnsan onayından sonra yayımla.** Değişiklik ve yapılacak işlem onaylanmadan GitHub’a gönderme, PR açma veya ana dala birleştirme yapma. Kesin sürümü, testleri ve eksikleri kaydet. Özel arşiv, parola ve kurum verisini GitHub’a gönderme.
-5. **Onaylı sürümü NextSetup ile yeniden kur ve doğrula.** Kurum için izlenebilir, onaylı GitHub sürümünü kullan. Kurumun NextLife adresinde (Harran için `nextlife.harran.edu.tr`) o sürümün sunulduğunu, girişin ve değişen modüllerin çalıştığını doğrula. Yerel test veya GitHub birleştirmesi canlıya geçiş onayı değildir. Veri birimlerini ve doğrulanmış yedekleri koru; arşivi kaynak olarak kullanma.
+1. [Yerel kaynak, Docker ve tarayıcı doğrulaması](localhost/README.tr.md).
+2. [İnsan ön onayı ve kapsam sınırı](APPROVAL-AND-PREAPPROVAL.tr.md).
+3. [GitHub incelemesi ve ana dal korumaları](github/pull-requests.tr.md).
+4. **Onaylı sürümü NextSetup ile yeniden kur ve doğrula.** Kurumun hedef adresinde doğru revizyonu, giriş ve değişen modülleri doğrula. Yerel test ya da birleştirme canlıya geçiş izni değildir. Mevcut veri birimlerini ve doğrulanmış yedekleri koru.
 
 Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (erişim kısıtlı). Deneyim ve kanıtları NextEvidence’da sakla; NextEthics’e yalnız kuralı ve referansı yaz.
 
