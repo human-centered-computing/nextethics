@@ -24,7 +24,7 @@ class RuleRegisterTest(unittest.TestCase):
         expected = set()
         for module in modules:
             for path in (ROOT / module).rglob("*.md"):
-                if not path.name.endswith((".de.md", ".tr.md")):
+                if not any(path.name.endswith(f".{locale}.md") for locale in LOCALES - {"en"}):
                     expected.add(path.relative_to(ROOT).as_posix())
         for name, heading in (("README.md", "Categorized rule directory"),
                               ("README.tr.md", "Kategorili kural dizini")):
@@ -35,6 +35,17 @@ class RuleRegisterTest(unittest.TestCase):
                 self.assertTrue((ROOT / ref).is_file(), ref)
             normalized = {ref.replace(".tr.md", ".md") for ref in refs}
             self.assertEqual(normalized, expected, name)
+
+    def test_nextdeveloper_commands_follow_the_ten_language_standard(self):
+        folder = ROOT / "NextDeveloper" / "ai-commands"
+        names = {"README.md"} | {f"README.{lang}.md" for lang in LOCALES - {"en"}}
+        self.assertEqual({p.name for p in folder.glob("README*.md")}, names)
+        commands = ("bitenler", "github gönder", "github gönder onaylı", "localhost göster", "rapor ver", "`onay`", "onay listele")
+        proposal_ids = ("ND-PROP-001", "ND-PROP-002", "ND-PROP-003")
+        for name in sorted(names):
+            text = (folder / name).read_text(encoding="utf-8")
+            for phrase in commands + proposal_ids:
+                self.assertIn(phrase.lower(), text.lower(), name)
 
     def test_all_repository_markdown_paths_resolve(self):
         for path in ROOT.rglob("*.md"):

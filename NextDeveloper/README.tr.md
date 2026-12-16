@@ -28,3 +28,5 @@ Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 ## Localhost geliştirici kuralları
 
 [Yerel çalışma kurallarının tek kaynağı](localhost/README.tr.md).
+
+[Yapay zekâ komutları](ai-commands/README.tr.md)

@@ -54,6 +54,9 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [NextDeveloper: Localhost working rules](NextDeveloper/localhost/README.md)
 - [NextDeveloper: PR review and main-branch safeguards](NextDeveloper/github/pull-requests.md)
 - [NextDesign: Mark missing preview integrations](NextDesign/README.md)
+- [NextDeveloper: AI commands and status report](NextDeveloper/ai-commands/README.md)
+
+- [NextDeveloper: Analysis approval and automatic NextRoadmap visibility](NextDeveloper/analysis/README.md)
 
 ### Participation, research and learning
 

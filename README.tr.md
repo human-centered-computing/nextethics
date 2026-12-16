@@ -54,6 +54,9 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 - [NextDeveloper: Localhost çalışma kuralları](NextDeveloper/localhost/README.tr.md)
 - [NextDeveloper: PR inceleme ve ana dal korumaları](NextDeveloper/github/pull-requests.tr.md)
 - [NextDesign: Önizlemede bağlantı eksiğini işaretleme](NextDesign/README.tr.md)
+- [NextDeveloper: Yapay zekâ komutları ve durum raporu](NextDeveloper/ai-commands/README.tr.md)
+
+- [NextDeveloper: Analiz onayı ve otomatik NextRoadmap görünürlüğü](NextDeveloper/analysis/README.tr.md)
 
 ### Katılım, araştırma ve öğrenme
 
