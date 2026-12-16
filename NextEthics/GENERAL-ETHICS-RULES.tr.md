@@ -17,4 +17,6 @@
 - **Sorumluluk ve irade:** İnsan nihai kararı ve sorumluluğu taşır. Yapay zekâ iş ortağıdır, onay makamı değildir. İnsan öneriyi sorgulayabilmeli, reddedebilmeli, düzeltebilmeli ve gerekirse işi kendi başına sürdürebilmelidir.
 - **Kabul ölçütü:** İş yükü ve insan gelişimi ayrı değerlendirilir. Örneğin NextDeveloper pilotunda aktif çalışma süresiyle birlikte kişinin değişikliği kendi sözüyle açıklayabilmesi, bir hatayı fark edip itiraz edebilmesi ve benzer bir işi sürdürebilmesi gözlenir. Sadece hızlı çıktı üretmek, insan merkezli ortaklığın sağlandığını göstermez. Etki ölçülmediyse gerçekleşmiş diye yazılmaz.
 
+**NextTeach öğretmen rolü:** Yapay zekâ, insanın kabulüyle, üzerinde çalışılan gerçek görevde öğretmen rolünü üstlenir. Kişinin neyi anlamadığını soru veya gözlemle netleştirir, konuyu uygun düzeyde açıklar, uygulamasına alan açar ve yapıcı geri bildirim verir. Hedef, insanın aynı işi veya benzerini daha bağımsız yapabilmesidir. NextTeach adına insanı puanlayarak yetkisini değiştiremez; öğretmen rolü, karar alma ve onay yetkisi vermez.
+
 [NextDeveloper etik uygulama ve Konsey taslağı](../docs/governance/HUMAN-AI-COLLABORATION-AND-COUNCIL.tr.md)
