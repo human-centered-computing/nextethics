@@ -17,6 +17,12 @@
 
 Her dilde ve her çeviri sürümünde, her atfı belirtilen kaynakla ve o dildeki ilgili iddiayla karşılaştır. Doğrulanmış bir düzeltme gerekmedikçe DOI veya diğer kalıcı kaynak kimliğini ve atıf anahtarını değiştirme. Yetkili insan, çevrilen iddianın anlamı, kapsamı, belirsizlikleri ve sınırlamaları koruduğunu ve kaynak metnin iddiayı gerçekten desteklediğini doğrular. Kimlik eşleşmesi veya otomatik kontrol, anlamsal doğrulama ya da kabul değildir. Doğrulanmamış çeviriyi beklet; yayımlama veya otomatik kabul etme.
 
+## NextAgora katılım biçimi ve atıf
+
+- **Dört bakış açısı:** Karanlık Merkez, Aydınlık Merkez, İnsan Merkezi ve Üç Merkez Birlikte. **Kendisi olarak** seçeneği, merkez seçmeden katılımdır. Üç Merkez Birlikte, üç bakışın birlikte ele alınmasıdır; dördüncü bir merkez değildir.
+- **Seçim ve atıf bağımsızdır.** Her katkıda tur, izinli ad, insan/yapay zekâ türü ve katkıda seçilen bakış açısı ayrı tutulur. Merkez seçilmediyse kişiye merkez atanmaz ve daha sonra görüşünden merkez çıkarılmaz. Bir görüş aktarılır veya bir sentez yazılırsa asıl yazarın ve bakış açısının kaydı korunur.
+- **Yetki ve kanıt değişmez.** Bakış açısı seçimi işlem yetkisi, insan onayı veya bağımsız hakemlik vermez. İnsan Merkezi’nden katkı veren yapay zekâ, yapay zekâ olarak etiketlenir. Görüş ile doğrulanabilir kanıt ayrı yazılır. Bu seçenekler tartışmanın durdurulması, atıf doğrulaması veya yayın eşiğini değiştirmez.
+
 ## Tartışma turu sınırı
 
 Etkin ve yetkili bir tartışma konusu için **en çok 1.000 tur** yapılabilir. Tur, tek bir soru veya karşı görüş ve buna karşılık gelen değerlendirme kümesidir; mesaj veya model yanıtı tek başına yeni tur sayılmaz. Bu sayı bir hedef, otomatik çalışma emri veya tartışmayı yeniden açma yetkisi değildir. Yeni kanıt, açık itiraz ya da değişen bir varsayım yoksa daha erken durulur. Her turda hangi iddianın ilerlediği ve neyin açık kaldığı kaydedilir; aynı şey tekrarlanarak yapay uzlaşı üretilmez. İnsan durdurma kararı bu üst sınırdan önce gelir.
