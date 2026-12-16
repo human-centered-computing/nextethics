@@ -9,7 +9,7 @@ LOCALES = {"en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"}
 class RuleRegisterTest(unittest.TestCase):
     def test_both_editions_have_all_states_and_locales(self):
         for name in ("RULE-REGISTER.md", "RULE-REGISTER.tr.md"):
-            path = ROOT / "docs" / name
+            path = ROOT / "NextEthics" / name
             text = path.read_text(encoding="utf-8")
             rows = re.findall(r"^\| `([A-Z_]+)` \|", text, flags=re.M)
             self.assertEqual(set(rows), STATES, name)
@@ -17,6 +17,32 @@ class RuleRegisterTest(unittest.TestCase):
             self.assertEqual(set(re.findall(r"`([a-z][A-Za-z-]+)`", text)), LOCALES, name)
             for ref in re.findall(r"\]\(([^:)]+)\)", text):
                 self.assertTrue((path.parent / ref).is_file(), ref)
+
+    def test_directory_is_complete_and_bilingual(self):
+        modules = {"NextEthics", "NextCouncil", "NextContribution", "NextAgora",
+                   "NextArticle", "NextDeveloper", "NextDesign", "NextTeach"}
+        expected = set()
+        for module in modules:
+            for path in (ROOT / module).rglob("*.md"):
+                if not path.name.endswith((".de.md", ".tr.md")):
+                    expected.add(path.relative_to(ROOT).as_posix())
+        expected.add("NextTeach/README.tr.md")
+        for name, heading in (("README.md", "Categorized rule directory"),
+                              ("README.tr.md", "Kategorili kural dizini")):
+            directory = (ROOT / name).read_text(encoding="utf-8").split(f"## {heading}\n", 1)[1]
+            refs = re.findall(r"\]\(([^#)]+)(?:#[^)]+)?\)", directory)
+            self.assertEqual(len(refs), len(set(refs)), name)
+            for ref in refs:
+                self.assertTrue((ROOT / ref).is_file(), ref)
+            normalized = {ref if ref.startswith("NextTeach/") else ref.replace(".tr.md", ".md") for ref in refs}
+            self.assertEqual(normalized, expected, name)
+
+    def test_all_repository_markdown_paths_resolve(self):
+        for path in ROOT.rglob("*.md"):
+            if ".git" in path.parts:
+                continue
+            for ref in re.findall(r"\]\(([^#):]+)(?:#[^)]+)?\)", path.read_text(encoding="utf-8")):
+                self.assertTrue((path.parent / ref).exists(), f"{path.relative_to(ROOT)}: {ref}")
 
 if __name__ == "__main__":
     unittest.main()

@@ -25,7 +25,7 @@ Records intended benefit, potential harms, safeguards and follow-up. Ethical ana
 
 NextEthics is the workspace where NextCouncil human decisions are displayed, translated into versioned rules and checked for implementation. Human decision authority remains in NextCouncil. The current interface is a read-only pilot: no live Council decision connector, no fabricated decisions and no automatic approval. Technical NextAI observations are explicitly separate from Council decisions.
 
-[Decision and control contract](docs/COUNCIL-DECISIONS.md) · [Türkçe](docs/COUNCIL-DECISIONS.tr.md)
+[Decision and control contract](NextCouncil/COUNCIL-DECISIONS.md) · [Türkçe](NextCouncil/COUNCIL-DECISIONS.tr.md)
 
 [NextLife workspace](https://nextlife.harran.edu.tr/nextethics) · [API and documents](https://nextlife.harran.edu.tr/nextdeveloper/nextethics)
 
@@ -33,16 +33,33 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 
 ![NextEthics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
 
-- [NextArticle ethics](NextArticle/README.md)
+## Categorized rule directory
 
-- [AI assistance rules](AI-ASSISTANCE.md)
+The full text lives in the owning module’s folder; this page is an index only. When adding, moving or changing a rule, update both editions of this directory in the same change. Human confirmation, Council activation and implementation evidence are separate records.
 
-## Repository governance
+### Shared principles and AI ethics
 
-- [Pull request review and temporary exceptions](docs/governance/pull-requests.md) · [Türkçe](docs/governance/pull-requests.tr.md)
+- [Human-Centered Computing principles](NextEthics/HUMAN-CENTERED-PRINCIPLES.md)
+- [AI assistance](NextEthics/AI-ASSISTANCE.md)
+- [Language standard and rule register (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.md)
 
-- [Rule register: language and human approval](docs/RULE-REGISTER.md) · [Türkçe](docs/RULE-REGISTER.tr.md)
-- [Human-Centered Computing principles](docs/HUMAN-CENTERED-PRINCIPLES.md) · [Türkçe](docs/HUMAN-CENTERED-PRINCIPLES.tr.md)
-- [Contribution ethics](docs/CONTRIBUTION-ETHICS.md)
-- [NextDeveloper: Synthetic-data preview rule](NextDeveloper/README.md) · [Türkçe](NextDeveloper/README.tr.md)
-- [NextDesign: Mark missing integrations in previews](NextDesign/README.md) · [Türkçe](NextDesign/README.tr.md)
+### Council decisions and human approval
+
+- [NextCouncil decision lifecycle and activation](NextCouncil/COUNCIL-DECISIONS.md)
+- [NextDeveloper: Advance and subsequent approval](NextDeveloper/APPROVAL-AND-PREAPPROVAL.md)
+
+### Development, GitHub and previews
+
+- [NextDeveloper: Development and testing](NextDeveloper/README.md)
+- [NextDeveloper: Localhost working rules](NextDeveloper/localhost/README.md)
+- [NextDeveloper: PR review and main-branch safeguards](NextDeveloper/github/pull-requests.md)
+- [NextDesign: Mark missing preview integrations](NextDesign/README.md)
+
+### Participation, research and learning
+
+- [NextContribution: Contribution, effort and consent](NextContribution/CONTRIBUTION-ETHICS.md#en)
+- [NextAgora: Discussion, evidence and dissent](NextAgora/README.md)
+- [NextArticle: Publication ethics](NextArticle/README.md)
+- [NextArticle: Author rules](NextArticle/Authors/README.md)
+- [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)
+- [NextTeach: Learning ethics (Turkish)](NextTeach/README.tr.md)
