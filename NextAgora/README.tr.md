@@ -24,6 +24,12 @@ Yetkili her kaynak sürümünü, erişim ve veri işleme denetimlerinden sonra d
 
 Her çeviriyi özgün sürüme bağla; çeviri sürümünü, dilini, kaynağını ve inceleme durumunu koru. Kalıcı iddia, atıf ve kanıt kimliklerini, kaynak sürümlerini, atfı, belirsizliği ve sınırlamaları değiştirme. Her dilde ve her revizyonda atıf kimliklerini denetle; çeviriyi incelendi olarak işaretlemeden önce anlamı ve atfın iddiayla ilgisini yetkili insan doğrulasın. Kaynak değiştiğinde önceki çevirileri eski olarak işaretle, geçmişi koru ve yeni makine taslakları üret; incelenmiş çeviriyi sessizce değiştirme. Kopya ve türevlerin erişimi aynı kapsamda veya daha dar olsun. Bu proje iş akışı standardıdır; çeviri sistemi, on dil arayüzü veya otomatik yayın devrede demek değildir. Bu kural sayfası şu anda İngilizce, Türkçe ve Almanca sunulur.
 
+**Yerelleştirilmiş tur görünümleri yeni tartışma değildir.** İngilizce varsayılan okuma yolu `rands/`; çeviri görünümleri dil son eki alır (örneğin `rands-tr/` ve `rands-fr/`). Konu, tur, katkı, kaynak sürümü ve kanıt kimliği ortak kalır. Çeviri atfı veya erişimi değiştiremez, özgün kaydın yerine geçemez ve kısıtlı kanıtı çoğaltamaz. Yetkili kişi özgün metni yerelleştirilmiş arayüzden düzenlerse tek yetkili kaynak sürümü güncellenir; çeviriler ona bağlanır.
+
+## Kişisel kitap bağlantısı ve isteğe bağlı yapay zekâ desteği
+
+Tartışmayı kişisel kitaba yalnız kitap sahibinin açık işlemiyle ve iki taraf için gerekli erişimle bağla. Bağlantı varsayılan olarak özel ve ayrı kaldırılabilir olsun. Bağlantıyı açarken güncel konu, kurum ve hedef kitle izinlerini yeniden değerlendir. Erişim kaybından sonra kısıtlı üstveriyi gösterme. Bağlantı erişim sağlamaz; kopyalama, yayın, özel notları tartışmaya gönderme veya içeriği NextAI’a ya da başka sağlayıcıya aktarma izni değildir. NextLife’ta AI desteği isteğe bağlıdır; yalnız insanla ilerleme yolu açık kalır. Ayrı yetkilendirilmiş ve uygun kapsamlı desteği izinli yoldan iste; paylaşımdan ve kararlardan insan sorumludur. Ürün planı veya arşiv dosyası bu kontrollerin çalıştığını kanıtlamaz.
+
 ## Her tur kapanışında aynı LaTeX makale taslağını güncelle
 
 **Önerilen NextAgora kuralı.** Bu iş akışı, NextCouncil onayı kaydetmez ve mevcut yayın veya araştırma etiği koşullarını değiştirmez.
