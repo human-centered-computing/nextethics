@@ -19,6 +19,8 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 3. [GitHub incelemesi ve ana dal korumaları](github/pull-requests.tr.md).
 4. **Onaylı sürümü NextSetup ile yeniden kur ve doğrula.** Kurumun hedef adresinde doğru revizyonu, giriş ve değişen modülleri doğrula. Yerel test ya da birleştirme canlıya geçiş izni değildir. Mevcut veri birimlerini ve doğrulanmış yedekleri koru.
 
+[**Kullanımdan kalkmış bileşenleri etkin sistemlerden çıkar**](RETIRE-OBSOLETE-COMPONENTS.tr.md).
+
 Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (erişim kısıtlı). Deneyim ve kanıtları NextEvidence’da sakla; NextEthics’e yalnız kuralı ve referansı yaz.
 
 [NextDesign: Tasarım kuralı](../NextDesign/README.tr.md)

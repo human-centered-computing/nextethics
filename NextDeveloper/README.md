@@ -19,6 +19,8 @@ NextLife work remains in development and test until Murat Delen explicitly annou
 3. [GitHub review and main-branch safeguards](github/pull-requests.md).
 4. **Verify installation from the approved NextSetup release.** At the institution’s target address, validate the revision, sign-in and affected modules. A local test or merge is not production authorization. Preserve existing data volumes and verified backups.
 
+[**Retire obsolete components from active systems**](RETIRE-OBSOLETE-COMPONENTS.md).
+
 Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/9f500408fb86ba9234809af53b12ccee65e9c028/evidence/nextdeveloper/human-ai/ETH-E002.md) (restricted access). Keep case records in NextEvidence; NextEthics records the rule and the reference only.
 
 [NextDesign: Design guidance](../NextDesign/README.md)
