@@ -62,7 +62,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 ### Participation, research and learning
 
 - [NextContribution: Contribution, effort and consent](NextContribution/CONTRIBUTION-ETHICS.md#en)
-- [NextAgora: Discussion lifecycle, evidence and manuscript](NextAgora/README.md)
+- [NextAgora: Discussion lifecycle, languages, evidence and manuscript](NextAgora/README.md)
 - [NextArticle: Publication ethics](NextArticle/README.md)
 - [NextArticle: Author rules](NextArticle/Authors/README.md)
 - [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)
