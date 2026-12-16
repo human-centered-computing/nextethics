@@ -4,6 +4,10 @@
 
 Önce ortak kuralları uygula. Kanıt ile model önerisini ayır; karşı görüşü ve kaynak sürümünü koru. Özel makale, kişisel veri veya kısıtlı alıntıyı açık tartışmaya koyma. Hazırlık sonucu insan onayı değildir; her yeni paket için yeni yazar kararı iste ve yetki kaydedilmeden devretme. Kaynak veya görünürlük doğrulanamıyorsa paylaşmak yerine sınırı bildir.
 
+## Her turda bakış açısı seçenekleri
+
+[Tur kayıt kuralı (protokol taslağı)](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.tr.md#nextagora-katılım-biçimi-ve-atıf): `Dark Center` (Karanlık Merkez), `Light Center` (Aydınlık Merkez), `Human Center` (İnsan Merkezi), `Three Centers Together` (Üç Merkez Birlikte); ayrı seçenek `Free / As Oneself` (Serbest / Kendisi olarak). Yalnızca gerçek seçimi yaz; **Doğrulanmış katkı yok** ile **Seçim kaydı yok** farklıdır. Görüş, kanıt veya insan onayı değildir.
+
 ## Tur sonunda ayrı hazırlık kontrolleri
 
 İncelenen paket sürümü için iki durumu ayrı kaydet: **hazır**, **hazır değil** veya **doğrulanamadı**. Her biri için dayanakları, açık eksikleri ve karar yetkisini belirt. Bir kaydın bulunmamasını, işlemin yapılmadığına ya da onaylandığına kanıt sayma.

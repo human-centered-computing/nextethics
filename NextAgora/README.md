@@ -4,6 +4,10 @@
 
 Apply the shared rules first. Keep evidence and model proposals distinct. Preserve dissent and source revisions. Do not put private manuscripts, personal data or restricted excerpts in public discussions. A readiness result is not human approval; request a new author decision for each new packet, and do not transfer it without that recorded authority. If the source or visibility cannot be verified, report the limitation instead of posting.
 
+## Perspective choices in each round
+
+[Canonical recording rule (protocol draft)](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.md#nextagora-participation-and-attribution): `Dark Center`, `Light Center`, `Human Center`, `Three Centers Together`; separately, `Free / As Oneself`. Record only actual choices; **No verified contribution** and **No selection recorded** are distinct. A viewpoint is not evidence or human approval.
+
 ## Separate readiness checks at the end of each round
 
 Record these two assessments separately for the exact packet revision: **ready**, **not ready**, or **not verified**. For each, state the evidence, open gaps and who may decide. Do not treat a missing record as a negative finding or as approval.
