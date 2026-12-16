@@ -47,3 +47,5 @@ Deneyim ve kanıt: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https:/
 - **Yerel durum ve yetki**: Yerel elle başlatma, NextSetup kurulumu sayılmaz. Docker’da çalışan, durmuş, kurulu olmayan ve durumu doğrulanamayan servisleri ayrı göster. Normal gezinti erişime göre kalır; yönetici envanterinde tüm modüller durumlarıyla listelenebilir, ancak görünürlük işlem veya veri erişimi izni vermez.
 - **Kurum kurulumu**: NextSetup, onaylı GitHub sürümleri veya sabitlenmiş imajlarla ayrı bir kurum kurulumu yapar. Her modülün sağlık, giriş ve temel kullanım kontrolleri temiz kurulumda tekrarlanır. Yerel başarı, kurucunun veya kurum ortamının başarı kanıtı değildir; NextSetup’ın hazır olmaması da yerel geliştirmeyi durdurmaz.
 - İki ortamın durumu ayrı raporlanır. Sağlık kontrolü ile kullanıcı erişimini, kurulum planı ile tamamlanmış kurulumu karıştırma. Başarıları ve başarısızlıkları kaydet; vaka ve kanıtları NextEvidence’da tut.
+
+Ayrıntılı uygulama ve ön onaylı GitHub teslimi: [Yerel kod geliştirme standardı](localhost/README.tr.md).

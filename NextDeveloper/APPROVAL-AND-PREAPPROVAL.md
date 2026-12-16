@@ -14,3 +14,5 @@ NextAI and other AI systems cannot grant human approval or approve their own wor
 1. The implementer records the objective, exact revision, changed files, reproducible tests, failed attempts and unverified work.
 2. A separate reviewer reproduces a material outcome, preferably through the actual entry point the person will use. Evidence from a different version or only a simulation is labeled as such. Insufficient evidence is not reported as done.
 3. Record verified and unverified results in the applicable NextEvidence module category without changing their access level. If new human approval is required, include verified evidence and its limits with the decision summary. Do not repeat a still-valid advance approval for the same scope; advance approval does not waive evidence or independent verification. AI verification is not human approval.
+
+For implementation and merge details, see the [localhost standard](localhost/README.md).

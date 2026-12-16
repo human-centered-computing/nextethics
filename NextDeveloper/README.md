@@ -47,3 +47,5 @@ Case and evidence: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https:/
 - **Local status and permissions**: A manual local start is not a NextSetup installation. Distinguish running, stopped, not-installed and unverified Docker services. Ordinary navigation remains permission-scoped; an administrative inventory may list all modules with their status, but visibility grants no operation or data access.
 - **Institutional installation**: NextSetup installs approved GitHub versions or pinned images for a separate institution profile. Repeat service health, sign-in, and essential workflows in a clean installation. Local success is not evidence that the installer or institutional deployment succeeds. Installer readiness does not block local development.
 - Report the environments separately. Do not equate health checks with user access, or a plan with an installation. Record successes and failures, storing case evidence in NextEvidence.
+
+Detailed implementation and preapproved GitHub delivery: [localhost development standard](localhost/README.md).
