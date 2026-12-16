@@ -28,3 +28,5 @@ Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 ## Localhost development rules
 
 [Read the single source of localhost developer rules](localhost/README.md).
+
+[AI commands](ai-commands/README.md)
