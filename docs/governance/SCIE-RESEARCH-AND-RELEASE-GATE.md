@@ -9,6 +9,8 @@
 3. **The human author submits once ready.** The author chooses the journal and decides on the exact manuscript revision. This does not trigger automatic submission by NextArticle or AI. The journal’s own peer review follows its submission process and takes place before journal publication.
 4. **Publication is a separate decision.** SCIE describes journal indexing, not a manuscript label or acceptance guarantee. Any later NextArticle visibility or preprint must respect the journal’s policy and the human author’s decision for that exact release.
 
+**Reference check order:** First verify that each reference exists and establish its provenance: authors, year, DOI or other stable identifier, cited version, and corrections or retractions. Then check subject relevance and how well the evidence supports the specific claim. The author checks first; an authorized independent reviewer assigned after readiness follows the same order. This rule does not authorize assigning a reviewer before readiness.
+
 ## Discussion ceiling
 
 An authorized, open topic may have at most **1,000 deliberation rounds**. A round is a question or objection and its corresponding set of assessments; not every message or model answer is a new round. This is a ceiling, not a target, an automatic execution order, or permission to restart a paused topic. Stop earlier when there is no new evidence, unresolved objection, or changed assumption. Record what moved and what remains open. A human stop takes precedence.
