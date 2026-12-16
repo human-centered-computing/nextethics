@@ -51,6 +51,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 
 ### Geliştirme, GitHub ve önizleme
 
+- [NextDeveloper: Kullanımdan kalkmış bileşenleri etkin sistemlerden çıkar](NextDeveloper/RETIRE-OBSOLETE-COMPONENTS.tr.md)
 - [NextDeveloper: Geliştirme ve test](NextDeveloper/README.tr.md)
 - [NextDeveloper: Localhost çalışma kuralları](NextDeveloper/localhost/README.tr.md)
 - [NextDeveloper: PR inceleme ve ana dal korumaları](NextDeveloper/github/pull-requests.tr.md)

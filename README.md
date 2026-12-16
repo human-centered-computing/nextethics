@@ -51,6 +51,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 
 ### Development, GitHub and previews
 
+- [NextDeveloper: Retire obsolete components from active systems](NextDeveloper/RETIRE-OBSOLETE-COMPONENTS.md)
 - [NextDeveloper: Development and testing](NextDeveloper/README.md)
 - [NextDeveloper: Localhost working rules](NextDeveloper/localhost/README.md)
 - [NextDeveloper: PR review and main-branch safeguards](NextDeveloper/github/pull-requests.md)
