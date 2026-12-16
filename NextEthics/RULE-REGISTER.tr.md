@@ -39,3 +39,7 @@ Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen k
 ## HCC-RES-001: SCIE hazırlığı ve tartışma turları
 
 [Hazırlık, yazara gönderim eşiği, NextAgora duraklatması ve 1.000 tur üst sınırı](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.tr.md). Bu kayıt dış yayın, hakem görevi veya duraklatılmış bir tartışmayı başlatmaz.
+
+## HCC-AI-001: Karşılıklı gelişim
+
+[Genel Etik Kuralları’nda kayıtlı öneri](GENERAL-ETHICS-RULES.tr.md). Murat Delen’in yönlendirmesi kaydedildi; Konsey kararı ve yürürlük tarihi henüz yok.

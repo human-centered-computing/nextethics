@@ -54,3 +54,7 @@ These states are mutually exclusive for an exact revision at a given time. A cha
 ## HCC-RES-001: SCIE readiness and discussion rounds
 
 [Readiness, author submission gate, NextAgora pause and the ceiling of 1,000 rounds](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.md). This record does not start external publication, a review assignment, or a paused discussion.
+
+## HCC-AI-001: Mutual development
+
+[Proposal in the General Ethics Rules](GENERAL-ETHICS-RULES.md). Murat Delen’s direction is recorded; no Council adoption or effective date is recorded.

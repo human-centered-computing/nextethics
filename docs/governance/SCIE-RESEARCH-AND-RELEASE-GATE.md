@@ -20,3 +20,12 @@ For each language and each translated revision, check every citation against the
 An authorized, open topic may have at most **1,000 deliberation rounds**. A round is a question or objection and its corresponding set of assessments; not every message or model answer is a new round. This is a ceiling, not a target, an automatic execution order, or permission to restart a paused topic. Stop earlier when there is no new evidence, unresolved objection, or changed assumption. Record what moved and what remains open. A human stop takes precedence.
 
 Verify journal coverage in the [Clarivate Master Journal List](https://mjl.clarivate.com/).
+
+## NextAgora to NextArticle exit gate
+
+Apply this gate to **every article candidate transferred from NextAgora to NextArticle**, not only SCIE-targeted manuscripts. Clearly labeled uncited philosophical ideas, questions and hypotheses may be debated in NextAgora without being presented as verified facts or automatically transferred.
+
+1. **Verify the reference first.** Confirm title, authorship, date, persistent identifier or pinned version, original content and the relevant passage; check corrections and retractions. A resolvable DOI, a URL or a search excerpt alone is not sufficient.
+2. **Then verify topical relevance and claim support.** Record what the source supports and the applicable scope, numbers, units, assumptions and limitations. Missing, invalid or mismatched required citations block transfer: the candidate stays in Agora. The author supplies a valid source, revises or removes the unsupported claim, and the exact revised version is checked again.
+3. **Repeat per round, language and revision.** Preserve the claim-to-source map across discussion rounds, synthesis, translation and final handoff. The author checks first; an independent reviewer repeats the check once review is authorized. Automation assists but does not approve.
+4. **Passing does not authorize publication.** Record source-by-claim decisions, exact document/language revision, evidence access and the appropriate human decision before transfer. Any SCIE submission, review and publication restrictions remain separate.
