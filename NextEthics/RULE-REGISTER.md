@@ -8,6 +8,7 @@ This register distinguishes a project instruction confirmed by a human from an e
 | --- | --- | --- | --- |
 | HCC-LANG-001 / 2 | HCC-wide: user interfaces, public documentation and stories | Confirmed as a project standard | No verified Council decision recorded here |
 | HCC-GOV-001 / 1 | Intake and activation of proposed rules | Proposal captured; formal decision not recorded | Pending; not a new effective Council rule |
+| HCC-RES-001 / 1 | SCIE-targeted research, submission, and discussion rounds | Project owner direction recorded | Council enactment not verified |
 
 ## HCC-LANG-001: Default and supported languages
 
@@ -49,3 +50,7 @@ This interim instruction does not authorize consequential actions, live deployme
 | `HUMAN_REJECTED` | Stop applying the rejected version. Record the reason in the authorized register, review and revert provisional effects, and create a new version if revised. Never revive the rejected version silently. |
 
 These states are mutually exclusive for an exact revision at a given time. A changed rule is a new version with no inherited disposition. A newer valid rejection prevails over earlier approval. Existing NextCouncil authority and the separate activation, accountability and publication checks remain unchanged.
+
+## HCC-RES-001: SCIE readiness and discussion rounds
+
+[Readiness, author submission gate, NextAgora pause and the ceiling of 1,000 rounds](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.md). This record does not start external publication, a review assignment, or a paused discussion.

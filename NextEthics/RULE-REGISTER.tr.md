@@ -8,6 +8,7 @@ Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kara
 | --- | --- | --- | --- |
 | HCC-LANG-001 / 2 | İnsan Merkezli Bilişim genelinde: arayüzler, kamuya açık belgeler ve hikâyeler | Proje standardı olarak teyit edildi | Doğrulanmış Kurul kararı bu kayıtta yok |
 | HCC-GOV-001 / 1 | Kural önerilerini kaydetme ve yürürlüğe alma | Öneri kaydedildi; resmî karar kaydedilmedi | Beklemede; yeni bir yürürlükteki Kurul kuralı değil |
+| HCC-RES-001 / 1 | SCIE hedefli araştırma, gönderim ve tartışma turu sınırı | Proje sahibi yönlendirmesi kaydedildi | Kurul yürürlüğü doğrulanmadı |
 
 ## HCC-LANG-001: Varsayılan dil ve desteklenen diller
 
@@ -34,3 +35,7 @@ Bu geçici talimat önemli sonuçlar doğuran işlemleri, canlı dağıtımı, y
 | `HUMAN_REJECTED` | Reddedilen sürümü uygulamayı durdur. Gerekçeyi yetkili kayda işle; geçici etkileri incele ve geri al. Düzeltilecekse yeni sürüm aç. Reddedilen sürümü sessizce canlandırma. |
 
 Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen kural yeni sürümdür; önceki sürümün kararı devralınmaz. Daha yeni geçerli ret, eski onaya üstün gelir. NextCouncil’in mevcut yetkisi ve yürürlük, hesap verebilirlik ve yayımlama kontrolleri değişmez.
+
+## HCC-RES-001: SCIE hazırlığı ve tartışma turları
+
+[Hazırlık, yazara gönderim eşiği, NextAgora duraklatması ve 1.000 tur üst sınırı](../docs/governance/SCIE-RESEARCH-AND-RELEASE-GATE.tr.md). Bu kayıt dış yayın, hakem görevi veya duraklatılmış bir tartışmayı başlatmaz.
