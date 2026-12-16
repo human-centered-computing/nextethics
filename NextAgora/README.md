@@ -24,6 +24,12 @@ For every authorized source revision, automatically request direct translations 
 
 Link each translation to the source revision and retain its own version, language, provenance and review state. Preserve stable claim, citation and evidence identifiers, source revisions, attribution, uncertainty and limits. Validate citation identity in every language and revision, then require authorized human verification of meaning and citation relevance before marking a translation reviewed. On source changes, mark prior translations stale, retain their audit history and regenerate drafts; never silently replace a reviewed translation. Keep all copies and derivatives within the same or narrower access boundary. This is the project workflow standard, not evidence that a translator, all ten interfaces, or automatic publication are deployed; this rule page currently has English, Turkish and German editions.
 
+**Localized round views are derived, not new discussions.** Keep `rands/` as the English reading default and use a locale suffix for localized reading folders (for example `rands-tr/` and `rands-fr/`). Keep one topic, round, contribution, source revision and evidence identity. A translation cannot change source attribution or access, become the original, or duplicate restricted evidence. Where an authorized user edits the original via a localized interface, update the one authoritative revision and track translations against it.
+
+## Personal-book references and optional AI support
+
+Link a discussion to a personal book only by the book owner's explicit action and with the required access for both sides. Keep the reference private by default and separately removable. Resolve it under current topic, institution and audience permissions. Do not expose restricted metadata after access is lost. A link neither grants access nor authorizes copying, publishing, posting private notes back, or sending material to NextAI or another provider. In NextLife, AI support must be optional; preserve a human-only path. Request separately authorized, appropriately scoped AI assistance from an allowed route; keep the human accountable for what is posted and for decisions. A product plan or an archived file proves none of these controls is active.
+
 ## Round closure updates the same LaTeX manuscript
 
 **Proposed NextAgora rule.** This workflow does not record NextCouncil approval or modify existing release or research-ethics requirements.
