@@ -24,4 +24,8 @@ Stop for new scope, unexpected automated deployment, failed checks, or changed a
 - The implementer records reproducible evidence and failed attempts. Independent verification should use the actual address the person opens. Mark the work Done only for the verified scope.
 - Save evidence in the matching NextEvidence module category without changing access. Keep credentials and raw institutional data out of reports and GitHub.
 
+Before human testing, record behavior-affecting feature flags and configuration. Do not introduce undisclosed settings, helpers, prebuilt images or special routes. Compare local work with a clean NextSetup installation using the approved GitHub revision before claiming parity.
+
+Case and evidence: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (restricted access).
+
 Related sources: [NextDeveloper rules](../README.md) and [human approval](../APPROVAL-AND-PREAPPROVAL.md).

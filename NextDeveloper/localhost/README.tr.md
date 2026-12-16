@@ -24,4 +24,8 @@ Yeni kapsam, beklenmeyen otomatik dağıtım, başarısız kontrol veya değişe
 - Uygulayan, yeniden çalıştırılabilir kanıtı ve varsa başarısız koşuları sunar. Bağımsız kontrol, mümkünse kullanıcının açacağı gerçek adreste yapılır. Sonuç ancak belirtilen kapsam doğrulanınca “Bitti” sayılır.
 - Raporu ilgili NextEvidence modül klasöründe, mevcut erişim düzeyini koruyarak kaydet. Parola, anahtar ve ham kurum verisini rapora veya GitHub’a koyma.
 
+İnsan testinden önce davranışı etkileyen özellik bayraklarını ve ayarları kaydet. Açıklanmamış ayar, yardımcı servis, hazır imaj veya özel rota kullanma. Yerel çalışma ile aynı onaylı GitHub sürümünün temiz NextSetup kurulumunu karşılaştırmadan eşdeğerlik iddiasında bulunma.
+
+Vaka ve kanıt: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (erişim kısıtlı).
+
 İlgili kaynaklar: [NextDeveloper çalışma kuralları](../README.tr.md) ve [insan onayı](../APPROVAL-AND-PREAPPROVAL.tr.md).

@@ -32,20 +32,6 @@ Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 
 [Human advance and subsequent approval](APPROVAL-AND-PREAPPROVAL.md).
 
-## Rule: Test and release conditions must be verifiable
+## Localhost development rules
 
-Before human testing, disclose and record the revision, local edits, Docker image, active feature flags, service profile, and configuration differences that affect the result. Do not record credentials or private data. Do not change test behavior with an undisclosed setting, added service, prebuilt image, or special route.
-
-Local work and the GitHub/NextSetup installation must reproduce the same user flow from the approved code under equivalent behavior-affecting conditions. If an experiment needs different conditions, disclose them beforehand and do not use its result as release evidence. Reinstall the approved GitHub version cleanly and repeat the same user flow before claiming parity. A current checkout is not evidence that a service is operational.
-
-Case and evidence: [ETH-E003 · NextEvidence / NextDeveloper / Human AI](https://github.com/human-centered-computing/nextevidence/blob/3760d3f8b252b6abb3d89fa2e89c039cd6d90bd9/evidence/nextdeveloper/human-ai/ETH-E003.md) (restricted access).
-
-## Rule: Verify local development and NextSetup installation separately
-
-- **Local development**: Build the module from its assigned canonical checkout and run it in Docker at the requested `http://nextlife.localhost/` address. Do not present another checkout, an old image, or a different-port preview as the requested module’s current build. If more than one repository is involved, identify the module service and shared interface sources separately.
-- **Verify the source**: Record the repository and branch, commit and any local edits, the resulting package or image, and the exact address verified in the browser. Preserve existing local edits. Keep test records, build outputs, temporary patches and reports in the user-designated work area; that area does not replace the canonical product checkout.
-- **Local status and permissions**: A manual local start is not a NextSetup installation. Distinguish running, stopped, not-installed and unverified Docker services. Ordinary navigation remains permission-scoped; an administrative inventory may list all modules with their status, but visibility grants no operation or data access.
-- **Institutional installation**: NextSetup installs approved GitHub versions or pinned images for a separate institution profile. Repeat service health, sign-in, and essential workflows in a clean installation. Local success is not evidence that the installer or institutional deployment succeeds. Installer readiness does not block local development.
-- Report the environments separately. Do not equate health checks with user access, or a plan with an installation. Record successes and failures, storing case evidence in NextEvidence.
-
-Detailed implementation and preapproved GitHub delivery: [localhost development standard](localhost/README.md).
+[Read the single source of localhost developer rules](localhost/README.md).
