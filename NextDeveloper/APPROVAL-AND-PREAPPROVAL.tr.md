@@ -14,3 +14,5 @@ NextAI ve diğer yapay zekâlar insan adına onay oluşturamaz ve kendi işlerin
 1. Uygulayan kişi veya yapay zekâ amaç, kesin sürüm, değişen dosyalar, tekrar edilebilir testler, başarısız denemeler ve doğrulanmamış işleri teslim eder.
 2. Kontrolü yapan kişi veya yapay zekâ önemli bir sonucu bağımsız olarak, mümkünse kişinin kullanacağı gerçek giriş noktasından yeniden doğrular. Bir test farklı sürümde veya yalnız benzetimde çalıştıysa bunu açıkça yazar. Yetersiz kanıt “Bitti” olarak sunulmaz.
 3. Doğrulanan ve doğrulanamayan sonuçları, erişim düzeyini koruyarak NextEvidence’da modül kategorisine kaydet. Yeni insan onayı gerekiyorsa karar özetine doğrulanmış kanıtı ve açık sınırlarını ekle. Aynı kapsam için geçerli ön onay varsa yeniden sorma; ön onay kanıt üretme veya kontrol etme yükümlülüğünü kaldırmaz. Yapay zekâ kontrolü insan onayı yerine geçmez.
+
+Yerel uygulama ve birleşim ayrıntıları: [Localhost standardı](localhost/README.tr.md).
