@@ -19,9 +19,12 @@ Her dilde ve her çeviri sürümünde, her atfı belirtilen kaynakla ve o dildek
 
 ## NextAgora katılım biçimi ve atıf
 
-- **Dört bakış açısı:** Karanlık Merkez, Aydınlık Merkez, İnsan Merkezi ve Üç Merkez Birlikte. **Kendisi olarak** seçeneği, merkez seçmeden katılımdır. Üç Merkez Birlikte, üç bakışın birlikte ele alınmasıdır; dördüncü bir merkez değildir.
-- **Seçim ve atıf bağımsızdır.** Her katkıda tur, izinli ad, insan/yapay zekâ türü ve katkıda seçilen bakış açısı ayrı tutulur. Merkez seçilmediyse kişiye merkez atanmaz ve daha sonra görüşünden merkez çıkarılmaz. Bir görüş aktarılır veya bir sentez yazılırsa asıl yazarın ve bakış açısının kaydı korunur.
-- **Yetki ve kanıt değişmez.** Bakış açısı seçimi işlem yetkisi, insan onayı veya bağımsız hakemlik vermez. İnsan Merkezi’nden katkı veren yapay zekâ, yapay zekâ olarak etiketlenir. Görüş ile doğrulanabilir kanıt ayrı yazılır. Bu seçenekler tartışmanın durdurulması, atıf doğrulaması veya yayın eşiğini değiştirmez.
+**NextCouncil onayı yoksa protokol taslağıdır.** Bu bölüm tur kaydını standartlaştırır; işlem, bilgi paylaşımı veya yayın izni vermez.
+
+- **Ana İngilizce seçenekler:** `Dark Center` (Karanlık Merkez), `Light Center` (Aydınlık Merkez), `Human Center` (İnsan Merkezi), `Three Centers Together` (Üç Merkez Birlikte). Sonuncusu ortak bakıştır, yeni bir merkez değildir. `Free / As Oneself` (Serbest / Kendisi olarak), merkezsiz açık bir katılım tercihidir; beşinci merkez değildir. Çeviriler ana kimlikleri değiştirmez.
+- **Her tur için kaydet.** Dört merkezli seçeneği ve ayrı serbest seçeneği tur kaydında göster. Yalnızca açık seçimi doğrulanabilen katkıları bağla. Bir seçenek için doğrulanmış katkı yoksa **Doğrulanmış katkı yok** yaz; bu, kimsenin onu seçmediği anlamına gelmez. Katkı var ama seçim kaydedilmemiş veya doğrulanamamışsa **Seçim kaydı yok** yaz; bunu `Free / As Oneself` sayma.
+- **Atıf ve kanıtı ayrı tut.** İnsan veya yapay zekâ kökenini, izinli atfı ve gerçekten seçilen bakışı ayrı kaydet. Modelden, kişinin kimliğinden, tartışma yönteminden veya varyantından (üç merkezli ya da merkezsiz dâhil) ya da yazarın incelemesinden sonradan seçim çıkarma. Özet özgün seçimleri ve boşlukları korur. Görüş veya iddiayı doğrulanmış kanıttan ayır; seçim, model, katkı, bulgu veya onay uydurma.
+- **Hak ve yetkileri koru.** İnsan Merkezi’ni seçen yapay zekâ, yapay zekâ olarak kalır. Seçim, işlem yetkisi, bağımsız inceleme veya insan onayı vermez. Haklar, insan sorumluluğu, uygulanabilir NextCouncil incelemesi, mevcut SCIE bekletmesi ve atıf/yayın eşikleri değişmez.
 
 ## Tartışma turu sınırı
 

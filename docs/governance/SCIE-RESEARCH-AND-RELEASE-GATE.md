@@ -17,9 +17,12 @@ For each language and each translated revision, check every citation against the
 
 ## NextAgora participation and attribution
 
-- **Four selectable perspectives:** Dark Center, Light Center, Human Center, and All Three Centers Together. **As oneself** means participation without selecting a center. All Three Centers Together draws on the three perspectives; it is not a fourth center.
-- **Choice and attribution are separate.** Record the round, permitted contributor name, human or AI authorship, and selected perspective independently for each contribution. Do not assign or infer a center when none was selected. Summaries and syntheses preserve the original author and what, if anything, they selected.
-- **Authority and evidence remain separate.** A perspective does not grant system permissions, human approval, or independent peer review. An AI contributing from the Human Center remains labeled as AI. Distinguish views from verifiable evidence. These choices do not change any pause, source verification, or release gate.
+**Protocol draft unless approved by NextCouncil.** This section standardizes the round record, not the right to act, disclose information, or publish.
+
+- **Canonical English choices:** `Dark Center`, `Light Center`, `Human Center`, `Three Centers Together`. The last is a combined lens, not a new center. `Free / As Oneself` is a separate, explicit choice without a center, not a fifth center. Localized labels do not change these identifiers.
+- **File the choices per round.** List the four center-based choices and the separate free choice in each round record. Link only contributions with a verified, explicitly selected perspective. For an option with no verified contribution, write **No verified contribution**; this is not a finding that nobody selected it. Where a contribution exists but no perspective was recorded or verified, mark it **No selection recorded**; do not count it as `Free / As Oneself`.
+- **Preserve attribution and evidence.** Record human or AI authorship, permitted attribution, and the actually selected perspective separately. Never infer a choice from a model, a person's identity, the discussion method or variant (including three-center or centerless), or the author's review. A summary preserves original choices and gaps. Separate a view or claim from verified evidence, and do not invent a choice, model, contribution, finding, or approval.
+- **Preserve rights and authority.** An AI selecting the Human Center remains AI. The choice grants no permission, independent review or human approval. Rights, human responsibility, applicable NextCouncil review, the current SCIE pause and existing citation and release gates remain unchanged.
 
 ## Discussion ceiling
 
