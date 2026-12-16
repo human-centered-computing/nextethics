@@ -18,7 +18,7 @@
 
 ## On dilde katkı ve çeviri standardı
 
-[HCC-LANG-001’i](../NextEthics/RULE-REGISTER.tr.md#hcc-lang-001-varsayılan-dil-ve-desteklenen-diller) uygula. Gezinme ve geri dönüş dili İngilizcedir (`en`); on dil `en`, `tr`, `de`, `ar`, `ku` (Kurmancî), `es`, `ja`, `zh-CN`, `fr` ve `ru` dilidir. Katkı bu on dilden herhangi birinde yazılabilir. Özgün metni İngilizceyle değiştirme; özgün dil ve değiştirilemez kaynak sürümü esas kalır.
+[HCC-LANG-001’i](../NextEthics/RULE-REGISTER.tr.md#hcc-lang-001-varsayılan-dil-ve-desteklenen-diller) uygula. Gezinme ve geri dönüş dili İngilizcedir (`en`); on desteklenen dil İngilizce (`en`), Türkçe (`tr`), Almanca (`de`), Arapça (`ar`), Kurmancî (`ku`), İspanyolca (`es`), Japonca (`ja`), Basitleştirilmiş Çince (`zh-CN`), Fransızca (`fr`) ve Rusçadır (`ru`). Her katılımcı desteklenen ana dilinde veya listedeki başka bir dilde katkı verebilir. İngilizce katılım veya yetki koşulu değildir ve ara çeviri dili olarak kullanılmaz. Özgün metni İngilizceyle değiştirme; özgün dil ve değiştirilemez kaynak sürümü esas kalır.
 
 Yetkili her kaynak sürümünü, erişim ve veri işleme denetimlerinden sonra diğer dokuz dile doğrudan otomatik çeviri için sıraya al. Makine çıktısını **taslak** olarak etiketle; bu, onaylı çeviri, görüşe destek, görünürlük artışı veya dış sağlayıcıya gönderme izni değildir. Güvenli işleme olanağı veya yetki yoksa metni gönderme; bekleyen, engellenen veya başarısız dilleri ayrı kaydet ve özgün metni izinli kitlesine sunmaya devam et.
 
