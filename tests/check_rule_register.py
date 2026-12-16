@@ -26,7 +26,6 @@ class RuleRegisterTest(unittest.TestCase):
             for path in (ROOT / module).rglob("*.md"):
                 if not path.name.endswith((".de.md", ".tr.md")):
                     expected.add(path.relative_to(ROOT).as_posix())
-        expected.add("NextTeach/README.tr.md")
         for name, heading in (("README.md", "Categorized rule directory"),
                               ("README.tr.md", "Kategorili kural dizini")):
             directory = (ROOT / name).read_text(encoding="utf-8").split(f"## {heading}\n", 1)[1]
@@ -34,7 +33,7 @@ class RuleRegisterTest(unittest.TestCase):
             self.assertEqual(len(refs), len(set(refs)), name)
             for ref in refs:
                 self.assertTrue((ROOT / ref).is_file(), ref)
-            normalized = {ref if ref.startswith("NextTeach/") else ref.replace(".tr.md", ".md") for ref in refs}
+            normalized = {ref.replace(".tr.md", ".md") for ref in refs}
             self.assertEqual(normalized, expected, name)
 
     def test_all_repository_markdown_paths_resolve(self):

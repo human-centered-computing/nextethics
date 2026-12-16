@@ -62,4 +62,4 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [NextArticle: Publication ethics](NextArticle/README.md)
 - [NextArticle: Author rules](NextArticle/Authors/README.md)
 - [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)
-- [NextTeach: Learning ethics (Turkish)](NextTeach/README.tr.md)
+- [NextTeach: Learning ethics](NextTeach/README.md)
