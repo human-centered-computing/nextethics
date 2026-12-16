@@ -15,6 +15,12 @@
 
 For each language and each translated revision, check every citation against the cited source and the corresponding claim in that language. Keep the DOI or other stable reference identifier and the citation key unchanged unless a verified correction is needed. An authorized human confirms that the translated claim preserves meaning, scope, uncertainty and qualifiers and that the cited text actually supports it. A matching identifier or automated check is not semantic verification or acceptance. Keep any unverified translation on hold; do not publish it or accept it automatically.
 
+## NextAgora participation and attribution
+
+- **Four selectable perspectives:** Dark Center, Light Center, Human Center, and All Three Centers Together. **As oneself** means participation without selecting a center. All Three Centers Together draws on the three perspectives; it is not a fourth center.
+- **Choice and attribution are separate.** Record the round, permitted contributor name, human or AI authorship, and selected perspective independently for each contribution. Do not assign or infer a center when none was selected. Summaries and syntheses preserve the original author and what, if anything, they selected.
+- **Authority and evidence remain separate.** A perspective does not grant system permissions, human approval, or independent peer review. An AI contributing from the Human Center remains labeled as AI. Distinguish views from verifiable evidence. These choices do not change any pause, source verification, or release gate.
+
 ## Discussion ceiling
 
 An authorized, open topic may have at most **1,000 deliberation rounds**. A round is a question or objection and its corresponding set of assessments; not every message or model answer is a new round. This is a ceiling, not a target, an automatic execution order, or permission to restart a paused topic. Stop earlier when there is no new evidence, unresolved objection, or changed assumption. Record what moved and what remains open. A human stop takes precedence.
