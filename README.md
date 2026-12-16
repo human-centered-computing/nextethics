@@ -39,6 +39,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 
 ### Shared principles and AI ethics
 
+- [General ethics rules](NextEthics/GENERAL-ETHICS-RULES.md)
 - [Human-Centered Computing principles](NextEthics/HUMAN-CENTERED-PRINCIPLES.md)
 - [AI assistance](NextEthics/AI-ASSISTANCE.md)
 - [Language standard and rule register (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.md)
@@ -61,7 +62,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 ### Participation, research and learning
 
 - [NextContribution: Contribution, effort and consent](NextContribution/CONTRIBUTION-ETHICS.md#en)
-- [NextAgora: Discussion, evidence and dissent](NextAgora/README.md)
+- [NextAgora: Discussion lifecycle, evidence and manuscript](NextAgora/README.md)
 - [NextArticle: Publication ethics](NextArticle/README.md)
 - [NextArticle: Author rules](NextArticle/Authors/README.md)
 - [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)

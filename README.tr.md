@@ -39,6 +39,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 
 ### Ortak ilkeler ve yapay zekâ etiği
 
+- [Genel etik kuralları](NextEthics/GENERAL-ETHICS-RULES.tr.md)
 - [İnsan Merkezli Bilişim ilkeleri](NextEthics/HUMAN-CENTERED-PRINCIPLES.tr.md)
 - [Yapay zekâ desteği](NextEthics/AI-ASSISTANCE.tr.md)
 - [Dil standardı ve kural kaydı (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.tr.md)
@@ -61,7 +62,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 ### Katılım, araştırma ve öğrenme
 
 - [NextContribution: Katkı, emek ve paylaşım izni](NextContribution/CONTRIBUTION-ETHICS.md#tr)
-- [NextAgora: Tartışma, kanıt ve itiraz](NextAgora/README.tr.md)
+- [NextAgora: Tartışma akışı, kanıt ve makale](NextAgora/README.tr.md)
 - [NextArticle: Yayın etiği](NextArticle/README.tr.md)
 - [NextArticle: Yazar kuralları](NextArticle/Authors/README.tr.md)
 - [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
