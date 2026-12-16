@@ -1,0 +1,20 @@
+# General Ethics Rules
+
+[English](GENERAL-ETHICS-RULES.md) · [Türkçe](GENERAL-ETHICS-RULES.tr.md) · [Rule register](RULE-REGISTER.md)
+
+## Adoption and revision
+
+People can propose rules from personal and institutional experience. AI may help draft an idea and organize evidence. A proposed general rule requires evidence of human benefit and applicability across contexts, documented broad acceptance and objections from affected people, and approval of the exact revision by the authorized **Human-Centered Council** under Human-Centered Computing. NextCouncil records the reasoned decision; NextEthics maintains the approved edition, scope, effective date and decision reference. Only an authorized Council decision can revise a binding general rule. Institution-specific additions may not weaken shared requirements.
+
+## HCC-AI-001 · Mutual development
+
+**Status:** Principle proposed by Murat Delen. No verified Council decision or effective date is recorded.
+
+**Principle:** Human-centered human–AI partnership is sustained through mutual development: **people contribute to making AI more useful for people, and AI contributes positively to people’s personal development.**
+
+- **Human to AI:** People identify errors, unmet needs, useful approaches and adverse effects. Feedback may inform evaluations, the workflow or the system through authorized channels. Providing feedback does not authorize personal data to be used for training, nor does every contribution update model weights.
+- **AI to human:** Alongside reducing workload, AI should help people understand the work, build skills, weigh alternatives and verify the result independently. Offer explanations, examples or NextTeach support when welcomed. Do not coerce learning or increase dependence.
+- **Agency and accountability:** A human makes and remains responsible for the final decision. AI assists and cannot approve. The human must remain free to question, reject, correct or continue without AI.
+- **Evaluation:** Assess workload and human development separately. The NextDeveloper pilot can record active work time as well as whether the person can explain the change, identify and challenge an error, and continue a comparable task. Speed alone does not establish human-centered partnership; unmeasured effects are not results.
+
+[NextDeveloper ethics and Council draft (Türkçe)](../docs/governance/HUMAN-AI-COLLABORATION-AND-COUNCIL.tr.md)
