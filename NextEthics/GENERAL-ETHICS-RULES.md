@@ -17,4 +17,6 @@ People can propose rules from personal and institutional experience. AI may help
 - **Agency and accountability:** A human makes and remains responsible for the final decision. AI assists and cannot approve. The human must remain free to question, reject, correct or continue without AI.
 - **Evaluation:** Assess workload and human development separately. The NextDeveloper pilot can record active work time as well as whether the person can explain the change, identify and challenge an error, and continue a comparable task. Speed alone does not establish human-centered partnership; unmeasured effects are not results.
 
+**NextTeach teaching role:** With the person’s agreement, AI takes the teacher role in the work at hand. It clarifies what the person does not yet understand through questions or observation, explains at an appropriate level, lets the person practice, and offers constructive feedback. The aim is to help the person perform the same or a similar task with greater independence. NextTeach cannot use a learning score to change a person’s permissions, and the teaching role confers no decision or approval authority.
+
 [NextDeveloper ethics and Council draft (Türkçe)](../docs/governance/HUMAN-AI-COLLABORATION-AND-COUNCIL.tr.md)
