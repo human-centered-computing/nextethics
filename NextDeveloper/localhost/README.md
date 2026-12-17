@@ -8,6 +8,12 @@ Build each module from its assigned canonical Git checkout. Record the repositor
 
 Apply changes to the owning repository and synchronize the intended branch without overwriting local edits. NextLife owns the Java backend; NextDesign owns the shared Angular UI. Use designated `CHATGPT` or `GEMINE` folders for scratch work. Do not create parallel working roots or build from scratch copies or archives.
 
+## Mandatory delivery gate: “show it on localhost”
+
+“Show it on localhost” means the running product at `http://nextlife.localhost/` on the user’s Mac, on the exact affected route (for the workspace, `/home`). Change the owning module’s canonical source in the user’s Human Centered Computing workspace. NextDesign owns shared interface and layout changes. Build the normal local Docker artifact from that source and run it at the existing address. Scratch folders hold drafts, checks and backups only.
+
+A separate preview, an alternate port, a different computer, or manual edits or file copies to a running container do not meet this gate. Do not report “applied” until the changed source and resulting artifact are identified and the visible behavior is reproduced on the actual route. If only a preview exists, or access/sign-in prevents verification, say exactly what was tested and what remains. Keep scope-specific GitHub and main-branch approvals separate; a localhost request is not approval to publish or merge.
+
 ## Showing the result
 
 After a module update, give the verified result with its actual localhost link. Do not present a NextAPI pretest or any other alternate port as the product address. Distinguish live status, isolated tests, and unavailable dependencies.
