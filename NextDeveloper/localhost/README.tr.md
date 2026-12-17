@@ -8,6 +8,12 @@ Her modülü belirlenen kanonik Git klasöründen derle. Depoyu, dalı, commit�
 
 Değişiklikleri modülün kendi Git çalışma kopyasına uygulayın ve yerel düzenlemelerin üzerine yazmadan ilgili dalı eşitleyin. NextLife Java arka ucunu, NextDesign ortak Angular arayüzünü yönetir. ChatGPT taslakları için ayrılan `CHATGPT`, Gemini taslakları için ayrılan `GEMINE` klasörünü kullanın. Ayrı çalışma kökleri oluşturmayın, taslak veya arşivlerden derlemeyin.
 
+## Zorunlu teslim kuralı: “Localhost’ta göster”
+
+“Localhost’ta göster”, kullanıcının kendi Mac’indeki çalışan `http://nextlife.localhost/` ürününü ve ilgili gerçek sayfayı ifade eder (Çalışma Alanım için `/home`). Değişikliği kullanıcının Human Centered Computing klasöründeki ilgili modülün asıl kaynak koduna işle. Ortak arayüz ve yerleşim değişikliğinin sahibi NextDesign’dır. Normal yerel Docker paketini bu kaynaktan derle ve mevcut adreste çalıştır. Taslak klasörlerinde yalnızca taslak, test ve yedek tut.
+
+Ayrı önizleme, başka port veya bilgisayar, çalışan konteynere elle dosya kopyalama ya da geçici değişiklik teslim yerine geçmez. Kaynak ve Docker paketi belirlenmeden, görünür sonuç gerçek adreste doğrulanmadan “uygulandı” deme. Yalnız önizleme varsa veya erişim/oturum doğrulamayı engelliyorsa neyin sınandığını ve neyin açık kaldığını belirt. Localhost talebi GitHub’a gönderme veya ana dala birleştirme onayı değildir.
+
 ## Kullanıcıya gösterim
 
 Modül değiştiğinde doğrulanmış gerçek localhost bağlantısını sonuçla birlikte ver. NextAPI gibi alanlarda bir ön test adresini ürün bağlantısı gibi sunma. Canlı durum, izole test ve hazır olmayan bağımlılıkları ayrı göster.
