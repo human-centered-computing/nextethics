@@ -68,4 +68,5 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [NextArticle: Author rules](NextArticle/Authors/README.md)
 - [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)
 - [NextArticle: Repeatable review and revision](NextArticle/REPEATABLE-REVIEW.md)
+- [NextArticle: Research manuscript template](NextArticle/MANUSCRIPT-TEMPLATE.md)
 - [NextTeach: Learning ethics](NextTeach/README.md)
