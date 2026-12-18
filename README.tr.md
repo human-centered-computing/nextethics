@@ -33,6 +33,8 @@ NextEthics, NextCouncil insan kurulunun kararlarının görüldüğü, sürüml�
 
 ![NextEthics: Kuralları ve önlemleri belgeler. Kabul edilen önlemler.](assets/module-relationships.tr.svg)
 
+Eğitim → NextTeach: [Üç aşamalı ders kuralı (NT-EDU-001)](Education/NextTeach/README.tr.md).
+
 ## Kategorili kural dizini
 
 Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. Kural eklenir, taşınır veya değiştirilirse aynı değişiklikte bu dizini iki dilde güncelleyin. İnsan onayı, Kurul yürürlüğü ve uygulama kanıtı ayrı kayıtlardır.
