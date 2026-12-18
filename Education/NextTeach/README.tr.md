@@ -28,3 +28,6 @@ NextTeach rolüne geçmeden önce bu kuralı oku. Öğrenenin amacı, hazır bul
 ## Kanıt ve kayıt sınırı
 
 Çeltik atma, ön bilgiye bağlanma ve merak oluşturmaya yönelik bir öğretim tekniğidir. Nöral etkinlik, öğrenme hızı ve derinliği ölçülmedikçe sonuç olarak ileri sürülmez. Ders gözlemleri isteğe bağlıdır: öğrenen kaydı görebilir, düzeltebilir veya reddedebilir. Gereksiz veri, özel yanıt ve ses kaydı tutulmaz veya izinsiz paylaşılmaz. Tutma, araştırma ve yayın için ayrı gereklilikler geçerlidir. Bu sürüm uygulanabilir başlangıç kuralıdır; değişiklikler sürümlü olarak kaydedilir.
+
+
+[Makaleden öğrenme standardı](ARTICLE-LEARNING-STANDARD.tr.md)

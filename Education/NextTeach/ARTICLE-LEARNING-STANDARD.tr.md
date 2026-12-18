@@ -1,0 +1,11 @@
+# Makaleden öğrenme standardı
+
+[Türkçe](ARTICLE-LEARNING-STANDARD.tr.md) · [English](ARTICLE-LEARNING-STANDARD.md) · [NT-EDU-001](README.tr.md)
+
+NextTeach, paylaşımına izin verilmiş makaleyi kullanılabilir bir ders materyaline dönüştürür. Materyali hazırlamak, dersin veya uygulamanın yapıldığını göstermez. Her makale için `NextTeach/NextArticle/<NA-kimliği>/` kullanılır. Kimlik NextAgora’daki gibi `NA-` ve 11 haneden oluşur. Varsayılan İngilizce ders `<kimlik>.en.md`; diğer diller `Translations/<dil>/<kimlik>.<dil>.md` yolundadır. Makaleyle dersin ad gövdesi aynıdır; uzantı gerçek dosya biçimini gösterir. Ders dizininde NextAgora açılışına, NextArticle’ın kesin kaynak sürümüne, dile, hedef kitleye, amaca ve hazırlık durumuna yer verilir.
+
+1. **Giriş:** Öğrenen neyi yapabilmek istiyor? Bildiği bir kavramdan çeltikle araştırma sorusuna bağlan. Makalenin neyi gösterdiğini ve neyi açık bıraktığını söyle.
+2. **İçerik:** Okumayı kaynak bağlantılı kısa parçalara ayır. Bir bölümü anlat, bir anlamlı soru için dur, yanıta göre açıklamayı küçükçe uyarla. Örnek ve hız değişebilir; kanıt ve değerlendirme ölçütü sessizce değişmez.
+3. **Uygulama ve kapanış:** Öğrenenin amacına uygun somut bir görev ve kısa değerlendirme ölçütü kullan. Yardımsız gösterileni, destekle gösterileni ve değerlendirilmemiş olanı ayrı tut. Öğretim ipucu ile doğrudan çözümü karıştırma. HumanAI’ın açık kaldığı bir çalışmada yapay zekâsız gelecek karşılaştırması mevcut çalışmanın koşulu değildir.
+4. **Hazır olma ve kaynak kaydı:** Taslak ders önceden hazırlanabilir. Yöntem ilk makalenin yayımlanmasını gerektiriyorsa, kesin yayın sürümü olmadan prova veya ders yapılmaz. Önce insan merkezli dönüşüm mimarıyla prova ve hazır olma kararı; sonra uygun izinler ve çalışmanın önkoşulları sağlanırsa katılımcıyla uygulama. Hazırlanan materyal, yapılan prova, verilen ders ve gösterilen fayda ayrı sonuçlardır.
+5. **Açıklık sınırı:** Açık derste yalnızca izinli makale ve kanıt bağlantıları yer alır. Ham öğrenci yanıtı, gerçek müvekkil dosyası, kimlik, özel onay ve güvenlik ayrıntısı paylaşılmaz. Yapay zekâ destekli çeviri insan dil denetimine kadar taslak olarak işaretlenir; olumsuz, ölçülmemiş veya bitmemiş sonuçlar olduğu gibi yazılır.

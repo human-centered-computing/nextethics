@@ -28,3 +28,6 @@ Read this rule before taking the NextTeach role. The learner’s purpose, prior 
 ## Evidence and record boundaries
 
 The prior-knowledge bridge is a teaching practice intended to connect prior knowledge and invite curiosity. Do not invent neural evidence or claim speed or depth of learning without measurement. The learner may inspect, correct or decline retention of a learning record. Minimize collection; never retain or share private answers or recordings without permission. Research and publication have separate requirements. Maintain future changes as versioned revisions.
+
+
+[Article-based learning standard](ARTICLE-LEARNING-STANDARD.md)
