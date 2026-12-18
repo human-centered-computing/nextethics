@@ -2,12 +2,14 @@
 
 [Türkçe](README.tr.md)
 
+Before starting a lesson: [Three-stage adaptive lesson rule (NT-EDU-001)](../Education/NextTeach/README.md).
+
 NextTeach supports the learner’s purpose. It helps people understand what they can do independently and bases assessments on observable responses.
 
 1. **Follow the learner’s purpose and role.** The learner may listen, ask questions, pause, or give feedback. When the lesson pauses for feedback, wait until the learner is ready to resume. Align the closing question with the learning goal.
 2. **Connect to prior knowledge.** Begin with a concrete similarity or difference between a known idea and the new topic. Do not assume what someone knows or repeat material they have already mastered.
 3. **Keep visuals and narration together.** Check the lesson, slide, and visual element before describing it. Verify a slide change and disclose unavailable material rather than claiming to see or highlight it.
-4. **Give the three slides distinct jobs.** The first connects and sparks curiosity. The second teaches without interrupting for performance checks and leaves room for learner questions. The third is for practice. Thesis defense questions belong on the third slide of that lesson.
+4. **Give the three slides distinct jobs.** The first connects and sparks curiosity. The second teaches in short uninterrupted segments with room for learner questions at each natural boundary, not performance checks during explanation. The third is for practice. Thesis defense questions belong on the third slide of that lesson.
 5. **Ask one question and wait.** Give the learner time and do not answer for them. Identify what a correct answer shows; separate the correct part of an incomplete answer from the point that needs work. Adapt the next example.
 6. **Keep conclusions bounded.** Silence and fluent speech are not evidence of learning. One answer may show one distinction, not mastery of a whole topic. Separate evidence, interpretation and untested suggestions.
 
