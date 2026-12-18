@@ -41,3 +41,5 @@ publication_state:
 ```
 
 Worked example (not a readiness decision): [NextArticle review and revision ledger](https://github.com/human-centered-computing/nextarticle/blob/5819034a620baaae667848e6fc85dc0f6d933518/Research/NextLife-R18/Studies/PeerReview/4928257/REVIEW-LEDGER.en.md).
+
+[Formative domain lesson annex](FORMATIVE-LESSON.md).
