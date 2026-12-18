@@ -69,4 +69,5 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 - [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
 - [NextArticle: Tekrarlanabilir değerlendirme ve revizyon](NextArticle/REPEATABLE-REVIEW.tr.md)
 - [NextArticle: Araştırma makalesi şablonu](NextArticle/MANUSCRIPT-TEMPLATE.md)
+- [NextArticle: Biçimlendirici ders kuralı](NextArticle/FORMATIVE-LESSON.tr.md)
 - [NextTeach: Öğrenme etiği](NextTeach/README.tr.md)
