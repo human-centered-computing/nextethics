@@ -67,7 +67,9 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 
 - [NextContribution: Katkı, emek ve paylaşım izni](NextContribution/CONTRIBUTION-ETHICS.md#tr)
 - [NextAgora: Tartışma akışı, diller, kanıt ve makale](NextAgora/README.tr.md)
+- [NextAgora: Dosya standardı](NextAgora/FILE-STANDARD.md)
 - [NextArticle: Yayın etiği](NextArticle/README.tr.md)
+- [NextArticle: Dosya standardı](NextArticle/FILE-STANDARD.md)
 - [NextArticle: Yazar kuralları](NextArticle/Authors/README.tr.md)
 - [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
 - [NextArticle: Tekrarlanabilir değerlendirme ve revizyon](NextArticle/REPEATABLE-REVIEW.tr.md)
