@@ -15,6 +15,17 @@ Editorial working standard · 2026-12-18. This is the default structure for Next
 | 8 | References | Kaynakça | List the cited sources in the target venue’s required style. |
 | Back matter | Statements and Appendices | Beyanlar ve Ekler | Include applicable ethics and consent, contributions and AI-use disclosure, funding and conflicts, data/code and evidence availability and separately labelled appendices. |
 
+## Manuscript Components
+
+Before drafting or reviewing a research article, record its components in this order. Keep the template flexible for the article type; the journal's instructions override presentation details.
+
+1. **Title and article metadata.** Give a specific title, article type, accountable human authors, affiliations, and corresponding author details as applicable. Preserve author consent; use persistent identifiers only when verified.
+2. **Abstract.** Place immediately after the title and author information, before the main text. Summarize the context, research objective or question, study design, principal verified findings, and key conclusion or limitation. Use the venue's structured headings and length if required. For a protocol or incomplete study, identify the status and do not invent findings.
+3. **Keywords.** Identify the subject, method and domain using the venue's limits.
+4. **Main text.** Keep Introduction, Literature Review, Materials and Methods, Results, Discussion and Limitations, Conclusion, and Future Work distinct in the house structure. In a design case, Methods can present analysis, interface development, and development of microservice modules in that logical order. The workstreams may overlap.
+5. **Declarations and availability.** Include applicable author contributions, AI-use disclosure, funding, conflicts of interest, ethics and consent, data/code and evidence availability, and acknowledgements. Add an explicit non-applicability statement where the target venue requires one; never infer approval or consent.
+6. **References, figures, tables and appendices.** Match in-text citations to reviewed bibliographic entries. Give figures and tables captions, citations or data provenance and accessible alternatives where applicable. Identify supplementary artifacts and exact versions. The house numbered Reference section is section 8; the venue may place declarations or supplements elsewhere.
+
 ## Applying the template to a design study
 
 - In **Methods**, document how the team moved from a discussion scenario and prior analysis to design decisions, then how it implemented and checked selected changes.
