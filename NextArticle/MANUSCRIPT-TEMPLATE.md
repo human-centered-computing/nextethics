@@ -12,8 +12,17 @@ Editorial working standard · 2026-12-18. This is the default structure for Next
 | 5 | Discussion and Limitations | Tartışma ve Sınırlılıklar | Interpret findings against alternatives and prior research; report limitations, evidence gaps and threats to validity. |
 | 6 | Conclusion | Sonuç | Answer the research question within the verified scope. |
 | 7 | Future Work | Gelecek Çalışmalar | Identify next steps, prerequisites and open validation questions. |
+| Unnumbered, before References | Human Contribution and Labor | İnsan Katkısı ve Emeği | State documented human contributions and link to evidence where public and appropriate. |
 | 8 | References | Kaynakça | List the cited sources in the target venue’s required style. |
 | Back matter | Statements and Appendices | Beyanlar ve Ekler | Include applicable ethics and consent, contributions and AI-use disclosure, funding and conflicts, data/code and evidence availability and separately labelled appendices. |
+
+## Human Contribution and Labor / İnsan Katkısı ve Emeği
+
+**Standard English paragraph.** This section makes human contribution and labor visible when AI provides substantial production support. It describes how people defined the research question and goals, what they selected or corrected, their reasons for decisions, the work of verification and evaluation, and the responsibilities they assumed. Documented contributions are linked to relevant decisions, evidence and revisions where possible; planned work is not reported as completed labor.
+
+**Standart Türkçe paragraf.** Bu bölüm, yapay zekâ yoğun üretim desteği sağladığında insan katkısının ve emeğinin görünmez kalmaması için vardır. İnsanın araştırma sorusunu ve amacı belirlemesini, yaptığı seçim ve düzeltmeleri, kararlarının gerekçesini, doğrulama ve değerlendirme emeğini ve üstlendiği sorumluluğu açıklar. Kaydı bulunan katkılar mümkün olduğunda ilgili karar, kanıt ve sürüme bağlanır; yapılmamış iş, tamamlanmış katkı olarak yazılmaz.
+
+This statement does not require a second section cataloguing AI outputs in every manuscript. Keep any AI-use disclosure required by the target venue; detailed public per-model evidence belongs in the [NextAgora contribution record](../NextEvidencePublic/NextAgora/README.md). Examples include setting the aim, defining acceptable evidence, deciding between alternatives, revising a claim, and safeguarding the rights of affected people. Report effort qualitatively unless time or counts were actually recorded. Do not expose contributor personal data, raw private conversations or records lacking consent. The unnumbered statement does not change the eight main section numbers.
 
 ## Manuscript Components
 
@@ -23,7 +32,7 @@ Before drafting or reviewing a research article, record its components in this o
 2. **Abstract.** Place immediately after the title and author information, before the main text. Summarize the context, research objective or question, study design, principal verified findings, and key conclusion or limitation. Use the venue's structured headings and length if required. For a protocol or incomplete study, identify the status and do not invent findings.
 3. **Keywords.** Identify the subject, method and domain using the venue's limits.
 4. **Main text.** Keep Introduction, Literature Review, Materials and Methods, Results, Discussion and Limitations, Conclusion, and Future Work distinct in the house structure. In a design case, Methods can present analysis, interface development, and development of microservice modules in that logical order. The workstreams may overlap.
-5. **Declarations and availability.** Include applicable author contributions, AI-use disclosure, funding, conflicts of interest, ethics and consent, data/code and evidence availability, and acknowledgements. Add an explicit non-applicability statement where the target venue requires one; never infer approval or consent.
+5. **Human Contribution and Labor; declarations and availability.** Place the unnumbered contribution statement after Future Work and before References. Use the shared paragraph and then describe only documented, study-specific human work. Include applicable author contributions, AI-use disclosure, funding, conflicts of interest, ethics and consent, data/code and evidence availability, and acknowledgements. Add an explicit non-applicability statement where the target venue requires one; never infer approval or consent.
 6. **References, figures, tables and appendices.** Match in-text citations to reviewed bibliographic entries. Give figures and tables captions, citations or data provenance and accessible alternatives where applicable. Identify supplementary artifacts and exact versions. The house numbered Reference section is section 8; the venue may place declarations or supplements elsewhere.
 
 ## Applying the template to a design study
