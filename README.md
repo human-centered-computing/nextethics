@@ -33,6 +33,8 @@ NextEthics is the workspace where NextCouncil human decisions are displayed, tra
 
 ![NextEthics: Documents rules and safeguards. Agreed safeguards.](assets/module-relationships.en.svg)
 
+Education → NextTeach: [Three-stage adaptive lesson rule (NT-EDU-001)](Education/NextTeach/README.md).
+
 ## Categorized rule directory
 
 The full text lives in the owning module’s folder; this page is an index only. When adding, moving or changing a rule, update both editions of this directory in the same change. Human confirmation, Council activation and implementation evidence are separate records.
