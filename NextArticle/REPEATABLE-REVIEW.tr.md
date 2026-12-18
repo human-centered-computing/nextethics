@@ -12,3 +12,5 @@
 6. **Turun bitiş ölçütü olsun.** Aynı isteği sırf onay almak için tekrarlama; geçmiş sürümleri koru. Dört yapay zekâ görüşü şart olan çalışmada dördünün aynı sürüme ilişkin gerçek kararını kaydet; ayrılıkları gizleme. Yapay zekâ kararı insanın yayın yetkisi veya dergi kabulü değildir. İnsan kararı, dergi koşulları ve yayın teyidi ayrı tutulur. Yetkili yayın, insanın durdurması veya belgelenmiş bir engel turu kapatabilir; yeni soru NextAgora’ya, bulgular NextTeach’e ve NextLife’a dönebilir.
 
 [İngilizce belgedeki doldurulabilir tur şablonu](REPEATABLE-REVIEW.md#copyable-round-record) · [NextArticle örnek süreç kaydı](https://github.com/human-centered-computing/nextarticle/blob/5819034a620baaae667848e6fc85dc0f6d933518/Research/NextLife-R18/Studies/PeerReview/4928257/REVIEW-LEDGER.en.md)
+
+[Alan uygulamalı biçimlendirici ders eki](FORMATIVE-LESSON.tr.md).
