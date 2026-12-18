@@ -10,3 +10,4 @@ Bu kurallar NextCouncil’daki NextArticle çalışma grubuna karşılık gelir 
 
 - [Yazar etiği](Authors/README.tr.md)
 - [Hakem etiği](Reviewers/README.tr.md)
+- [Tekrarlanabilir değerlendirme ve revizyon akışı (NA-W01)](REPEATABLE-REVIEW.tr.md)
