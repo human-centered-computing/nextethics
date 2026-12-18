@@ -10,8 +10,10 @@ Editorial working standard · 2026-12-18. This is the default structure for Next
 | 3 | Materials and Methods | Materyal ve Yöntem | Describe the case, sources, research design, discussion, design and analysis decisions, implementation procedure, evaluation criteria, and context. Distinguish proposed from executed steps. |
 | 4 | Results | Bulgular | Present the resulting artifact or findings with versioned evidence. Distinguish design, implementation, integration, test and measured human outcomes. A protocol without results says so explicitly. |
 | 5 | Discussion and Limitations | Tartışma ve Sınırlılıklar | Interpret findings against alternatives and prior research; report limitations, evidence gaps and threats to validity. |
-| 6 | Conclusion and Future Work | Sonuç ve Gelecek Çalışmalar | Answer the research question within the verified scope and identify remaining work. |
-| Back matter | Statements, References and Appendices | Beyanlar, Kaynakça ve Ekler | Include applicable ethics and consent, contributions and AI-use disclosure, funding and conflicts, data/code and evidence availability, references and separately labelled appendices. |
+| 6 | Conclusion | Sonuç | Answer the research question within the verified scope. |
+| 7 | Future Work | Gelecek Çalışmalar | Identify next steps, prerequisites and open validation questions. |
+| 8 | References | Kaynakça | List the cited sources in the target venue’s required style. |
+| Back matter | Statements and Appendices | Beyanlar ve Ekler | Include applicable ethics and consent, contributions and AI-use disclosure, funding and conflicts, data/code and evidence availability and separately labelled appendices. |
 
 ## Applying the template to a design study
 
@@ -20,3 +22,9 @@ Editorial working standard · 2026-12-18. This is the default structure for Next
 - In **Discussion**, separate an author's reported benefit, a verified design or system observation, and an actual user outcome. Do not cite a fictional scenario, test fixture, or AI review as independent human or field validation.
 
 Guide examples: [PLOS One submission guidelines](https://journals.plos.org/plosone/s/submission-guidelines) and [Scientific Reports submission guidelines](https://www.nature.com/srep/author-instructions/submission-guidelines). Workflow rules remain in [NA-W01](REPEATABLE-REVIEW.md).
+
+## Parallel drafting and explicit gaps / Paralel yazım ve açık eksikler
+
+Continue independent manuscript sections while implementation, validation, figures, analysis, or source verification remain unfinished. Do not wait on an unrelated workstream, and do not bypass an actual dependency. Place a visible red square-bracketed notice exactly where the missing evidence or result belongs. Include the work item, its destination (section or appendix), and the phase or acceptance condition after which it can be added. Example: <strong style="color:#a02020">[YAPILACAK · Görev: Son arayüz görselini ekle · Yer: Bulgular, Atlas eki · Aşama: Modüller geliştirildikten, devreye alındıktan ve son sürüm doğrulandıktan sonra.]</strong> In HTML, use visible text as well as color; for plain-text exports preserve the brackets and TODO wording. Distinguish a missing task from a deliberate limitation.
+
+A marker is not a result, approval, or claim of completion. Do not create screenshots labelled final before the verified application milestone. Before submission or final release, replace resolved markers with verified evidence, or rewrite genuinely out-of-scope items as explicit limitations and remove editorial placeholders; unresolved prerequisites still block release.
