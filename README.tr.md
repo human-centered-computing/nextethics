@@ -67,4 +67,5 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 - [NextArticle: Yayın etiği](NextArticle/README.tr.md)
 - [NextArticle: Yazar kuralları](NextArticle/Authors/README.tr.md)
 - [NextArticle: Hakem kuralları](NextArticle/Reviewers/README.tr.md)
+- [NextArticle: Tekrarlanabilir değerlendirme ve revizyon](NextArticle/REPEATABLE-REVIEW.tr.md)
 - [NextTeach: Öğrenme etiği](NextTeach/README.tr.md)
