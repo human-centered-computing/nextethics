@@ -43,6 +43,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [Human-Centered Computing principles](NextEthics/HUMAN-CENTERED-PRINCIPLES.md)
 - [AI assistance](NextEthics/AI-ASSISTANCE.md)
 - [Language standard and rule register (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.md)
+- [HumanAI: Open PR preflight (HUMANAI-PR-001)](NextEthics/HUMANAI-PR-PREFLIGHT.md)
 
 ### Council decisions and human approval
 
