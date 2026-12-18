@@ -10,3 +10,4 @@ These rules correspond to the NextCouncil NextArticle working group and apply wi
 
 - [Author ethics](Authors/README.md)
 - [Reviewer ethics](Reviewers/README.md)
+- [Repeatable review and revision workflow (NA-W01)](REPEATABLE-REVIEW.md)
