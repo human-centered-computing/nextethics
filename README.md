@@ -67,7 +67,9 @@ The full text lives in the owning module’s folder; this page is an index only.
 
 - [NextContribution: Contribution, effort and consent](NextContribution/CONTRIBUTION-ETHICS.md#en)
 - [NextAgora: Discussion lifecycle, languages, evidence and manuscript](NextAgora/README.md)
+- [NextAgora: File standard](NextAgora/FILE-STANDARD.md)
 - [NextArticle: Publication ethics](NextArticle/README.md)
+- [NextArticle: File standard](NextArticle/FILE-STANDARD.md)
 - [NextArticle: Author rules](NextArticle/Authors/README.md)
 - [NextArticle: Reviewer rules](NextArticle/Reviewers/README.md)
 - [NextArticle: Repeatable review and revision](NextArticle/REPEATABLE-REVIEW.md)
