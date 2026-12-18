@@ -8,7 +8,7 @@ Her insan ve her yapay zekâ modeli ayrı kaydedilir. İnsan kaydı, soru, karar
 
 ## Künye ve dosya düzeni / Metadata and layout
 
-- Keep the canonical NextAgora identifier, for example `NA-00000000001`. In the topic-root `discussion.json`, store the short human-readable study number as a string, e.g. `"no": "0001"`, without losing leading zeroes. Record the actual origin; use NextArticle only for a discussion that returned from a manuscript.
+- Keep the canonical NextAgora identifier, for example `NA-00000000001`. In the topic-root `discussion.json`, store the full 11-digit numeric portion as a string, e.g. `"no": "00000000001"`. Retain all leading zeroes; do not use a short value in `no`. Record the actual origin; use NextArticle only for a discussion that returned from a manuscript.
 - Proposed public namespace: `NextAgora/<topic-id>/<round-id>/` within NextEvidence Public. Link the exact source revision, round and article where relevant. Existing topic IDs and private archive histories do not change.
 - Human contribution: stable permitted participant label or `Human record / İnsan kaydı`, exact round and source, contribution, rationale if documented, and outcome. Do not insert a personal name or impersonate a GitHub commit author merely to identify the contribution's source.
 - AI contribution: verified model/provider label and known version, record identifier, actual proposal/output, evidence pointer, and status. Use `not received`, `not verified`, `not selected` or `adopted` as appropriate. Do not infer a model version from a role label. Link to the human decision that accepted, rejected or combined a suggestion; do not infer causation from chronology.
