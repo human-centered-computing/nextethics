@@ -49,3 +49,5 @@ Für genau die geprüfte Paketversion zwei getrennte Bewertungen dokumentieren: 
 - **Pilotstudie mit menschlichen Teilnehmenden:** Synthetische Arbeit ohne Teilnehmende von einer Bewertung mit Menschen unterscheiden, auch bei synthetischem Material. Vor Rekrutierung oder Datenerhebung die institutionellen Anforderungen an Ethikprüfung und Freigabe und deren dokumentiertes Ergebnis, die einschlägige informierte Einwilligung, Datenschutz und Barrierefreiheit prüfen. Eine NextLife-Entscheidung ersetzt keine vorgeschriebene institutionelle Ethikprüfung.
 
 Entwurf speichern, Pull Request erstellen und in den Standardbranch übernehmen sind Repository-Vorgänge und keine Freigabe für Übergabe oder Pilotstudie.
+
+**Teilnahme ist keine Freigabe.** Zur Klarheit können in einem Rundenprotokoll auch ungenutzte Teilnahmeoptionen aufgeführt werden. „Kein verifizierter Beitrag“ und „keine Auswahl dokumentiert“ sind verschieden: Im zweiten Fall liegt ein zugeordneter Beitrag vor, aber keine verifizierte Auswahl. Das Protokoll erteilt keine Erlaubnis zum Handeln, Teilen oder Veröffentlichen.

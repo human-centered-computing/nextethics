@@ -49,3 +49,5 @@ Record these two assessments separately for the exact packet revision: **ready**
 - **Pilot with human participants:** Distinguish participant-free synthetic work from evaluation involving people, even when their materials are synthetic. Before recruitment or data collection, verify the institution’s ethics review or clearance requirements and the documented outcome, the applicable informed-consent process, data protection and accessibility. A NextLife decision cannot substitute for the institution’s required ethics review.
 
 Saving a draft, opening a pull request and merging it into the default branch are repository events, not approval of a handoff or permission to run a pilot.
+
+**Round attendance is not approval.** A round may list its unused participation lanes for clarity. Distinguish “no verified contribution” (a lane without a verified contribution) from “no selection recorded” (an attributed contribution with no verified lane). The protocol record does not create new permission to act, share or publish.

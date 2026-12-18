@@ -49,3 +49,5 @@ Taslağın hazır olması, NextArticle’a devredilecek tam sürüm için yetkil
 - **İnsan katılımcılı pilot:** Katılımcısız sentetik çalışmayı insanlarla yapılan değerlendirmeden ayır; kullanılan örneğin yapay olması bu ayrımı değiştirmez. Katılımcı alımı veya veri toplama öncesinde kurumun etik değerlendirme/izin koşullarını ve belgelenen sonucu, geçerli bilgilendirilmiş onam sürecini, veri korumayı ve erişilebilirliği doğrula. NextLife içi karar, kurumun gerekli etik değerlendirmesinin yerine geçmez.
 
 Taslağı kaydetmek, pull request açmak ve ana dala birleştirmek birer depo işlemidir; hiçbiri makale devri veya pilot izni değildir.
+
+**Tur katılımı onay değildir.** Açıklık için turun kullanılmayan katılım yolları da listelenebilir. “Doğrulanmış katkı yok” ile “seçim kaydı yok” ayrı durumlardır: ikincisinde atfedilmiş katkı vardır, fakat hangi yolun seçildiği doğrulanmamıştır. Tur kaydı işlem, paylaşım veya yayın yetkisi vermez.

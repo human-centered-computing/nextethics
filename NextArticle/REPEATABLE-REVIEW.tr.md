@@ -14,3 +14,5 @@
 [İngilizce belgedeki doldurulabilir tur şablonu](REPEATABLE-REVIEW.md#copyable-round-record) · [NextArticle örnek süreç kaydı](https://github.com/human-centered-computing/nextarticle/blob/5819034a620baaae667848e6fc85dc0f6d933518/Research/NextLife-R18/Studies/PeerReview/4928257/REVIEW-LEDGER.en.md)
 
 [Alan uygulamalı biçimlendirici ders eki](FORMATIVE-LESSON.tr.md).
+
+Paylaşımı izinli ve kökeni doğrulanmış değerlendirmeleri makalenin `Review/<aday-sürüm>/` dizininde veya izinli eşdeğerinde tut. Doğrulanmış sabit bir değerlendirici kimliği kullan; fiilî alındı kaydını, bilinen erişim kapsamını, durumu, yanıtı ve yazarın kararını birlikte sakla. Yalnız o aday sürümde gerçekten kullanılan kanalları kaydet. Dosyanın bulunması karar değildir; insan yayın kararı ve dergi koşulları değişmez.
