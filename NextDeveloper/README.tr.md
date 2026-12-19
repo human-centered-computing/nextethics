@@ -12,14 +12,9 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 - Yapay zekâ yönlendirmesini sentetik girdilerle sınayın. Kurum içi verinin dışarı çıkmadığını denetlemek için sentetik girdiyi kurum içi olarak işaretleyin ve harici sağlayıcıyı taklit eden bir bağlantıyla isteğin reddedildiğini doğrulayın. Sağlayıcı etiketi veya başarılı test tek başına verinin kurumda kaldığını kanıtlamaz.
 - Canlı kurulumları, veri taşımayı, gerçek bildirimleri ve üretim ayarı değişikliklerini geliştirme testlerinden ayrı tutun. Kanıtın sentetik örnekten, yalıtılmış entegrasyon testinden veya yetkili bir canlı kontrolden geldiğini belirtin.
 
-## HumanAI · Geliştirme standardı: GitHub → localhost → GitHub
+## HumanAI
 
-1. **Güncel GitHub kaynağından başla.** Modülün yetkili deposunu ve hedef dalını belirle. Açık PR’ları kontrol et, son sürümü getir ve başlangıç commit’ini kaydet. Kullanıcının mevcut yerel düzenlemelerinin üzerine yazma.
-2. **Yalnız istenen değişikliği yap.** Değişikliği modülün kendi kaynak dosyalarında yap. İlgili otomatik testleri çalıştır ve gerekiyorsa yalnız etkilenen yerel servisleri yeniden derle veya başlat.
-3. **Google Chrome’da gerçek NextLife akışını doğrula.** Mac’te `http://nextlife.localhost/` üzerinden menüden ilgili modüle gir; doğru sürümü, gereken oturum ve yetkiyi, değiştirilen işlemin sonucunu kontrol et. NextAgora için buna tartışma seçimi, aktif tur ve insan görüşü önizlemesi dahildir. Geçici port, eski paket veya yalnız sağlık kontrolü bu adımın yerine geçmez.
-4. **Doğrulanan farkı GitHub’a gönder.** Yalnız test edilen değişikliği doğru depoya ve çalışma dalına gönder, ilgili PR’ı aç veya güncelle. Test başarısızsa ya da gerçek rota erişilemiyorsa göndermeden önce engeli bildir. PR bağlantısı, test edilen commit ve doğrulanan rotayı paylaş. Ana dala birleştirme ve canlı dağıtım bu kuralın verdiği yetkiler değildir.
-
-Bu sıra [açık PR kontrolünü](../NextEthics/HUMANAI-PR-PREFLIGHT.tr.md), [localhost kurallarını](localhost/README.tr.md) ve [insan onayını](APPROVAL-AND-PREAPPROVAL.tr.md) tamamlar. GitHub’a kod göndermek, kullanıcı adına bir tartışma katkısı yayımlamak değildir.
+[HumanAI · NextDeveloper / Geliştirme](../NextEthics/HumanAI/NextDeveloper/README.tr.md)
 
 ## Yapay zekâyla insan merkezli yazılım geliştirme kuralları
 
