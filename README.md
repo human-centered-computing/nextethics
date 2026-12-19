@@ -46,6 +46,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [AI assistance](NextEthics/AI-ASSISTANCE.md)
 - [Language standard and rule register (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.md)
 - [HumanAI: Open PR preflight (HUMANAI-PR-001)](NextEthics/HUMANAI-PR-PREFLIGHT.md)
+- [HumanAI → NextDeveloper / Development](NextEthics/HumanAI/NextDeveloper/README.md)
 
 ### Council decisions and human approval
 

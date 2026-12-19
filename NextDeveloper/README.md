@@ -12,6 +12,10 @@ NextLife work remains in development and test until Murat Delen explicitly annou
 - Use synthetic inputs for AI routing tests. When testing whether institutional-only content stays inside the institution, label a synthetic fixture as internal and use a mock external connector to verify rejection without sending real data. A provider label or successful test by itself does not prove that the data stayed inside.
 - Keep deployments, migrations, real notifications, and production configuration changes out of development tests. Record the environment and whether evidence comes from a fixture, isolated integration, or an authorized production check.
 
+## HumanAI
+
+[HumanAI · NextDeveloper / Development](../NextEthics/HumanAI/NextDeveloper/README.md)
+
 ## Human-centered software development with AI
 
 1. [Local source, Docker and browser verification](localhost/README.md).

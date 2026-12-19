@@ -46,6 +46,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 - [Yapay zekâ desteği](NextEthics/AI-ASSISTANCE.tr.md)
 - [Dil standardı ve kural kaydı (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.tr.md)
 - [HumanAI: Güncelleme öncesi açık PR kontrolü (HUMANAI-PR-001)](NextEthics/HUMANAI-PR-PREFLIGHT.tr.md)
+- [HumanAI → NextDeveloper / Geliştirme](NextEthics/HumanAI/NextDeveloper/README.tr.md)
 
 ### Kurul kararları ve insan onayı
 

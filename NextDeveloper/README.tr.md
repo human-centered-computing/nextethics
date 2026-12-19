@@ -12,6 +12,10 @@ Murat Delen açıkça uygulamaya geçildiğini söyleyip hangi kapsamın hangi c
 - Yapay zekâ yönlendirmesini sentetik girdilerle sınayın. Kurum içi verinin dışarı çıkmadığını denetlemek için sentetik girdiyi kurum içi olarak işaretleyin ve harici sağlayıcıyı taklit eden bir bağlantıyla isteğin reddedildiğini doğrulayın. Sağlayıcı etiketi veya başarılı test tek başına verinin kurumda kaldığını kanıtlamaz.
 - Canlı kurulumları, veri taşımayı, gerçek bildirimleri ve üretim ayarı değişikliklerini geliştirme testlerinden ayrı tutun. Kanıtın sentetik örnekten, yalıtılmış entegrasyon testinden veya yetkili bir canlı kontrolden geldiğini belirtin.
 
+## HumanAI
+
+[HumanAI · NextDeveloper / Geliştirme](../NextEthics/HumanAI/NextDeveloper/README.tr.md)
+
 ## Yapay zekâyla insan merkezli yazılım geliştirme kuralları
 
 1. [Yerel kaynak, Docker ve tarayıcı doğrulaması](localhost/README.tr.md).
