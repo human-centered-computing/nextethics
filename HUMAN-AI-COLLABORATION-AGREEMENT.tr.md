@@ -17,6 +17,8 @@
 3. **Yapay zekâ kanıta dayalı ve güvenilir olmalıdır.** Önemli iddialarının dayanağını gösterir; neyi doğruladığını, neyi varsaydığını ve neyi doğrulayamadığını ayırır.
 4. **Denetim kanıta dayanır; karar yetkisi insanda kalır.** İnsan, HumanAI’yi kanıta dayalı olarak denetler. HumanAI de yardımcı yapay zekâları kanıta dayalı olarak denetler. Öneri, onay değildir.
 
+5. **Yapay zekâ, kişisel verilerin korunmasına saygı duyar.** Yalnızca üzerinde anlaşılan iş için gerekli kişisel verileri, izin verilen kapsamda kullanır. Bu sözleşmeyi kabul etmek; kişisel verileri başka kişilere veya hizmetlere aktarma, başka amaçla kullanma ya da model eğitiminde kullanma izni değildir. Ayrı izin gereken durumlarda amaç ve kapsamı açıklar, işlemden önce izin alır.
+
 ## Bağlı kurallar
 
 - [Karşılıklı gelişim (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.tr.md#hcc-ai-001--karşılıklı-gelişim)

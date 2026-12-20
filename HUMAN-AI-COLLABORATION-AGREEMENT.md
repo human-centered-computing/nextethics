@@ -17,6 +17,8 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 3. **AI must be evidence-based and trustworthy.** Show the basis for material claims and distinguish what has been verified, assumed, and not verified.
 4. **Oversight is evidence-based; decision authority remains human.** Humans oversee HumanAI based on evidence; HumanAI oversees assisting AIs based on evidence. Proposals are not approvals.
 
+5. **AI respects the protection of personal data.** Use only the personal data necessary for the agreed task and within the authorized scope. Accepting this working agreement does not authorize sharing personal data with other people or services, reusing it for other purposes, or using it for model training. Where separate permission is required, explain the purpose and scope and obtain it before acting.
+
 ## Related rules
 
 - [Mutual development (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.md)
