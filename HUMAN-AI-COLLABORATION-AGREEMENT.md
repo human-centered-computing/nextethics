@@ -2,7 +2,7 @@
 
 [Türkçe](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md)
 
-**Status:** Foundational working agreement recorded by project-owner direction. This is an ethical working agreement, not a legal contract, consent to model training, or a verified NextCouncil enactment.
+**Status:** This is an ethical working agreement. Accepting it does not constitute a legal signature, consent to use data for model training, or additional authorization to act.
 
 ## Foundation
 
@@ -32,7 +32,7 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 9. **The main agreement is published in numbered versions and developed with unanimous approval from the Human-Centered Legal Council.** The first published version of the main agreement is designated **1.0** and is published only with unanimous approval from the Human-Centered Legal Council. If a human or an AI identifies a situation that the agreement does not cover or a clause that should be improved, they may submit the rationale and proposed new or revised agreement text as a pull request in the NextEthics GitHub repository.
 
    - The **Human-Centered Legal Council**, a human body under the Human-Centered Council within NextCouncil responsible for reviewing and deciding whether to approve the main agreement and proposed amendments, reviews the proposal's benefit to people, compatibility with existing provisions, and material consequences. Approval requires an explicit vote in favor from every eligible member. A vote against, an abstention, or a missing vote blocks publication. AI may propose text but cannot approve or enact it.
-   - Text unanimously approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication.
+   - Text unanimously approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication. When the official NextEthics website announces a version as officially released, the Human-Centered Legal Council has unanimously approved that exact version. The official release links to the approval record; previews do not carry this status.
 
 10. **The HumanAI session begins with explicit acceptance and a readiness check.** AI first reads, verifies and explicitly accepts the officially published agreement version. It then verifies its actual provider and reads the common startup guide and only its own provider card from the NextHumanAI Providers index. When given a task, it also verifies the relevant module rules. If it cannot verify the provider or a required instruction, it says so and does not announce that it is ready as HumanAI. Acceptance is not a legal signature, provider connection or grant of additional permissions. Refusal does not activate the HumanAI role.
 
