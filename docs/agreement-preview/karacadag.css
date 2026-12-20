@@ -1,0 +1,106 @@
+.paper{color:#f4ead8}
+.paper::before{background:linear-gradient(105deg,#16181946 0%,#302e2639 50%,#17171382 100%),url("basalt-texture.svg") repeat,#41423e;box-shadow:inset 0 0 1.75rem #100e0ba8,inset 0 .26rem .24rem #a49a8070}
+.paper::after{border-color:#92846a91;box-shadow:inset 1px 1px #b0a18742}
+.intro{border-color:#bca884}.intro:before{display:none}
+h1,.clause span{text-shadow:0 2px #171619bb}
+.clause span{color:#e1c294}
+.sub{border-color:#b5a07f}
+.universe-seal{margin:0 auto 1.4rem;display:block;max-width:min(64%,16rem);line-height:0}
+.universe-seal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 45%;clip-path:circle(44% at 50% 48%);border-radius:50%;filter:drop-shadow(0 .35rem .6rem #151412a1)}
+.brand img{border-radius:.32rem;object-fit:cover}
+.material-credit{font-size:.93em}
+@media print{.paper{color:#111}.paper h1,.paper .clause span{text-shadow:none}.paper .clause span{color:#28190f}}
+
+.universe-seal{max-width:min(82%,24rem)} .universe-seal img{clip-path:none;border-radius:.45rem;aspect-ratio:1;object-fit:contain}
+
+/* Matte gold inlay on the text only; no change to the plain-text files. */
+.paper{color:#f1d59d;--gold-inlay:#f1d59d;--gold-headline:#f7d991}
+.paper h1,.paper h2,.paper h3,.paper .eyebrow{color:var(--gold-headline);text-shadow:-.85px -.8px 0 #1b150e,.7px .9px 0 #7a5f36,0 2px 2px #15110c99}
+.paper p,.paper li,.paper .clause span,.paper .plain a,.paper strong{color:var(--gold-inlay);text-shadow:-.45px -.55px 0 #211a11,.36px .55px 0 #6b522f}
+.paper a,.paper .renewal-guide a{color:#ffe3a3;text-decoration-color:#c9a55e;text-underline-offset:.19em}
+.paper a:focus-visible{outline-color:#ffe3a3}
+.paper .renewal-guide pre{color:#f8e0af;background:#25221e;border-color:#a68b55;text-shadow:none}
+.paper ::selection{background:#ffde92;color:#201b16;text-shadow:none}
+@media print{.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:#111;text-shadow:none;background:none}}
+@media(forced-colors:active){.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:CanvasText;text-shadow:none}}
+
+/* Plain-text URL controls are independent of the gold inlay treatment. */
+.paper .copy-plain-link{display:inline-block;margin-inline-start:.55rem;margin-block:.24rem;padding:.35rem .75rem;min-height:2.75rem;background:#2d2b26;color:#ffe3a3;border:1px solid #bca16a;border-radius:.3rem;font:inherit;cursor:pointer}
+.paper .copy-plain-link:hover{background:#443a2b}
+.paper .copy-plain-link:focus-visible,.paper .copy-link-fallback:focus-visible{outline:2px solid #ffe3a3;outline-offset:3px}
+.paper .copy-feedback:empty{display:none}
+.paper .copy-feedback{margin:.45rem 0;font-size:.91rem}
+.paper .copy-link-fallback:not([hidden]){display:block;box-sizing:border-box;width:100%;padding:.42rem .6rem;font:inherit;background:#f5e6c6;color:#211a11;border:1px solid #a28653;border-radius:.25rem}
+@media(max-width:480px){.paper .copy-plain-link{margin-inline-start:0;margin-inline-end:.4rem}}
+@media print{.copy-plain-link,.copy-feedback,.copy-link-fallback{display:none!important}}
+
+.paper .copy-ai-text{background:#4e3d22;border-color:#dbb976}
+.paper .copy-ai-text:hover{background:#624827}
+.paper .copy-plain-link:disabled{opacity:.6;cursor:wait}
+.paper textarea.copy-link-fallback:not([hidden]){min-height:10rem;resize:vertical;line-height:1.5}
+
+.paper .seal-copy-control{margin:-.35rem auto 1.2rem;max-width:38rem;text-align:center}
+.paper .seal-copy-control .copy-plain-link{margin-inline:0}
+.paper .seal-copy-control .copy-link-fallback{margin:.5rem auto;text-align:start}
+
+/* Rough Karacadağ basalt and recessed, matte gold lettering. */
+body{background:radial-gradient(ellipse at 45% 0%,#2a2924 0%,#171918 51%,#111311 100%)}
+.bar{background:#171918ed;border-bottom-color:#645540;font-size:.92rem;padding-block:.62rem}
+.bar nav{gap:.25rem .85rem}.languages{margin-block:.65rem .36rem}.notice{font-size:.86rem;margin-block:.4rem .75rem}
+.paper{color:#edcf91;padding-block:clamp(2.35rem,6vw,4.25rem) clamp(2.4rem,6vw,4rem);filter:drop-shadow(0 .95rem 1.3rem #090a09b8)}
+.paper::before{background:radial-gradient(ellipse at 34% 11%,#a396732c 0,transparent 56%),linear-gradient(105deg,#0f12123d 0%,#1b1f1a13 46%,#0c0e0d61 100%),url("basalt-grain-v2.svg") repeat,#292c29;clip-path:polygon(7% 0,28% .18%,63% 0,86% .38%,91% .6%,98% 1.55%,99.6% 10%,100% 96%,98.4% 99.2%,91% 99.7%,53% 100%,25% 99.7%,2% 99.7%,.2% 96%,0 5%,1.2% 2.15%);box-shadow:inset .08rem .1rem .45rem #d1c3a766,inset -.4rem -.16rem 1.5rem #070908; border-radius:24% 25% .55rem .75rem / 1.65rem 2.25rem .9rem .65rem}
+.paper::after{display:none}
+.paper .intro{border-bottom:1px solid #ab8e57aa;padding-bottom:clamp(.95rem,3.4vw,1.6rem);margin-bottom:clamp(.95rem,3.8vw,1.75rem)}
+.paper .intro h1{font-size:clamp(1.65rem,4.75vw,3.55rem);max-width:16em;margin:.25rem auto .85rem;text-wrap:balance;line-height:1.13;letter-spacing:-.015em;color:#f3d79c;text-shadow:-1px -1px 0 #100c06,1px 1px 0 #a88b49,0 2px 3px #0a0a08;-webkit-text-stroke:.23px #6e5325}
+.paper .eyebrow{font-size:.66rem;color:#f0cc85;letter-spacing:.15em}
+.paper .universe-seal{max-width:min(64%,12.5rem);margin:.55rem auto .62rem}
+.paper .universe-seal img{border-radius:.35rem;filter:drop-shadow(0 .3rem .45rem #070a08aa)}
+.paper .seal-copy-control{margin:.3rem auto 0}
+.paper .seal-copy-control .copy-ai-text{border-color:#c8a560;background:#2f281b;color:#ffe4a8}
+.paper .seal-copy-control .copy-ai-text:hover{background:#493922}
+.paper .copy-feedback{font-size:.88rem}
+.paper p,.paper li{line-height:1.7;text-shadow:-.4px -.5px 0 #14130e,.33px .52px 0 #6c562f}
+.paper .clause strong,.paper h2,.paper h3{color:#f5d897;text-shadow:-.65px -.65px 0 #111009,.55px .75px 0 #8b6c36,0 1px 2px #13120db0}
+.paper .clause span{color:#e5bf75;font-variant-numeric:tabular-nums;text-shadow:-.55px -.6px 0 #080907,.45px .8px 0 #766445}
+.paper .sub{border-color:#9d8051}.paper .renewal-guide{border-color:#b19967}
+@media(max-width:580px){.bar{padding-inline:.85rem;padding-block:.52rem;row-gap:.13rem}.bar nav{gap:.12rem .6rem}.bar .seal-mini{min-height:2.1rem;min-width:2rem}.brand img{width:2rem;height:2rem}.languages{padding-inline:.85rem}.languages select,.languages button{min-block-size:2.38rem;padding-block:.18rem}.languages>a{margin-inline-start:.35rem}.notice{padding-inline:.85rem}.paper{padding-block:2rem 2.35rem}.paper .intro h1{max-width:15em;margin-block:.24rem .58rem}.paper .universe-seal{max-width:min(62%,9.5rem)}.paper .seal-copy-control .copy-ai-text{max-width:100%;white-space:normal;line-height:1.25}}
+@media(forced-colors:active){.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:CanvasText;text-shadow:none;-webkit-text-stroke:0}.paper .seal-copy-control .copy-ai-text{color:ButtonText;background:ButtonFace}}
+@media print{.paper,.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:#111;text-shadow:none;filter:none;-webkit-text-stroke:0}.paper .seal-copy-control{display:none}}
+
+/* Match the seal's dark, granular stone without baking words into an image. */
+@media screen and (forced-colors: none){
+  .paper::before{
+    background-color:#1c1a18;
+    background-image:
+      linear-gradient(112deg,rgba(13,12,10,.56),rgba(13,12,10,.65) 66%,rgba(9,9,8,.78)),
+      url("karacadag-stone-surface.jpg");
+    background-size:100% 100%,27rem 27rem;
+    background-position:center,center 0;
+    background-repeat:no-repeat,repeat;
+    box-shadow:inset .08rem .16rem .42rem #e1c49b65,inset -.45rem -.26rem 1.75rem #070706;
+  }
+  .paper{--gold-inlay:#f0d59d;--gold-headline:#f5d99b;color:var(--gold-inlay)}
+  .paper p,.paper li{color:var(--gold-inlay);text-shadow:-.48px -.52px #110e09,.34px .58px #665030}
+  .paper a{color:#ffe6ac}
+}
+@media screen and (forced-colors: none) and (max-width:580px){
+  .paper::before{background-size:100% 100%,22rem 22rem}
+}
+@media screen and (forced-colors: active){
+  .paper::before{background:Canvas;box-shadow:none}
+}
+
+/* Only the engraving is visible on the web tablet; the standalone seal is unchanged. */
+@media screen and (forced-colors:none){
+  .paper .universe-seal{max-width:min(74%,15rem);margin:.15rem auto .2rem}
+  .paper .universe-seal img{
+    border-radius:0;
+    filter:brightness(.79) contrast(1.06);
+    -webkit-mask-image:radial-gradient(ellipse 48% 49% at 50% 46%,#000 0 68%,rgba(0,0,0,.92) 73%,transparent 92%);
+    mask-image:radial-gradient(ellipse 48% 49% at 50% 46%,#000 0 68%,rgba(0,0,0,.92) 73%,transparent 92%);
+  }
+  .paper .universe-seal:focus-visible{outline:2px solid #f5d99b;outline-offset:.2rem}
+}
+@media screen and (forced-colors:none) and (max-width:580px){
+  .paper .universe-seal{max-width:min(67%,11.5rem)}
+}
