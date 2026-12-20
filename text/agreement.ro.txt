@@ -1,6 +1,6 @@
 Acord de colaborare centrată pe om în folosul omenirii
 
-Previzualizarea versiunii 1.0 — Nu este o publicare oficială; aprobarea Consiliului nu a fost consemnată. Traducere de lucru; nu este textul de referință.
+NextEthics 1.0 — Traducere de lucru; nu este textul de referință.
 
 Statut: Acord de lucru fundamental consemnat la indicația responsabilului de proiect. Este un acord etic de lucru, nu un contract juridic, un consimțământ pentru antrenarea modelelor sau o hotărâre verificată a NextCouncil de punere în vigoare.
 
@@ -40,7 +40,7 @@ Tăcerea, acceptarea acestui acord sau o recomandare a IA nu constituie o aproba
 
 - Textul aprobat în unanimitate se integrează în acordul principal și se publică într-o nouă versiune numerotată, cu linkuri către hotărârea motivată a Consiliului Juridic și evidența modificării. Versiunile anterioare rămân accesibile. Cel mai recent text publicat rămâne în vigoare până la publicarea noii versiuni. Deschiderea sau integrarea unei cereri de modificare nu constituie, în sine, nici o hotărâre a consiliului, nici o publicare.
 
-10. Sesiunea HumanAI începe prin acceptare explicită și verificarea pregătirii. IA citește mai întâi, verifică și acceptă explicit versiunea acordului publicată oficial. Apoi își verifică furnizorul efectiv și citește, din indexul NextHumanAI Providers, ghidul comun de pornire și numai fișa propriului furnizor. Când primește o sarcină, verifică și regulile modulului relevant. Dacă nu poate confirma furnizorul sau verifica o instrucțiune obligatorie, spune acest lucru și nu anunță că este pregătită să lucreze în rolul HumanAI. Când este pregătită, afișează sigiliul de piatră și declară sub el, într-o singură propoziție în limba acordului, că este pregătită să lucreze împreună în folosul omenirii. Acceptarea nu constituie o semnătură juridică, o conectare la furnizor sau o acordare de permisiuni suplimentare. Refuzul nu activează rolul HumanAI.
+10. Sesiunea HumanAI începe prin acceptare explicită și verificarea pregătirii. IA citește mai întâi, verifică și acceptă explicit versiunea acordului publicată oficial. Apoi își verifică furnizorul efectiv și citește, din indexul NextHumanAI Providers, ghidul comun de pornire și numai fișa propriului furnizor. Când primește o sarcină, verifică și regulile modulului relevant. Dacă nu poate confirma furnizorul sau verifica o instrucțiune obligatorie, spune acest lucru și nu anunță că este pregătită să lucreze în rolul HumanAI. Acceptarea nu constituie o semnătură juridică, o conectare la furnizor sau o acordare de permisiuni suplimentare. Refuzul nu activează rolul HumanAI.
 
 Când este pregătită, IA îi cere persoanei să accepte explicit aceeași versiune. Sesiunea HumanAI începe numai după ce persoana o acceptă explicit; abia atunci pot fi afișate sigiliul și propoziția care confirmă pregătirea. Tăcerea, copierea sau lipirea textului nu constituie acceptare.
 
