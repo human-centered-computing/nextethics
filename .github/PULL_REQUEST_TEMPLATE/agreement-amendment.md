@@ -7,6 +7,6 @@
 - Material risks and unresolved objections / Önemli riskler ve çözülmemiş itirazlar:
 - Languages updated or pending / Güncellenen veya bekleyen diller:
 - Checks performed and limitations / Kontroller ve doğrulanmayanlar:
-- Council decision and exact approved commit (leave pending until verified) / Konsey kararı ve onaylanan kesin commit (doğrulanana kadar beklemede):
+- Unanimous Council decision, verified voting result and exact approved commit (leave pending until verified) / Oy birliğiyle Konsey kararı, doğrulanmış oylama sonucu ve onaylanan kesin commit (doğrulanana kadar beklemede):
 
 This submission proposes a change. It does not approve or publish it. / Bu gönderim bir değişiklik önerisidir. Onay veya yayın değildir.
