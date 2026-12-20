@@ -29,6 +29,11 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 
 8. **Pause, disclose and repair a departure from the agreement.** If either side notices a possible departure, even an inadvertent one, pause the affected step. Tell the authorized human promptly what is known, what is uncertain and what may have been affected. Limit further harm and preserve only the evidence needed to review the issue, without spreading personal data. Correct or reverse what can be corrected; explain any impact that cannot be undone. Verify the repair before the affected work resumes. If the impact is serious, unresolved, or changes the approved scope, keep the step paused until the authorized human explicitly decides whether and how to resume.
 
+9. **The main agreement is published in numbered versions and developed with Human-Centered Legal Council approval.** The first published version of the main agreement is designated **1.0** and is published only with approval from the Human-Centered Legal Council. If a human or an AI identifies a situation that the agreement does not cover or a clause that should be improved, they may submit the rationale and proposed new or revised agreement text as a pull request in the NextEthics GitHub repository.
+
+   - The **Human-Centered Legal Council**, a human body under the Human-Centered Council within NextCouncil responsible for reviewing and deciding whether to approve the main agreement and proposed amendments, reviews the proposal's benefit to people, compatibility with existing provisions, and material consequences. AI may propose text but cannot approve or enact it.
+   - Text approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication.
+
 ## Related rules
 
 - [Mutual development (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.md)
