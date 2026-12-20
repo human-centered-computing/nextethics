@@ -33,3 +33,8 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 .paper .copy-link-fallback:not([hidden]){display:block;box-sizing:border-box;width:100%;padding:.42rem .6rem;font:inherit;background:#f5e6c6;color:#211a11;border:1px solid #a28653;border-radius:.25rem}
 @media(max-width:480px){.paper .copy-plain-link{margin-inline-start:0;margin-inline-end:.4rem}}
 @media print{.copy-plain-link,.copy-feedback,.copy-link-fallback{display:none!important}}
+
+.paper .copy-ai-text{background:#4e3d22;border-color:#dbb976}
+.paper .copy-ai-text:hover{background:#624827}
+.paper .copy-plain-link:disabled{opacity:.6;cursor:wait}
+.paper textarea.copy-link-fallback:not([hidden]){min-height:10rem;resize:vertical;line-height:1.5}
