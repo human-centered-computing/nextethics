@@ -1,4 +1,6 @@
 ## Agreement amendment / Sözleşme değişikliği
+- Proposer (human or approved AI workflow) and submission scope / Öneren (insan veya yetkili yapay zekâ akışı) ve gönderim kapsamı:
+- Source branch and draft PR target / Kaynak dal ve taslak PR hedefi:
 - Published version and source commit / Yayımlanmış sürüm ve kaynak commit:
 - Affected clause or insertion point / İlgili madde veya ekleme yeri:
 - Current wording / Mevcut metin:

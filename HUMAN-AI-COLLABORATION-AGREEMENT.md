@@ -34,13 +34,35 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
    - The **Human-Centered Legal Council**, a human body under the Human-Centered Council within NextCouncil responsible for reviewing and deciding whether to approve the main agreement and proposed amendments, reviews the proposal's benefit to people, compatibility with existing provisions, and material consequences. Approval requires an explicit vote in favor from every eligible member. A vote against, an abstention, or a missing vote blocks publication. AI may propose text but cannot approve or enact it.
    - Text unanimously approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication.
 
-## Technical implementation of clause 9: submit an amendment
+## Technical information
 
-1. **Start from the right source.** Use the current `main` branch of [NextEthics](https://github.com/human-centered-computing/nextethics). Record the current published version tag, if one exists, and the source commit used for the proposal. Work on a new branch, not directly on `main`. If you cannot write a branch in the repository, create it in your GitHub fork.
-2. **Identify exactly what changes.** In the [canonical English text](HUMAN-AI-COLLABORATION-AGREEMENT.md), identify the clause number or insertion point. Update the [Turkish text](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md) with equivalent wording in the same PR. If other translations exist, align those you can verify and list the rest. Do not present a missing update as current. Keep untouched clauses, prior releases and unrelated files intact. Do not add personal information, confidential records or credentials.
-3. **Submit one PR.** Fill out the [PR template](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md): clause number, current text, full proposed wording, gap and rationale, benefit to people, material risks or objections, affected languages and completed checks. In GitHub, save to your own branch, select **Compare & pull request**, target `human-centered-computing/nextethics:main` and open a draft. You can [start from the English file](https://github.com/human-centered-computing/nextethics/edit/main/HUMAN-AI-COLLABORATION-AGREEMENT.md); add Turkish on the same branch before requesting review.
-4. **Automate submission with an authorized tool.** A human or authorized AI with an authenticated GitHub integration and branch write access can commit the edited files to its branch and open a draft PR with the GitHub tool. For GitHub CLI, use `gh pr create --repo human-centered-computing/nextethics --base main --head BRANCH --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md`. For a fork, use `ACCOUNT:BRANCH`. Push the branch and fill in the description file first. Verify the returned PR link and base branch. If access is unavailable, present the draft without claiming it was submitted.
-5. **Separate review from release.** Mark the PR ready only after the text and language checks. Link the Human-Centered Legal Council's reasoned unanimous decision and verified voting result to the exact commit covered by it. If the text changes, seek approval of the new revision. Permission to open a draft does not authorize merging, Council approval, tagging or publication. Preserve the previously published text; publish an approved amendment as a new version.
+Clause 9 defines who can approve an amendment. These steps explain how to prepare and submit a GitHub proposal. They do not automatically amend the published text.
+
+### Submit as a human
+
+1. Identify the current published version and affected clause. Start from `main` in `human-centered-computing/nextethics` and work in your own branch or fork.
+2. Edit the canonical English file `HUMAN-AI-COLLABORATION-AGREEMENT.md` and matching Turkish file `HUMAN-AI-COLLABORATION-AGREEMENT.tr.md` on the same branch. List affected languages and translations that have not yet been aligned.
+3. Use `Compare & pull request` to open a draft targeting `human-centered-computing/nextethics:main`. Put the clause number and purpose in the title. First check whether an open PR already addresses the same issue.
+
+### Submit with AI
+
+1. Verify the human’s task and the authorized scope for submission. Pin the published version and the source commit on `main`, read the clause and applicable rules, and check for overlapping open PRs.
+2. Present the old and proposed text together with the rationale, effects on people and risks. Update the canonical English text and its Turkish counterpart on the same branch, and identify unverified translations as pending. Change only the necessary files.
+3. If granted GitHub write access, commit the edits to the authorized branch and open a draft PR. Verify its base branch, changed files, URL and exact commit. If you lack access, give the human an actionable draft and PR description without claiming submission.
+
+A human or authorized AI with GitHub CLI may use the following after pushing the branch and filling out `PR-DESCRIPTION.md`. Use `OWNER:BRANCH` for a fork.
+
+```sh
+gh pr create --repo human-centered-computing/nextethics --base main --head BRANCH --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md
+```
+
+Use the [PR template](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md).
+
+### PR record, unanimity and release
+
+1. Record the source version and commit, clause number, old and proposed text, an example of the gap, rationale, expected benefit to people, risks or objections, language status, checks and remaining uncertainties. Never include personal data, confidential files or credentials.
+2. The Human-Centered Legal Council under the Human-Centered Council reviews the exact revision. Every eligible member must explicitly vote in favor. A vote against, an abstention or a missing vote blocks publication. Link the reasoned decision and the voting result to the exact approved commit.
+3. If approved wording changes, seek approval again for the new commit. A draft PR or a merge into main does not authorize publication. An authorized person publishes the approved commit as a new version and preserves the previous one.
 
 ## Related rules
 

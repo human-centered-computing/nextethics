@@ -34,13 +34,35 @@
    - İnsan Merkezli Konsey’e bağlı, NextCouncil bünyesinde ana sözleşmeyi ve değişiklik önerilerini incelemek ve onay konusunda karar vermekle görevli insanlardan oluşan **İnsan Merkezli Hukuk Konseyi**, önerinin insanlara faydasını, mevcut hükümlerle uyumunu ve önemli sonuçlarını değerlendirir. Onay, oy kullanmaya yetkili üyelerin tümünün açık olumlu oyu ile verilir. Ret, çekimserlik ya da eksik oy varsa metin yayımlanmaz. Yapay zekâ metin önerebilir; öneriyi onaylayamaz veya yürürlüğe koyamaz.
    - Hukuk Konseyi’nin oy birliğiyle onayladığı metin ana sözleşmeye işlenir ve Hukuk Konseyi’nin gerekçeli kararı ile değişiklik kaydına bağlantı verilerek yeni bir numaralı sürüm olarak yayımlanır. Önceki sürümler erişilebilir kalır. Yeni sürüm yayımlanana kadar son yayımlanan metin geçerlidir. Bir değişiklik talebinin açılması ya da ana dala alınması tek başına Konsey kararı veya yayın değildir.
 
-## 9. madde için teknik uygulama: değişiklik önerisi gönderme
+## Teknik bilgi
 
-1. **Doğru kaynaktan başla.** [NextEthics](https://github.com/human-centered-computing/nextethics) deposunda güncel `main` dalını temel al. Varsa yürürlükteki yayımlanmış sürümün etiketini, ayrıca üzerinde çalıştığın kaynak commit’ini not et. Yeni bir çalışma dalı aç; doğrudan `main` üzerine yazma. Yazma yetkin yoksa kendi GitHub fork’unda dal aç.
-2. **Neyi değiştireceğini göster.** [İngilizce ana metinde](HUMAN-AI-COLLABORATION-AGREEMENT.md) ilgili madde numarasını veya yeni maddenin yerini belirle. Aynı PR’da [Türkçe metni](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md) anlamca eşle. Diğer dil sürümleri varsa doğrulayabildiklerini eşle, kalanları açıkça listele; eksik çeviriyi güncelmiş gibi sunma. Dokunulmayan maddeleri, önceki sürümleri ve ilgisiz dosyaları koru. Gerçek kişi verisi, gizli kayıt veya erişim anahtarı ekleme.
-3. **Tek PR ile gönder.** [PR şablonunu](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md) doldur: madde numarası, mevcut metin, önerilen tam metin, açık kalan durum ve gerekçe, insanlara fayda, önemli risk veya itirazlar, etkilenen diller ve yapılan kontroller. GitHub arayüzünde değişiklikleri kendi dalına kaydet, **Compare & pull request** ile hedef olarak `human-centered-computing/nextethics:main` seç ve taslak PR aç. İngilizce dosyadan [düzenlemeye başlamak](https://github.com/human-centered-computing/nextethics/edit/main/HUMAN-AI-COLLABORATION-AGREEMENT.md) mümkündür; Türkçeyi de aynı dala eklemeden incelemeye gönderme.
-4. **Yetkili araçla otomatik gönderim.** İnsan veya yetkilendirilmiş yapay zekâ, GitHub bağlantısı ve dal yazma yetkisi varsa düzenlenen dosyaları kendi dalına kaydedip GitHub aracıyla taslak PR açabilir. GitHub CLI örneği: `gh pr create --repo human-centered-computing/nextethics --base main --head DAL --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md`. Fork için `DAL` yerine `HESAP:DAL` yaz. Komut çalışmadan önce dal GitHub’a gönderilmiş, açıklama dosyası doldurulmuş olmalı. Çıktıda PR bağlantısı ve hedef dalı doğrula. Yetki yoksa taslağı sun; gönderilmiş gibi gösterme.
-5. **İnceleme ile yayını ayır.** Metin ve dil eşlemesi tamamlanınca PR’ı incelemeye hazır olarak işaretle. İnsan Merkezli Hukuk Konseyi’nin gerekçeli oy birliği kararını, doğrulanmış oylama sonucunu ve kararın kapsadığı kesin commit’i PR’a bağla. Metin değişirse yeni sürümü yeniden onaya sun. Taslak PR açma izni, birleştirme, Konsey onayı, sürüm etiketi oluşturma veya yayın izni değildir. Yayımlanan önceki metni değiştirme; onaylanan yeni metin ayrı sürüm olarak yayımlanır.
+9. madde, değişikliği kimin onayladığını belirler. Aşağıdaki adımlar, bir değişiklik önerisinin GitHub üzerinden nasıl hazırlanıp gönderileceğini gösterir; yürürlüğe giren metni kendiliğinden değiştirmez.
+
+### İnsan olarak öneri gönder
+
+1. Mevcut yayımlanmış sürümü ve etkilenen maddeyi belirle. GitHub’da `human-centered-computing/nextethics` deposunun `main` dalını temel al; kendi dalında veya fork’unda çalış.
+2. İngilizce ana metni `HUMAN-AI-COLLABORATION-AGREEMENT.md` dosyasında, Türkçe karşılığını `HUMAN-AI-COLLABORATION-AGREEMENT.tr.md` dosyasında aynı dalda güncelle. Etkilenen diğer dilleri ve henüz eşlenmeyen çevirileri ayrıca belirt.
+3. `Compare & pull request` ile `human-centered-computing/nextethics:main` hedefli bir taslak PR aç. Başlıkta madde numarası ve değişikliğin amacı olsun. Aynı konuyu ele alan açık bir PR varsa önce onu kontrol et.
+
+### Yapay zekâ ile öneri gönder
+
+1. İnsanın verdiği görevi ve gönderim yetkisinin kapsamını doğrula. Yayımlanan sürümü ve `main` kaynak commit’ini sabitle, maddeyi ve ilgili kuralları oku, aynı konudaki açık PR’ları kontrol et.
+2. Mevcut ve önerilen ifadeyi, gerekçeyi, insanlara etkisini ve riskleri karşılaştırmalı sun. Aynı dalda İngilizce ana metni ve Türkçe karşılığını güncelle; doğrulamadığın çevirileri açık iş olarak belirt. Sadece gerekli dosyaları değiştir.
+3. GitHub yazma yetkisi varsa yetkilendirilen dalda değişiklikleri kaydet ve bir taslak PR aç. Hedef dalı, dosya listesini, PR bağlantısını ve kesin commit’i doğrula. Yetki yoksa uygulanabilir taslağı ve PR açıklamasını insana ver; gönderildiğini söyleme.
+
+İnsan veya yetkilendirilmiş yapay zekâ, dal GitHub’a gönderildikten ve `PR-DESCRIPTION.md` doldurulduktan sonra aşağıdaki GitHub CLI komutunu kullanabilir. Fork için `HESAP:DAL` yazılır.
+
+```sh
+gh pr create --repo human-centered-computing/nextethics --base main --head DAL --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md
+```
+
+[PR şablonunu](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md) kullan.
+
+### PR kaydı, oy birliği ve yayın
+
+1. PR’da kaynak sürüm ve commit, madde numarası, eski ve yeni metin, boşluğun örneği, gerekçe, insanlara beklenen fayda, riskler ve itirazlar, dil durumu, doğrulanan kontroller ve kalan belirsizlikler bulunur. Kişisel veri, gizli belge ve erişim anahtarı eklenmez.
+2. İnsan Merkezli Konsey’e bağlı İnsan Merkezli Hukuk Konseyi, kesin metin sürümünü değerlendirir. Yetkili üyelerin tümünün açık olumlu oyu gerekir. Ret, çekimserlik veya eksik oy varsa yayın yapılmaz. Gerekçeli karar ve oylama sonucu, onaylanan kesin commit’e bağlanır.
+3. Onaylanan metin değişirse yeni commit yeniden onaya gider. Taslak PR açmak veya ana dala birleştirmek yayın izni değildir. Yetkili kişi, onaylanan commit’i yeni sürüm olarak yayımlar ve önceki sürümü korur.
 
 ## Bağlı kurallar
 
