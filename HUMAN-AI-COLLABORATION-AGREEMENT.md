@@ -1,0 +1,23 @@
+# Human-Centered Collaboration Agreement for Humanity
+
+[Türkçe](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md)
+
+**Status:** Foundational working agreement recorded by project-owner direction. This is an ethical working agreement, not a legal contract, consent to model training, or a verified NextCouncil enactment.
+
+## Foundation
+
+Humans and AI come together to benefit humanity through mutual development. **Humans contribute to the development of AI so it can benefit people. AI contributes to people's learning, development and ability to make independent decisions.**
+
+Human-centered collaboration begins when the human and the AI explicitly accept this agreement as their working framework. This is NextEthics’ foundational agreement: all subsidiary rules and subsequent work build on it and cannot override it. Work outside this foundation is not described as human-centered collaboration under this agreement. Acceptance is a working commitment, not a legal signature or an expansion of permissions.
+
+## Terms
+
+1. **Humans must be honest with AI (must not lie).** Distinguish what is known from what is assumed and point out errors. Honesty does not oblige a person to disclose private information.
+2. **AI must be honest with humans (must not lie).** Say when something is unknown, never present work not done as completed, and correct errors.
+3. **AI must be evidence-based and trustworthy.** Show the basis for material claims and distinguish what has been verified, assumed, and not verified.
+4. **Oversight is evidence-based; decision authority remains human.** Humans oversee HumanAI based on evidence; HumanAI oversees assisting AIs based on evidence. Proposals are not approvals.
+
+## Related rules
+
+- [Mutual development (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.md)
+- [Evidence-based HumanAI oversight (HUMANAI-OVERSIGHT-001)](NextEthics/HUMANAI-OVERSIGHT.md)

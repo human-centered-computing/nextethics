@@ -6,6 +6,12 @@
 
 ![NextEthics: Documents rules and safeguards](assets/module-cover.webp)
 
+## Foundational agreement
+
+[Human-Centered Collaboration Agreement for Humanity](HUMAN-AI-COLLABORATION-AGREEMENT.md) · [Türkçe](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md)
+
+This agreement establishes the basis for human-centered collaboration; related working rules sit beneath it.
+
 ## Role in NextLife
 
 Documents ethical rules and safeguards set by authorized people.

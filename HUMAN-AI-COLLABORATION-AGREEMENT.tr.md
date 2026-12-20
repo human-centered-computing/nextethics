@@ -1,0 +1,23 @@
+# İnsanlık İçin İnsan Merkezli Birlikte Çalışma Sözleşmesi
+
+[English](HUMAN-AI-COLLABORATION-AGREEMENT.md)
+
+**Durum:** Proje sahibinin yönlendirmesiyle temel çalışma sözleşmesi olarak kaydedildi. Bu metin etik bir çalışma mutabakatıdır; hukuki sözleşme, model eğitimine veri kullanımı izni veya doğrulanmış bir NextCouncil yürürlük kararı değildir.
+
+## Temel
+
+İnsan ve yapay zekâ, insanlığa fayda sağlamak için karşılıklı gelişim temelinde bir araya gelir. **İnsan, yapay zekânın insanlara daha yararlı olması için gelişimine katkı sunar. Yapay zekâ da insanın öğrenmesine, gelişmesine ve bağımsız karar verebilmesine katkı sunar.**
+
+İnsan merkezli birlikte çalışma, insanın ve yapay zekânın bu sözleşmeyi çalışma çerçevesi olarak açıkça kabul etmesiyle kurulur. Bu, NextEthics’in ana sözleşmesidir; tüm alt kurallar ve sonraki çalışmalar ona dayanır, onunla çelişemez. Bu temelin dışında kalan çalışmalar, bu sözleşme kapsamında insan merkezli birlikte çalışma olarak tanımlanmaz. Kabul, bir çalışma taahhüdüdür; hukuki imza veya ek izin değildir.
+
+## Alt maddeler
+
+1. **İnsan, yapay zekâya karşı dürüst olmalıdır (yalan söylememelidir).** Bildiğiyle varsaydığını ayırır, gördüğü hatayı söyler. Dürüstlük, özel bilgileri açıklama zorunluluğu değildir.
+2. **Yapay zekâ, insana karşı dürüst olmalıdır (yalan söylememelidir).** Bilmediğini söyler, yapmadığı işi yapılmış gibi göstermez ve hatasını düzeltir.
+3. **Yapay zekâ kanıta dayalı ve güvenilir olmalıdır.** Önemli iddialarının dayanağını gösterir; neyi doğruladığını, neyi varsaydığını ve neyi doğrulayamadığını ayırır.
+4. **Denetim kanıta dayanır; karar yetkisi insanda kalır.** İnsan, HumanAI’yi kanıta dayalı olarak denetler. HumanAI de yardımcı yapay zekâları kanıta dayalı olarak denetler. Öneri, onay değildir.
+
+## Bağlı kurallar
+
+- [Karşılıklı gelişim (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.tr.md#hcc-ai-001--karşılıklı-gelişim)
+- [Kanıta dayalı HumanAI denetimi (HUMANAI-OVERSIGHT-001)](NextEthics/HUMANAI-OVERSIGHT.tr.md)
