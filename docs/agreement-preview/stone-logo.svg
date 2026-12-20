@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="logo-title logo-desc">
+<title id="logo-title">Human-Centered Computing · Stone mark</title><desc id="logo-desc">The original curved mark and central dot, carved into a shaped limestone tablet inspired by Sumerian stelae.</desc>
+<defs>
+ <radialGradient id="bg" cx=".29" cy=".18" r=".89"><stop stop-color="#474136"/><stop offset="1" stop-color="#24221e"/></radialGradient>
+ <linearGradient id="lip" x2=".83" y2=".93"><stop stop-color="#f1dfb8"/><stop offset=".42" stop-color="#a38a66"/><stop offset="1" stop-color="#55402f"/></linearGradient>
+ <radialGradient id="stone" cx=".28" cy=".2" r=".9"><stop stop-color="#e7d6b4"/><stop offset=".61" stop-color="#bc9d75"/><stop offset="1" stop-color="#927457"/></radialGradient>
+ <linearGradient id="cut" x2=".63" y2="1"><stop stop-color="#3a2b21"/><stop offset=".24" stop-color="#534032"/><stop offset="1" stop-color="#805e41"/></linearGradient>
+ <linearGradient id="amber" x2=".55" y2="1"><stop stop-color="#77512d"/><stop offset="1" stop-color="#ad7a48"/></linearGradient>
+ <filter id="rough" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".048 .087" numOctaves="6" seed="46"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".37"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <filter id="depth" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="13" stdDeviation="18" flood-color="#0f0c09" flood-opacity=".68"/></filter>
+ <path id="slab" d="M80 528 74 486 68 477 72 416 65 399 64 258 69 245 65 221 75 174 71 158 85 134 103 101 121 95 136 76 177 65 196 51 224 54 251 42 291 44 315 40 352 49 381 43 413 54 436 55 468 75 483 77 494 96 514 112 514 126 529 148 526 168 534 194 531 235 538 315 534 334 541 363 537 386 539 421 533 437 531 486 526 495 526 511 512 526 514 544 485 545 472 553 450 554 438 549 370 555 322 552 298 562 267 563 243 557 226 562 166 549 145 554 131 548 110 552 97 541Z"/>
+ <path id="a" d="M93 386V174c0-35 29-64 64-64 22 0 39 10 54 30l43 58a59 59 0 0 0-41 20l-46-61c-8-11-27-5-27 9v177c0 24-19 43-43 43h-4Z"/>
+ <path id="b" d="M419 126v212c0 35-29 64-64 64-22 0-39-10-54-30l-43-58a59 59 0 0 0 41-20l46 61c8 11 27 5 27-9V169c0-24 19-43 43-43h4Z"/>
+ <clipPath id="stone-clip"><use href="#slab"/></clipPath>
+</defs>
+<path fill="url(#bg)" d="M0 0h600v600H0z"/>
+<use href="#slab" fill="url(#lip)" stroke="#514232" stroke-width="3" filter="url(#depth)"/>
+<g clip-path="url(#stone-clip)">
+ <path fill="url(#stone)" filter="url(#rough)" d="M83 538 77 437 72 253 79 177Q86 116 134 87 196 51 306 51 422 51 467 86 509 117 521 171L531 365 523 489 507 537 460 550 369 546 268 557 164 545 104 547Z"/>
+ <path fill="none" stroke="#624c38" stroke-opacity=".26" stroke-width="1.2" d="m79 274 23-9 14 6 17-13m-49 204 16-21 22 2 12-11m287-352 25 14-4 16 28 15m51 244-20 7-13-8-23 7m-26 171-5-22 13-16-7-22M118 110l8 19 18 2m314 390-12 12-26-5"/>
+ <path d="M104 482 95 222Q96 150 141 112 191 74 301 74 412 74 454 110 493 143 501 221l2 220-13 68-384 4Z" fill="none" stroke="#655039" stroke-opacity=".64" stroke-width="2"/>
+ <path d="M104 485 95 225Q96 153 141 115 191 77 301 77 412 77 454 113 493 146 501 224l2 220-13 68-384 4Z" fill="none" stroke="#f4e0af" stroke-opacity=".45" stroke-width="1.5"/>
+ <g fill="none" stroke="#443727" stroke-opacity=".37" stroke-width="1.2"><path d="m83 133 19 15 15-3 10 13 22 3 17 10 7-2 21 15m326-43-25 31-19 3-12 12-19 4-10 11m94 257-27-17-14 7-17-7-14 7-22-3m-334 73 21-13 20 1 12-8 13 1 9-12 17 2m159 68-12-13 3-12-9-11-1-17"/></g><g transform="translate(44 55)">
+  <g transform="translate(0 3)" fill="#d4ba8e" opacity=".52" stroke="#f8e3bb" stroke-width="2"><use href="#a"/><use href="#b"/><circle cx="256" cy="256" r="33"/></g>
+  <g fill="url(#cut)" stroke="#302318" stroke-width="1.4"><use href="#a"/><use href="#b"/></g>
+  <circle cx="256" cy="256" r="33" fill="url(#amber)" stroke="#51351f" stroke-width="1.6"/>
+ </g>
+<g opacity=".25" fill="#6f5942"><path d="m88 185 13 4 4 20-6 14-12-15zm35 340 18-10 12 12-4 7zm322-430 17 4 7 15-16 3-9-10zm60 300 19 13-5 21-12-9zm-243 137 17-6 10 8-15 11zm-110-373 19 5-10 7-18-6zm341 57 11-4 8 22-5 7z"/></g></g></svg>
