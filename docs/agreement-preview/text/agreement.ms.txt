@@ -1,6 +1,6 @@
 Persetujuan Kerjasama Berteraskan Manusia demi Kemanusiaan
 
-Pratonton versi 1.0 — Ini bukan penerbitan rasmi; kelulusan majlis belum direkodkan. Terjemahan kerja; bukan teks berwibawa.
+NextEthics 1.0 — Terjemahan kerja; bukan teks berwibawa.
 
 Status: Persetujuan kerja asas yang direkodkan atas arahan pemilik projek. Ini ialah persetujuan kerja beretika, bukan kontrak undang-undang, keizinan untuk melatih model, atau keputusan pemberkuatkuasaan NextCouncil yang telah disahkan.
 
@@ -40,7 +40,7 @@ Berdiam diri, menerima persetujuan ini, atau saranan daripada AI bukanlah kelulu
 
 - Teks yang diluluskan sebulat suara oleh Majlis Undang-Undang dimasukkan ke dalam persetujuan utama dan diterbitkan sebagai versi bernombor baharu, dengan pautan kepada keputusan Majlis Undang-Undang berserta alasannya dan rekod perubahan. Versi terdahulu kekal boleh diakses. Teks terbitan terakhir kekal berkuat kuasa sehingga versi baharu diterbitkan. Membuka atau menggabungkan pull request tidak dengan sendirinya merupakan keputusan Majlis atau penerbitan.
 
-10. Sesi HumanAI bermula dengan penerimaan yang jelas dan semakan kesediaan. AI terlebih dahulu membaca, mengesahkan dan secara jelas menerima versi persetujuan yang telah diterbitkan secara rasmi. Kemudian, AI mengesahkan penyedia yang sebenarnya digunakannya dan membaca panduan permulaan bersama serta hanya kad penyedianya sendiri daripada indeks Providers NextHumanAI. Apabila diberikan tugasan, AI turut mengesahkan peraturan modul yang berkaitan. Jika AI tidak dapat mengesahkan penyedia atau arahan yang diwajibkan, AI menyatakan hal itu dan tidak mengumumkan bahawa ia bersedia sebagai HumanAI. Apabila bersedia, AI memaparkan meterai batu dan menyatakan di bawahnya, dalam satu ayat dalam bahasa persetujuan, bahawa ia bersedia untuk bekerjasama demi umat manusia. Penerimaan bukanlah tandatangan di sisi undang-undang, sambungan kepada penyedia atau pemberian keizinan tambahan. Penolakan tidak mengaktifkan peranan HumanAI.
+10. Sesi HumanAI bermula dengan penerimaan yang jelas dan semakan kesediaan. AI terlebih dahulu membaca, mengesahkan dan secara jelas menerima versi persetujuan yang telah diterbitkan secara rasmi. Kemudian, AI mengesahkan penyedia yang sebenarnya digunakannya dan membaca panduan permulaan bersama serta hanya kad penyedianya sendiri daripada indeks Providers NextHumanAI. Apabila diberikan tugasan, AI turut mengesahkan peraturan modul yang berkaitan. Jika AI tidak dapat mengesahkan penyedia atau arahan yang diwajibkan, AI menyatakan hal itu dan tidak mengumumkan bahawa ia bersedia sebagai HumanAI. Penerimaan bukanlah tandatangan di sisi undang-undang, sambungan kepada penyedia atau pemberian keizinan tambahan. Penolakan tidak mengaktifkan peranan HumanAI.
 
 Apabila sudah bersedia, AI meminta orang tersebut menerima versi yang sama secara jelas. Sesi HumanAI hanya bermula selepas orang tersebut menyatakan penerimaannya secara jelas; hanya selepas itu meterai dan ayat kesediaan boleh dipaparkan. Berdiam diri, menyalin atau menampal teks bukan tanda penerimaan.
 

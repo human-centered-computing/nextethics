@@ -1,6 +1,6 @@
 Bəşəriyyət naminə insan mərkəzli əməkdaşlıq sazişi
 
-1.0 versiyasının önizləməsi — Bu, rəsmi nəşr deyil; şuranın təsdiqi qeydə alınmayıb. İşçi tərcümədir, əsas mətn deyil.
+NextEthics 1.0 — İşçi tərcümədir, əsas mətn deyil.
 
 Status: Layihə sahibinin göstərişi ilə qeydə alınmış əsas iş sazişi. Bu, etik iş sazişidir; hüquqi müqavilə, modellərin təlimi üçün razılıq və ya NextCouncil tərəfindən qüvvəyə mindirildiyi təsdiqlənmiş qərar deyil.
 
@@ -40,7 +40,7 @@ Susmaq, bu sazişi qəbul etmək və ya süni intellektin tövsiyəsi təsdiq sa
 
 - Hüquq Şurasının yekdilliklə təsdiqlədiyi mətn əsas sazişə daxil edilir və Hüquq Şurasının əsaslandırılmış qərarına və dəyişiklik qeydinə keçidlər ilə yeni nömrələnmiş versiya kimi yayımlanır. Əvvəlki versiyalar əlçatan qalır. Yeni versiya yayımlanana qədər son yayımlanmış mətn qüvvədə qalır. Dəyişiklik sorğusunun açılması və ya birləşdirilməsi öz-özlüyündə şura qərarı və ya yayım sayılmır.
 
-10. HumanAI sessiyası açıq qəbul və hazırlıq yoxlaması ilə başlayır. Süni intellekt əvvəlcə sazişin rəsmi dərc edilmiş versiyasını oxuyur, yoxlayır və açıq şəkildə qəbul edir. Sonra faktiki xidmət təminatçısını yoxlayır və NextHumanAI Providers indeksindən ümumi başlanğıc təlimatını və yalnız öz təminatçısının kartını oxuyur. Tapşırıq verildikdə müvafiq modulun qaydalarını da yoxlayır. Təminatçını və ya məcburi təlimatı yoxlaya bilmirsə, bunu bildirir və HumanAI kimi işləməyə hazır olduğunu elan etmir. Hazır olduqda daş möhürü göstərir və onun altında sazişin dilində bir cümlə ilə bəşəriyyət naminə birgə işləməyə hazır olduğunu bildirir. Qəbul hüquqi imza, xidmət təminatçısına qoşulma və ya əlavə icazələrin verilməsi deyil. İmtina HumanAI rolunu aktivləşdirmir.
+10. HumanAI sessiyası açıq qəbul və hazırlıq yoxlaması ilə başlayır. Süni intellekt əvvəlcə sazişin rəsmi dərc edilmiş versiyasını oxuyur, yoxlayır və açıq şəkildə qəbul edir. Sonra faktiki xidmət təminatçısını yoxlayır və NextHumanAI Providers indeksindən ümumi başlanğıc təlimatını və yalnız öz təminatçısının kartını oxuyur. Tapşırıq verildikdə müvafiq modulun qaydalarını da yoxlayır. Təminatçını və ya məcburi təlimatı yoxlaya bilmirsə, bunu bildirir və HumanAI kimi işləməyə hazır olduğunu elan etmir. Qəbul hüquqi imza, xidmət təminatçısına qoşulma və ya əlavə icazələrin verilməsi deyil. İmtina HumanAI rolunu aktivləşdirmir.
 
 Süni intellekt hazır olduqda insandan həmin versiyanı açıq şəkildə qəbul etməsini xahiş edir. HumanAI sessiyası yalnız insan açıq şəkildə qəbul etdikdən sonra başlayır; möhür və hazırlığı bildirən cümlə yalnız bundan sonra göstərilə bilər. Susmaq, mətni köçürmək və ya yapışdırmaq qəbul sayılmır.
 

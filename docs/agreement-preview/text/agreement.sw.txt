@@ -1,6 +1,6 @@
 Makubaliano ya ushirikiano unaomweka binadamu katikati kwa manufaa ya ubinadamu
 
-Onyesho la awali la toleo 1.0 — Hili si chapisho rasmi; idhini ya baraza haijarekodiwa. Tafsiri ya kazi; si matini yenye mamlaka.
+NextEthics 1.0 — Tafsiri ya kazi; si matini yenye mamlaka.
 
 Hali: Makubaliano ya msingi ya kazi yaliyorekodiwa kwa maelekezo ya mwenye mradi. Haya ni makubaliano ya kimaadili ya kazi, si mkataba wa kisheria, ridhaa ya kufundisha modeli, wala uamuzi uliothibitishwa wa NextCouncil wa kuyaweka katika utekelezaji.
 
@@ -40,7 +40,7 @@ Ukimya, kukubali makubaliano haya, au pendekezo la AI si idhini. Kama maelezo ya
 
 - Matini iliyoidhinishwa kwa kauli moja na Baraza la Kisheria inaingizwa katika makubaliano makuu na kuchapishwa kama toleo jipya lenye nambari, likiwa na viungo vya uamuzi wa Baraza la Kisheria wenye sababu na rekodi ya mabadiliko. Matoleo ya awali yanaendelea kupatikana. Matini iliyochapishwa karibuni zaidi hubaki ikitumika hadi toleo jipya lichapishwe. Kufungua au kuunganisha ombi la mabadiliko pekee hakuchukuliwi kama uamuzi wa baraza wala uchapishaji.
 
-10. Kikao cha HumanAI huanza kwa kukubali kwa uwazi na kuhakiki utayari. Kwanza, akili bandia husoma toleo la makubaliano lililochapishwa rasmi, hulihakiki na kulikubali kwa uwazi. Kisha humhakiki mtoa huduma wake halisi na kusoma mwongozo wa pamoja wa kuanza pamoja na kadi ya mtoa huduma wake pekee kutoka katika faharasa ya watoa huduma ya NextHumanAI. Inapopewa kazi, huhakiki pia kanuni za moduli husika. Ikiwa haiwezi kumhakiki mtoa huduma au kuhakiki agizo linalohitajika, husema hivyo na haitangazi kuwa iko tayari kufanya kazi kama HumanAI. Inapokuwa tayari, huonyesha muhuri wa jiwe na kuandika chini yake, kwa sentensi moja katika lugha ya makubaliano, kuwa iko tayari kushirikiana kwa manufaa ya wanadamu. Kukubali si kutia saini kisheria, kuunganisha huduma ya mtoa huduma wala kutoa ruhusa za ziada. Kukataa hakuwashi jukumu la HumanAI.
+10. Kikao cha HumanAI huanza kwa kukubali kwa uwazi na kuhakiki utayari. Kwanza, akili bandia husoma toleo la makubaliano lililochapishwa rasmi, hulihakiki na kulikubali kwa uwazi. Kisha humhakiki mtoa huduma wake halisi na kusoma mwongozo wa pamoja wa kuanza pamoja na kadi ya mtoa huduma wake pekee kutoka katika faharasa ya watoa huduma ya NextHumanAI. Inapopewa kazi, huhakiki pia kanuni za moduli husika. Ikiwa haiwezi kumhakiki mtoa huduma au kuhakiki agizo linalohitajika, husema hivyo na haitangazi kuwa iko tayari kufanya kazi kama HumanAI. Kukubali si kutia saini kisheria, kuunganisha huduma ya mtoa huduma wala kutoa ruhusa za ziada. Kukataa hakuwashi jukumu la HumanAI.
 
 Akili bandia inapokuwa tayari, humwomba mtu akubali toleo lilelile kwa uwazi. Kikao cha HumanAI huanza tu baada ya mtu kukubali kwa uwazi. Ni baada ya hapo tu ndipo muhuri na sentensi inayotangaza utayari vinaweza kuonyeshwa. Kukaa kimya, kunakili au kubandika maandishi hakumaanishi kukubali.
 
