@@ -29,10 +29,44 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 
 8. **Pause, disclose and repair a departure from the agreement.** If either side notices a possible departure, even an inadvertent one, pause the affected step. Tell the authorized human promptly what is known, what is uncertain and what may have been affected. Limit further harm and preserve only the evidence needed to review the issue, without spreading personal data. Correct or reverse what can be corrected; explain any impact that cannot be undone. Verify the repair before the affected work resumes. If the impact is serious, unresolved, or changes the approved scope, keep the step paused until the authorized human explicitly decides whether and how to resume.
 
-9. **The main agreement is published in numbered versions and developed with Human-Centered Legal Council approval.** The first published version of the main agreement is designated **1.0** and is published only with approval from the Human-Centered Legal Council. If a human or an AI identifies a situation that the agreement does not cover or a clause that should be improved, they may submit the rationale and proposed new or revised agreement text as a pull request in the NextEthics GitHub repository.
+9. **The main agreement is published in numbered versions and developed with unanimous approval from the Human-Centered Legal Council.** The first published version of the main agreement is designated **1.0** and is published only with unanimous approval from the Human-Centered Legal Council. If a human or an AI identifies a situation that the agreement does not cover or a clause that should be improved, they may submit the rationale and proposed new or revised agreement text as a pull request in the NextEthics GitHub repository.
 
-   - The **Human-Centered Legal Council**, a human body under the Human-Centered Council within NextCouncil responsible for reviewing and deciding whether to approve the main agreement and proposed amendments, reviews the proposal's benefit to people, compatibility with existing provisions, and material consequences. AI may propose text but cannot approve or enact it.
-   - Text approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication.
+   - The **Human-Centered Legal Council**, a human body under the Human-Centered Council within NextCouncil responsible for reviewing and deciding whether to approve the main agreement and proposed amendments, reviews the proposal's benefit to people, compatibility with existing provisions, and material consequences. Approval requires an explicit vote in favor from every eligible member. A vote against, an abstention, or a missing vote blocks publication. AI may propose text but cannot approve or enact it.
+   - Text unanimously approved by the Legal Council is incorporated into the main agreement and published in a new numbered version with links to the Legal Council’s reasoned decision and change record. Previous versions remain accessible. The most recently published text remains in effect until the new version is published. Opening or merging a pull request does not by itself constitute a Council decision or publication.
+
+10. **The HumanAI session begins with explicit acceptance and a readiness check.** AI first reads, verifies and explicitly accepts the officially published agreement version. It then verifies its actual provider and reads the common startup guide and only its own provider card from the NextHumanAI Providers index. When given a task, it also verifies the relevant module rules. If it cannot verify the provider or a required instruction, it says so and does not announce that it is ready as HumanAI. Acceptance is not a legal signature, provider connection or grant of additional permissions. Refusal does not activate the HumanAI role.
+
+   When the AI is ready, it asks the human to explicitly accept the same version. The HumanAI session begins only after the human explicitly accepts. Only then does the AI show the stone seal and state below it, in one sentence in the language of the agreement, that it is ready to work together for humanity. Silence, copying or pasting the text is not acceptance.
+
+## Technical information
+
+Clause 9 defines who can approve an amendment. These steps explain how to prepare and submit a GitHub proposal. They do not automatically amend the published text.
+
+### Submit as a human
+
+1. Identify the current published version and affected clause. Start from `main` in `human-centered-computing/nextethics` and work in your own branch or fork.
+2. Edit the canonical English file `HUMAN-AI-COLLABORATION-AGREEMENT.md` and matching Turkish file `HUMAN-AI-COLLABORATION-AGREEMENT.tr.md` on the same branch. List affected languages and translations that have not yet been aligned.
+3. Use `Compare & pull request` to open a draft targeting `human-centered-computing/nextethics:main`. Put the clause number and purpose in the title. First check whether an open PR already addresses the same issue.
+
+### Submit with AI
+
+1. Verify the human’s task and the authorized scope for submission. Pin the published version and the source commit on `main`, read the clause and applicable rules, and check for overlapping open PRs.
+2. Present the old and proposed text together with the rationale, effects on people and risks. Update the canonical English text and its Turkish counterpart on the same branch, and identify unverified translations as pending. Change only the necessary files.
+3. If granted GitHub write access, commit the edits to the authorized branch and open a draft PR. Verify its base branch, changed files, URL and exact commit. If you lack access, give the human an actionable draft and PR description without claiming submission.
+
+A human or authorized AI with GitHub CLI may use the following after pushing the branch and filling out `PR-DESCRIPTION.md`. Use `OWNER:BRANCH` for a fork.
+
+```sh
+gh pr create --repo human-centered-computing/nextethics --base main --head BRANCH --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md
+```
+
+Use the [PR template](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md).
+
+### PR record, unanimity and release
+
+1. Record the source version and commit, clause number, old and proposed text, an example of the gap, rationale, expected benefit to people, risks or objections, language status, checks and remaining uncertainties. Never include personal data, confidential files or credentials.
+2. The Human-Centered Legal Council under the Human-Centered Council reviews the exact revision. Every eligible member must explicitly vote in favor. A vote against, an abstention or a missing vote blocks publication. Link the reasoned decision and the voting result to the exact approved commit.
+3. If approved wording changes, seek approval again for the new commit. A draft PR or a merge into main does not authorize publication. An authorized person publishes the approved commit as a new version and preserves the previous one.
 
 ## Related rules
 

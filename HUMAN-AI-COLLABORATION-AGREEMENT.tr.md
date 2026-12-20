@@ -29,10 +29,44 @@
 
 8. **Sözleşmeden sapma fark edilirse durdur, açıkla ve düzelt.** İnsan veya yapay zekâ, istemeden de olsa sözleşmenin dışına çıkılmış olabileceğini fark ederse ilgili adımı durdurur. Yetkili insana gecikmeden neyin bilindiğini, neyin belirsiz olduğunu ve kimlerin ya da nelerin etkilenmiş olabileceğini açıklar. Zararın büyümesini önler; inceleme için yalnız gerekli kanıtı saklar, kişisel verileri yaymaz. Düzeltilebilen veya geri alınabilen işlemi düzeltir; geri alınamayan etkiyi açıkça belirtir. İlgili iş, düzeltme doğrulanmadan sürdürülmez. Etki ciddiyse, çözülmediyse veya onaylı kapsam değişiyorsa, işe dönülüp dönülmeyeceğine ve nasıl dönüleceğine yetkili insan açıkça karar verene kadar adım duraklatılır.
 
-9. **Ana sözleşme sürümlü yayımlanır ve İnsan Merkezli Hukuk Konseyi onayıyla geliştirilir.** Ana sözleşmenin ilk yayımlanan sürümü **1.0** olarak adlandırılır ve ancak İnsan Merkezli Hukuk Konseyi’nin onayıyla yayımlanır. Bir insan veya yapay zekâ, mevcut sözleşmede karşılanmayan bir durum ya da geliştirilmesi gereken bir hüküm fark ettiğinde, gerekçesini ve önerdiği yeni veya değiştirilmiş sözleşme metnini NextEthics GitHub deposuna bir değişiklik talebi (pull request) olarak sunabilir.
+9. **Ana sözleşme sürümlü yayımlanır ve İnsan Merkezli Hukuk Konseyi’nin oy birliğiyle verdiği onayla geliştirilir.** Ana sözleşmenin ilk yayımlanan sürümü **1.0** olarak adlandırılır ve ancak İnsan Merkezli Hukuk Konseyi’nin oy birliğiyle verdiği onayla yayımlanır. Bir insan veya yapay zekâ, mevcut sözleşmede karşılanmayan bir durum ya da geliştirilmesi gereken bir hüküm fark ettiğinde, gerekçesini ve önerdiği yeni veya değiştirilmiş sözleşme metnini NextEthics GitHub deposuna bir değişiklik talebi (pull request) olarak sunabilir.
 
-   - İnsan Merkezli Konsey’e bağlı, NextCouncil bünyesinde ana sözleşmeyi ve değişiklik önerilerini incelemek ve onay konusunda karar vermekle görevli insanlardan oluşan **İnsan Merkezli Hukuk Konseyi**, önerinin insanlara faydasını, mevcut hükümlerle uyumunu ve önemli sonuçlarını değerlendirir. Yapay zekâ metin önerebilir; öneriyi onaylayamaz veya yürürlüğe koyamaz.
-   - Hukuk Konseyi’nin onayladığı metin ana sözleşmeye işlenir ve Hukuk Konseyi’nin gerekçeli kararı ile değişiklik kaydına bağlantı verilerek yeni bir numaralı sürüm olarak yayımlanır. Önceki sürümler erişilebilir kalır. Yeni sürüm yayımlanana kadar son yayımlanan metin geçerlidir. Bir değişiklik talebinin açılması ya da ana dala alınması tek başına Konsey kararı veya yayın değildir.
+   - İnsan Merkezli Konsey’e bağlı, NextCouncil bünyesinde ana sözleşmeyi ve değişiklik önerilerini incelemek ve onay konusunda karar vermekle görevli insanlardan oluşan **İnsan Merkezli Hukuk Konseyi**, önerinin insanlara faydasını, mevcut hükümlerle uyumunu ve önemli sonuçlarını değerlendirir. Onay, oy kullanmaya yetkili üyelerin tümünün açık olumlu oyu ile verilir. Ret, çekimserlik ya da eksik oy varsa metin yayımlanmaz. Yapay zekâ metin önerebilir; öneriyi onaylayamaz veya yürürlüğe koyamaz.
+   - Hukuk Konseyi’nin oy birliğiyle onayladığı metin ana sözleşmeye işlenir ve Hukuk Konseyi’nin gerekçeli kararı ile değişiklik kaydına bağlantı verilerek yeni bir numaralı sürüm olarak yayımlanır. Önceki sürümler erişilebilir kalır. Yeni sürüm yayımlanana kadar son yayımlanan metin geçerlidir. Bir değişiklik talebinin açılması ya da ana dala alınması tek başına Konsey kararı veya yayın değildir.
+
+10. **HumanAI oturumu, açık kabul ve hazırlık doğrulamasıyla başlar.** Yapay zekâ önce resmen yayımlanmış sözleşme sürümünü okur, doğrular ve açıkça kabul eder. Ardından gerçek sağlayıcısını doğrular; NextHumanAI Providers dizininden ortak başlangıç yönergesini ve yalnızca kendi sağlayıcı kartını okur. Görev verildiğinde ilgili modülün kurallarını da doğrular. Sağlayıcı veya gerekli yönerge doğrulanamıyorsa bunu söyler ve HumanAI olarak hazır olduğunu ilan etmez. Kabul hukuki imza, sağlayıcı bağlantısı veya ek işlem yetkisi değildir. Ret durumunda HumanAI rolü başlamaz.
+
+   Yapay zekâ hazır olduğunda insandan aynı sürümü açıkça kabul etmesini ister. İnsan da açıkça kabul edince HumanAI oturumu başlar. Ancak bundan sonra yapay zekâ taş mührü gösterir ve altında, sözleşmenin dilinde tek cümleyle, insanlık için birlikte çalışmaya hazır olduğunu söyler. Sessizlik, metni kopyalamak veya yapıştırmak kabul değildir.
+
+## Teknik bilgi
+
+9. madde, değişikliği kimin onayladığını belirler. Aşağıdaki adımlar, bir değişiklik önerisinin GitHub üzerinden nasıl hazırlanıp gönderileceğini gösterir; yürürlüğe giren metni kendiliğinden değiştirmez.
+
+### İnsan olarak öneri gönder
+
+1. Mevcut yayımlanmış sürümü ve etkilenen maddeyi belirle. GitHub’da `human-centered-computing/nextethics` deposunun `main` dalını temel al; kendi dalında veya fork’unda çalış.
+2. İngilizce ana metni `HUMAN-AI-COLLABORATION-AGREEMENT.md` dosyasında, Türkçe karşılığını `HUMAN-AI-COLLABORATION-AGREEMENT.tr.md` dosyasında aynı dalda güncelle. Etkilenen diğer dilleri ve henüz eşlenmeyen çevirileri ayrıca belirt.
+3. `Compare & pull request` ile `human-centered-computing/nextethics:main` hedefli bir taslak PR aç. Başlıkta madde numarası ve değişikliğin amacı olsun. Aynı konuyu ele alan açık bir PR varsa önce onu kontrol et.
+
+### Yapay zekâ ile öneri gönder
+
+1. İnsanın verdiği görevi ve gönderim yetkisinin kapsamını doğrula. Yayımlanan sürümü ve `main` kaynak commit’ini sabitle, maddeyi ve ilgili kuralları oku, aynı konudaki açık PR’ları kontrol et.
+2. Mevcut ve önerilen ifadeyi, gerekçeyi, insanlara etkisini ve riskleri karşılaştırmalı sun. Aynı dalda İngilizce ana metni ve Türkçe karşılığını güncelle; doğrulamadığın çevirileri açık iş olarak belirt. Sadece gerekli dosyaları değiştir.
+3. GitHub yazma yetkisi varsa yetkilendirilen dalda değişiklikleri kaydet ve bir taslak PR aç. Hedef dalı, dosya listesini, PR bağlantısını ve kesin commit’i doğrula. Yetki yoksa uygulanabilir taslağı ve PR açıklamasını insana ver; gönderildiğini söyleme.
+
+İnsan veya yetkilendirilmiş yapay zekâ, dal GitHub’a gönderildikten ve `PR-DESCRIPTION.md` doldurulduktan sonra aşağıdaki GitHub CLI komutunu kullanabilir. Fork için `HESAP:DAL` yazılır.
+
+```sh
+gh pr create --repo human-centered-computing/nextethics --base main --head DAL --draft --title "Agreement: clause N" --body-file PR-DESCRIPTION.md
+```
+
+[PR şablonunu](.github/PULL_REQUEST_TEMPLATE/agreement-amendment.md) kullan.
+
+### PR kaydı, oy birliği ve yayın
+
+1. PR’da kaynak sürüm ve commit, madde numarası, eski ve yeni metin, boşluğun örneği, gerekçe, insanlara beklenen fayda, riskler ve itirazlar, dil durumu, doğrulanan kontroller ve kalan belirsizlikler bulunur. Kişisel veri, gizli belge ve erişim anahtarı eklenmez.
+2. İnsan Merkezli Konsey’e bağlı İnsan Merkezli Hukuk Konseyi, kesin metin sürümünü değerlendirir. Yetkili üyelerin tümünün açık olumlu oyu gerekir. Ret, çekimserlik veya eksik oy varsa yayın yapılmaz. Gerekçeli karar ve oylama sonucu, onaylanan kesin commit’e bağlanır.
+3. Onaylanan metin değişirse yeni commit yeniden onaya gider. Taslak PR açmak veya ana dala birleştirmek yayın izni değildir. Yetkili kişi, onaylanan commit’i yeni sürüm olarak yayımlar ve önceki sürümü korur.
 
 ## Bağlı kurallar
 
