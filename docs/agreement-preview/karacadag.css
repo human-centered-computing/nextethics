@@ -42,3 +42,27 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 .paper .seal-copy-control{margin:-.35rem auto 1.2rem;max-width:38rem;text-align:center}
 .paper .seal-copy-control .copy-plain-link{margin-inline:0}
 .paper .seal-copy-control .copy-link-fallback{margin:.5rem auto;text-align:start}
+
+/* Rough Karacadağ basalt and recessed, matte gold lettering. */
+body{background:radial-gradient(ellipse at 45% 0%,#2a2924 0%,#171918 51%,#111311 100%)}
+.bar{background:#171918ed;border-bottom-color:#645540;font-size:.92rem;padding-block:.62rem}
+.bar nav{gap:.25rem .85rem}.languages{margin-block:.65rem .36rem}.notice{font-size:.86rem;margin-block:.4rem .75rem}
+.paper{color:#edcf91;padding-block:clamp(2.35rem,6vw,4.25rem) clamp(2.4rem,6vw,4rem);filter:drop-shadow(0 .95rem 1.3rem #090a09b8)}
+.paper::before{background:radial-gradient(ellipse at 34% 11%,#a396732c 0,transparent 56%),linear-gradient(105deg,#0f12123d 0%,#1b1f1a13 46%,#0c0e0d61 100%),url("basalt-grain-v2.svg") repeat,#292c29;clip-path:polygon(7% 0,28% .18%,63% 0,86% .38%,91% .6%,98% 1.55%,99.6% 10%,100% 96%,98.4% 99.2%,91% 99.7%,53% 100%,25% 99.7%,2% 99.7%,.2% 96%,0 5%,1.2% 2.15%);box-shadow:inset .08rem .1rem .45rem #d1c3a766,inset -.4rem -.16rem 1.5rem #070908; border-radius:24% 25% .55rem .75rem / 1.65rem 2.25rem .9rem .65rem}
+.paper::after{display:none}
+.paper .intro{border-bottom:1px solid #ab8e57aa;padding-bottom:clamp(.95rem,3.4vw,1.6rem);margin-bottom:clamp(.95rem,3.8vw,1.75rem)}
+.paper .intro h1{font-size:clamp(1.65rem,4.75vw,3.55rem);max-width:16em;margin:.25rem auto .85rem;text-wrap:balance;line-height:1.13;letter-spacing:-.015em;color:#f3d79c;text-shadow:-1px -1px 0 #100c06,1px 1px 0 #a88b49,0 2px 3px #0a0a08;-webkit-text-stroke:.23px #6e5325}
+.paper .eyebrow{font-size:.66rem;color:#f0cc85;letter-spacing:.15em}
+.paper .universe-seal{max-width:min(64%,12.5rem);margin:.55rem auto .62rem}
+.paper .universe-seal img{border-radius:.35rem;filter:drop-shadow(0 .3rem .45rem #070a08aa)}
+.paper .seal-copy-control{margin:.3rem auto 0}
+.paper .seal-copy-control .copy-ai-text{border-color:#c8a560;background:#2f281b;color:#ffe4a8}
+.paper .seal-copy-control .copy-ai-text:hover{background:#493922}
+.paper .copy-feedback{font-size:.88rem}
+.paper p,.paper li{line-height:1.7;text-shadow:-.4px -.5px 0 #14130e,.33px .52px 0 #6c562f}
+.paper .clause strong,.paper h2,.paper h3{color:#f5d897;text-shadow:-.65px -.65px 0 #111009,.55px .75px 0 #8b6c36,0 1px 2px #13120db0}
+.paper .clause span{color:#e5bf75;font-variant-numeric:tabular-nums;text-shadow:-.55px -.6px 0 #080907,.45px .8px 0 #766445}
+.paper .sub{border-color:#9d8051}.paper .renewal-guide{border-color:#b19967}
+@media(max-width:580px){.bar{padding-inline:.85rem;padding-block:.52rem;row-gap:.13rem}.bar nav{gap:.12rem .6rem}.bar .seal-mini{min-height:2.1rem;min-width:2rem}.brand img{width:2rem;height:2rem}.languages{padding-inline:.85rem}.languages select,.languages button{min-block-size:2.38rem;padding-block:.18rem}.languages>a{margin-inline-start:.35rem}.notice{padding-inline:.85rem}.paper{padding-block:2rem 2.35rem}.paper .intro h1{max-width:15em;margin-block:.24rem .58rem}.paper .universe-seal{max-width:min(62%,9.5rem)}.paper .seal-copy-control .copy-ai-text{max-width:100%;white-space:normal;line-height:1.25}}
+@media(forced-colors:active){.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:CanvasText;text-shadow:none;-webkit-text-stroke:0}.paper .seal-copy-control .copy-ai-text{color:ButtonText;background:ButtonFace}}
+@media print{.paper,.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:#111;text-shadow:none;filter:none;-webkit-text-stroke:0}.paper .seal-copy-control{display:none}}
