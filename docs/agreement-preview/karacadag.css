@@ -12,3 +12,14 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 @media print{.paper{color:#111}.paper h1,.paper .clause span{text-shadow:none}.paper .clause span{color:#28190f}}
 
 .universe-seal{max-width:min(82%,24rem)} .universe-seal img{clip-path:none;border-radius:.45rem;aspect-ratio:1;object-fit:contain}
+
+/* Matte gold inlay on the text only; no change to the plain-text files. */
+.paper{color:#f1d59d;--gold-inlay:#f1d59d;--gold-headline:#f7d991}
+.paper h1,.paper h2,.paper h3,.paper .eyebrow{color:var(--gold-headline);text-shadow:-.85px -.8px 0 #1b150e,.7px .9px 0 #7a5f36,0 2px 2px #15110c99}
+.paper p,.paper li,.paper .clause span,.paper .plain a,.paper strong{color:var(--gold-inlay);text-shadow:-.45px -.55px 0 #211a11,.36px .55px 0 #6b522f}
+.paper a,.paper .renewal-guide a{color:#ffe3a3;text-decoration-color:#c9a55e;text-underline-offset:.19em}
+.paper a:focus-visible{outline-color:#ffe3a3}
+.paper .renewal-guide pre{color:#f8e0af;background:#25221e;border-color:#a68b55;text-shadow:none}
+.paper ::selection{background:#ffde92;color:#201b16;text-shadow:none}
+@media print{.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:#111;text-shadow:none;background:none}}
+@media(forced-colors:active){.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:CanvasText;text-shadow:none}}
