@@ -40,4 +40,8 @@ Bêdengî, qebûlkirina vê peymanê an pêşniyara AI ne pejirandin e. Ger rave
 
 - Metna ku Encûmena Hiqûqî bi yekdengî dipejirîne tê xistin nav peymana bingehîn û wek guhertoyeke nû ya hejmarkirî bi girêdanên biryara bi sedem a Encûmena Hiqûqî û tomara guhertinê tê weşandin. Guhertoyên berê gihîştbar dimînin. Heta guhertoya nû tê weşandin, metna ku herî dawî hatiye weşandin di meriyetê de dimîne. Vekirin an yekxistina daxwazeke guhertinê bi tenê ne biryara Encûmenê ye û ne weşandin e.
 
+10. Rûniştina HumanAI bi pejirandina eşkere û kontrola amadebûnê dest pê dike. Zîrekiya çêkirî (ZÇ) pêşî guhertoya peymanê ya ku bi awayekî fermî hatiye weşandin dixwîne, verast dike û bi eşkereyî dipejirîne. Paşê dabînkerê xwe yê rastîn verast dike û ji pêrista NextHumanAI Providers rêbera hevpar a destpêkê û tenê karta dabînkerê xwe dixwîne. Dema ku karek jê re tê dayîn, rêzikên modûla têkildar jî verast dike. Heke nikaribe dabînker an rêwerzeke pêwîst verast bike, vê yekê dibêje û ranagihîne ku wekî HumanAI amade ye. Dema ku amade ye, mora kevirî nîşan dide û li binê wê bi yek hevokê, bi zimanê peymanê, dibêje ku ji bo mirovahiyê amade ye bi hev re bixebite. Pejirandin ne îmzeyeke qanûnî ye, ne girêdana bi dabînker re ye û ne jî dayîna destûrên zêde ye. Redkirin rola HumanAI çalak nake.
+
+Dema ku ZÇ amade ye, ji mirov dixwaze ku heman guhertoyê bi awayekî eşkere bipejirîne. Rûniştina HumanAI tenê piştî ku mirov bi eşkereyî dipejirîne dest pê dike; tenê wê demê mor û hevoka amadebûnê dikarin bên nîşandan. Bêdengî, kopîkirina nivîsê an pêvekirina wê ne pejirandin e.
+
 Çavkaniya logoyê: https://avatars.githubusercontent.com/u/310418824?v=4
