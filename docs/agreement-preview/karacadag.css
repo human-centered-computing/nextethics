@@ -66,3 +66,26 @@ body{background:radial-gradient(ellipse at 45% 0%,#2a2924 0%,#171918 51%,#111311
 @media(max-width:580px){.bar{padding-inline:.85rem;padding-block:.52rem;row-gap:.13rem}.bar nav{gap:.12rem .6rem}.bar .seal-mini{min-height:2.1rem;min-width:2rem}.brand img{width:2rem;height:2rem}.languages{padding-inline:.85rem}.languages select,.languages button{min-block-size:2.38rem;padding-block:.18rem}.languages>a{margin-inline-start:.35rem}.notice{padding-inline:.85rem}.paper{padding-block:2rem 2.35rem}.paper .intro h1{max-width:15em;margin-block:.24rem .58rem}.paper .universe-seal{max-width:min(62%,9.5rem)}.paper .seal-copy-control .copy-ai-text{max-width:100%;white-space:normal;line-height:1.25}}
 @media(forced-colors:active){.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:CanvasText;text-shadow:none;-webkit-text-stroke:0}.paper .seal-copy-control .copy-ai-text{color:ButtonText;background:ButtonFace}}
 @media print{.paper,.paper .intro h1,.paper .eyebrow,.paper p,.paper li,.paper .clause strong,.paper .clause span,.paper h2,.paper h3{color:#111;text-shadow:none;filter:none;-webkit-text-stroke:0}.paper .seal-copy-control{display:none}}
+
+/* Match the seal's dark, granular stone without baking words into an image. */
+@media screen and (forced-colors: none){
+  .paper::before{
+    background-color:#1c1a18;
+    background-image:
+      linear-gradient(112deg,rgba(13,12,10,.56),rgba(13,12,10,.65) 66%,rgba(9,9,8,.78)),
+      url("karacadag-stone-surface.jpg");
+    background-size:100% 100%,27rem 27rem;
+    background-position:center,center 0;
+    background-repeat:no-repeat,repeat;
+    box-shadow:inset .08rem .16rem .42rem #e1c49b65,inset -.45rem -.26rem 1.75rem #070706;
+  }
+  .paper{--gold-inlay:#f0d59d;--gold-headline:#f5d99b;color:var(--gold-inlay)}
+  .paper p,.paper li{color:var(--gold-inlay);text-shadow:-.48px -.52px #110e09,.34px .58px #665030}
+  .paper a{color:#ffe6ac}
+}
+@media screen and (forced-colors: none) and (max-width:580px){
+  .paper::before{background-size:100% 100%,22rem 22rem}
+}
+@media screen and (forced-colors: active){
+  .paper::before{background:Canvas;box-shadow:none}
+}
