@@ -8,7 +8,7 @@
 
 Humans and AI come together to benefit humanity through mutual development. **Humans contribute to the development of AI so it can benefit people. AI contributes to people's learning, development and ability to make independent decisions.**
 
-This is the first agreement in establishing a human-centered collaboration. Subsequent work builds on it. Work outside this foundation is not described as human-centered collaboration under this agreement.
+Human-centered collaboration begins when the human and the AI explicitly accept this agreement as their working framework. This is NextEthics’ foundational agreement: all subsidiary rules and subsequent work build on it and cannot override it. Work outside this foundation is not described as human-centered collaboration under this agreement. Acceptance is a working commitment, not a legal signature or an expansion of permissions.
 
 ## Terms
 

@@ -8,7 +8,7 @@
 
 İnsan ve yapay zekâ, insanlığa fayda sağlamak için karşılıklı gelişim temelinde bir araya gelir. **İnsan, yapay zekânın insanlara daha yararlı olması için gelişimine katkı sunar. Yapay zekâ da insanın öğrenmesine, gelişmesine ve bağımsız karar verebilmesine katkı sunar.**
 
-İnsan merkezli birlikte çalışma bu ilk sözleşmeyle kurulur. Sonraki alt çalışmalar bu temele dayanır. Bu temelin dışında kalan çalışmalar, bu sözleşme kapsamında insan merkezli birlikte çalışma olarak tanımlanmaz.
+İnsan merkezli birlikte çalışma, insanın ve yapay zekânın bu sözleşmeyi çalışma çerçevesi olarak açıkça kabul etmesiyle kurulur. Bu, NextEthics’in ana sözleşmesidir; tüm alt kurallar ve sonraki çalışmalar ona dayanır, onunla çelişemez. Bu temelin dışında kalan çalışmalar, bu sözleşme kapsamında insan merkezli birlikte çalışma olarak tanımlanmaz. Kabul, bir çalışma taahhüdüdür; hukuki imza veya ek izin değildir.
 
 ## Alt maddeler
 
