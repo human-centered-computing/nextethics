@@ -1,0 +1,12 @@
+.paper{color:#f4ead8}
+.paper::before{background:linear-gradient(105deg,#16181946 0%,#302e2639 50%,#17171382 100%),url("basalt-texture.svg") repeat,#41423e;box-shadow:inset 0 0 1.75rem #100e0ba8,inset 0 .26rem .24rem #a49a8070}
+.paper::after{border-color:#92846a91;box-shadow:inset 1px 1px #b0a18742}
+.intro{border-color:#bca884}.intro:before{display:none}
+h1,.clause span{text-shadow:0 2px #171619bb}
+.clause span{color:#e1c294}
+.sub{border-color:#b5a07f}
+.universe-seal{margin:0 auto 1.4rem;display:block;max-width:min(64%,16rem);line-height:0}
+.universe-seal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 45%;clip-path:circle(44% at 50% 48%);border-radius:50%;filter:drop-shadow(0 .35rem .6rem #151412a1)}
+.brand img{border-radius:.32rem;object-fit:cover}
+.material-credit{font-size:.93em}
+@media print{.paper{color:#111}.paper h1,.paper .clause span{text-shadow:none}.paper .clause span{color:#28190f}}
