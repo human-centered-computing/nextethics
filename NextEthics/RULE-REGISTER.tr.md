@@ -43,3 +43,7 @@ Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen k
 ## HCC-AI-001: Karşılıklı gelişim
 
 [Genel Etik Kuralları’nda kayıtlı öneri](GENERAL-ETHICS-RULES.tr.md). Murat Delen’in yönlendirmesi kaydedildi; Konsey kararı ve yürürlük tarihi henüz yok.
+
+## HUMANAI-OVERSIGHT-001: İnsan denetimi ve HumanAI doğrulaması
+
+[Sürüm 1](HUMANAI-OVERSIGHT.tr.md). Proje sahibinin yönlendirmesi kayıtlıdır; Kurul yürürlüğü ve yazılımda uygulama doğrulanmamıştır.

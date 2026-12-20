@@ -58,3 +58,7 @@ These states are mutually exclusive for an exact revision at a given time. A cha
 ## HCC-AI-001: Mutual development
 
 [Proposal in the General Ethics Rules](GENERAL-ETHICS-RULES.md). Murat Delen’s direction is recorded; no Council adoption or effective date is recorded.
+
+## HUMANAI-OVERSIGHT-001: Human oversight and HumanAI review
+
+[Revision 1](HUMANAI-OVERSIGHT.md). Project-owner direction recorded; Council enactment and enforcement not verified.

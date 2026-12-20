@@ -44,6 +44,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [General ethics rules](NextEthics/GENERAL-ETHICS-RULES.md)
 - [Human-Centered Computing principles](NextEthics/HUMAN-CENTERED-PRINCIPLES.md)
 - [AI assistance](NextEthics/AI-ASSISTANCE.md)
+- [Human oversight and HumanAI review (HUMANAI-OVERSIGHT-001)](NextEthics/HUMANAI-OVERSIGHT.md)
 - [Language standard and rule register (HCC-LANG-001, HCC-GOV-001)](NextEthics/RULE-REGISTER.md)
 - [HumanAI: Open PR preflight (HUMANAI-PR-001)](NextEthics/HUMANAI-PR-PREFLIGHT.md)
 - [HumanAI → NextDeveloper / Development](NextEthics/HumanAI/NextDeveloper/README.md)
