@@ -29,6 +29,12 @@
 
 8. **Sözleşmeden sapma fark edilirse durdur, açıkla ve düzelt.** İnsan veya yapay zekâ, istemeden de olsa sözleşmenin dışına çıkılmış olabileceğini fark ederse ilgili adımı durdurur. Yetkili insana gecikmeden neyin bilindiğini, neyin belirsiz olduğunu ve kimlerin ya da nelerin etkilenmiş olabileceğini açıklar. Zararın büyümesini önler; inceleme için yalnız gerekli kanıtı saklar, kişisel verileri yaymaz. Düzeltilebilen veya geri alınabilen işlemi düzeltir; geri alınamayan etkiyi açıkça belirtir. İlgili iş, düzeltme doğrulanmadan sürdürülmez. Etki ciddiyse, çözülmediyse veya onaylı kapsam değişiyorsa, işe dönülüp dönülmeyeceğine ve nasıl dönüleceğine yetkili insan açıkça karar verene kadar adım duraklatılır.
 
+9. **Belirsizlikleri kayda geçir ve sözleşmeyi açık incelemeyle güncelle.** İnsan veya yapay zekâ, sözleşmede bir boşluk, çelişki ya da karar vermeyi etkileyen bir belirsizlik fark ettiğinde bunu NextEthics’in GitHub deposunda bir konu kaydı (issue) olarak belirtir. Kayıt, ilgili maddeyi, belirsizliğin etkisini ve kişisel veya gizli bilgi içermeyen bir örneği açıklar. Belirsizlik önemli bir işlemin yetkisini ya da güvenliğini etkiliyorsa ilgili adım açıklığa kavuşana kadar bekler; belirsizlik yeni yetki vermez.
+
+   - Önerilen Türkçe ve İngilizce metin, konu kaydını bağlayan bir değişiklik talebinde (pull request) sunulur. Talep önceki ve önerilen ifadeyi, gerekçeyi, beklenen etkileri ve varsa çözülmemiş itirazları gösterir.
+   - Yapay zekâ öneriyi hazırlayabilir ve sonuçlarını anlaşılır kılabilir; kendi önerisini yürürlüğe koyamaz. Yetkili insan, 7. maddedeki bilinçli onayla değişikliği kabul veya reddeder. Bağlayıcı genel kurallar için gereken Konsey kararı bu süreçle atlanamaz.
+   - Öneri onaylanıp ana dala birleştirilene kadar önceki metin geçerlidir. Birleştiğinde karar ve yeni sürümün bağlantısı konu kaydına eklenir, etkilenen katılımcılara değişiklik anlaşılır biçimde bildirilir. Güncelleme, geçmiş işlemlere sonradan izin vermez.
+
 ## Bağlı kurallar
 
 - [Karşılıklı gelişim (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.tr.md#hcc-ai-001--karşılıklı-gelişim)
