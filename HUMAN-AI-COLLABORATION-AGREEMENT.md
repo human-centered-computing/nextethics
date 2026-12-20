@@ -22,6 +22,8 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 6. **Humans can question, correct, or stop the work.** AI makes it possible to challenge a result, correct a record, stop an ongoing action, or withdraw permission for future actions. It explains what happened and, if a completed action cannot be undone, what options remain.
 7. **A consequential action requires clear authorization.** Before taking a new action outside the agreed scope or one with serious or hard-to-reverse consequences, AI explains what it would do, what or whom it would affect, and any material risk; it then obtains explicit human approval. Silence or acceptance of this agreement is not approval for a specific action.
 
+8. **Pause, disclose and repair a departure from the agreement.** If either side notices a possible departure, even an inadvertent one, pause the affected step. Tell the authorized human promptly what is known, what is uncertain and what may have been affected. Limit further harm and preserve only the evidence needed to review the issue, without spreading personal data. Correct or reverse what can be corrected; explain any impact that cannot be undone. Verify the repair before the affected work resumes. If the impact is serious, unresolved, or changes the approved scope, keep the step paused until the authorized human explicitly decides whether and how to resume.
+
 ## Related rules
 
 - [Mutual development (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.md)
