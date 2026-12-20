@@ -36,3 +36,10 @@ Development evidence: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 [Read the single source of localhost developer rules](localhost/README.md).
 
 [AI commands](ai-commands/README.md)
+
+## Define and verify standards while developing
+
+1. **Check the current standard before implementation.** Follow [NextDesign](../NextDesign/README.md) and [NextTeach](../NextTeach/README.md) for module, menu, route, support and training changes.
+2. **Make uncertainty visible.** For a new or nonconforming case, distinguish a product deviation from a gap in the standard. Fix the product if the rule covers the case; otherwise propose a rule or revision with an example and evidence. Do not silently treat a one-off solution as the standard.
+3. **Verify the complete user journey.** Follow the user's entry point through to the working feature. For example, seeing a lesson heading does not prove that its exercise works.
+4. **Share the verified standard.** Document agreed rules in NextEthics with examples, acceptance criteria and migration guidance where needed. Update shared components and tests in affected modules. This is how open possibilities become verified common practice.

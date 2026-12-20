@@ -36,3 +36,10 @@ Geliştirme kanıtı: [ETH-E002 · NextEvidence / NextDeveloper / Human AI](http
 [Yerel çalışma kurallarının tek kaynağı](localhost/README.tr.md).
 
 [Yapay zekâ komutları](ai-commands/README.tr.md)
+
+## Kod geliştirirken standartları belirleme ve doğrulama
+
+1. **Uygulamadan önce mevcut standarda bak.** Modül, menü, adres, destek ve eğitim değişikliklerinde [NextDesign](../NextDesign/README.tr.md) ve [NextTeach](../NextTeach/README.tr.md) kurallarını esas al.
+2. **Belirsizliği açık tut.** Yeni veya standart dışı bir örnekle karşılaşırsan, mevcut kurala uymuyor mu yoksa kural bu örneği kapsamıyor mu ayır. Kural yeterliyse ürünü düzelt; yetersizse örnek ve kanıtla yeni ya da güncellenmiş ortak kuralı öner. Tek seferlik bir çözümü sessizce standart sayma.
+3. **Bağlantıyı uçtan uca doğrula.** Kullanıcının girişinden gerçek hedefe kadar tıkla ve hedef işlevin çalıştığını gör. Örneğin eğitim sayfasının başlığının açılması, içindeki alıştırmanın çalıştığını kanıtlamaz.
+4. **Doğrulanan standardı ortaklaştır.** Karara bağlanan kuralı NextEthics'te yaz; örnek, kabul ölçütü ve gerekiyorsa geçiş kuralını ekle. Etkilenen modüllerde ortak bileşenleri ve testleri güncelle. Bu, açık olasılıklardan doğrulanmış ortak uygulamaya geçiştir.

@@ -28,3 +28,9 @@ If an AI notices a possible knowledge gap that matters to the person’s current
 This is a working principle for supporting the learner, not a Council decision or permission for mandatory assessment.
 
 For examples and lesson preparation, see [NextTeach learning methods](https://github.com/human-centered-computing/nextteach/blob/main/docs/LEARNING-METHODS.md).
+
+## Module lessons and access standard
+
+- The NextTeach overview is at `/nextteach`, and a module's lesson is at `/nextteach/<module-id>`. For example: `/nextteach/nextlifecoin`. Keep lesson content in NextTeach's lessons area so it opens without a separate local service or port.
+- Each module's **Technical support** link leads to its guide at `/nextsupport/<module-id>`. The guide explains the module's purpose and use. Place the actions at the top in this order: **Ask AI**, **Browse guides**, **Start training**. The third action opens the matching NextTeach page.
+- If a lesson has not been published, say so on its page. Do not call an interactive exercise a video or present demo data, balances or transactions as real.

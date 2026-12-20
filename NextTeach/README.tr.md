@@ -30,3 +30,9 @@ Yapay zekâ, birlikte çalıştığı kişinin işiyle ilgili olası bir bilgi e
 Bu çalışma ilkesi öğrenene destek vermek içindir; bir Kurul kararı veya zorunlu değerlendirme izni değildir.
 
 Uygulama örnekleri ve ders hazırlığı için [NextTeach Öğrenme Metotları](https://github.com/human-centered-computing/nextteach/blob/main/docs/LEARNING-METHODS.tr.md).
+
+## Modül eğitimleri ve erişim standardı
+
+- NextTeach'in **Genel bakış** adresi `/nextteach`, bir modülün eğitim adresi `/nextteach/<modül-kimliği>` olur. Örnek: `/nextteach/nextlifecoin`. Ders içeriği NextTeach'in eğitimler alanında tutulur; ayrı bir yerel servis veya porta bağımlı olmadan açılır.
+- Her modülün **Teknik destek** bağlantısı `/nextsupport/<modül-kimliği>` rehberine gider. Rehber modülün amacını ve kullanımını açıklar. Üstteki düğmelerin sırası **Yapay zekâya sor**, **Kılavuzlara göz at**, **Eğitime başla** şeklindedir. Üçüncü düğme aynı modülün NextTeach sayfasına gider.
+- Eğitim henüz yayımlanmadıysa bunu eğitim sayfasında açıkça belirt. Uygulamalı denemeyi video olarak adlandırma; deneme verisini, bakiyeyi ve işlemi gerçek olanla karıştırma.
