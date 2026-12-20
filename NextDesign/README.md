@@ -9,3 +9,10 @@ Example: “You have three new messages.” **NextMessage** (the module name is 
 Show the example only in the development preview. Do not present the sample counter, message, approval or action as real data on the standard screen. Show realistic states and keep unrelated controls usable. During handoff, state which connection is missing and what a real successful flow would demonstrate.
 
 [NextDeveloper: Implementation and acceptance rule](../NextDeveloper/README.md)
+
+## Shared module navigation standard
+
+- Selecting a module by name opens its overview at `/<module-id>`. Do not require a stop at a components page.
+- Label submenu entries with the component's name. Use `/<module-id>/bilesen` for the list and `/<module-id>/bilesen1`, `bilesen2` and so on for numbered pages, without hyphens. Keep previous shared addresses working where possible.
+- Use sentence case for module header slogans. Preserve proper names and abbreviations.
+- Follow the [NextTeach standard](../NextTeach/README.md#module-lessons-and-access-standard) for the support-to-training path.
