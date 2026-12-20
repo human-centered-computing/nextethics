@@ -1,0 +1,14 @@
+NextEthics 1.1 — Official release / Resmî yayın
+Repository: human-centered-computing/nextethics
+tag_name: v1.1
+published_at: 2026-12-20T14:37:48Z
+draft: false
+prerelease: false
+Release commit: 43c6990989cda3511bd795a6be035c8d664fc461
+Approved source: f93c8083fbb89eed119e20ff0c535e09ed88f4be
+Council decision ID: NEXTETHICS-1.1-2026-12-20
+GitHub release: https://github.com/human-centered-computing/nextethics/releases/tag/v1.1
+English: https://raw.githubusercontent.com/human-centered-computing/nextethics/v1.1/HUMAN-AI-COLLABORATION-AGREEMENT.md
+Türkçe: https://raw.githubusercontent.com/human-centered-computing/nextethics/v1.1/HUMAN-AI-COLLABORATION-AGREEMENT.tr.md
+Decision: https://github.com/human-centered-computing/nextcouncil/blob/7be077bed68a8dfa577fdcef5762f2828c25d154/Decisions/NEXTETHICS-1.1-2026-12-20.md
+Previous release: https://github.com/human-centered-computing/nextethics/releases/tag/v1.0
