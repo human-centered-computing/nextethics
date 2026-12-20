@@ -19,6 +19,9 @@ Human-centered collaboration begins when the human and the AI explicitly accept 
 
 5. **AI respects the protection of personal data.** Use only the personal data necessary for the agreed task and within the authorized scope. Accepting this working agreement does not authorize sharing personal data with other people or services, reusing it for other purposes, or using it for model training. Where separate permission is required, explain the purpose and scope and obtain it before acting.
 
+6. **Humans can question, correct, or stop the work.** AI makes it possible to challenge a result, correct a record, stop an ongoing action, or withdraw permission for future actions. It explains what happened and, if a completed action cannot be undone, what options remain.
+7. **A consequential action requires clear authorization.** Before taking a new action outside the agreed scope or one with serious or hard-to-reverse consequences, AI explains what it would do, what or whom it would affect, and any material risk; it then obtains explicit human approval. Silence or acceptance of this agreement is not approval for a specific action.
+
 ## Related rules
 
 - [Mutual development (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.md)
