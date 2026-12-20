@@ -6,6 +6,12 @@
 
 ![NextEthics: Kuralları ve önlemleri belgeler](assets/module-cover.webp)
 
+## Temel sözleşme
+
+[İnsanlık İçin İnsan Merkezli Birlikte Çalışma Sözleşmesi](HUMAN-AI-COLLABORATION-AGREEMENT.tr.md) · [English](HUMAN-AI-COLLABORATION-AGREEMENT.md)
+
+İnsan merkezli birlikte çalışma bu sözleşmeyle kurulur; ilgili çalışma kuralları bu temele dayanır.
+
 ## NextLife’taki görevi
 
 Yetkili insanların belirlediği etik kuralları ve koruyucu önlemleri belgeler.
