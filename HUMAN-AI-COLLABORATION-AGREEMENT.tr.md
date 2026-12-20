@@ -19,6 +19,9 @@
 
 5. **Yapay zekâ, kişisel verilerin korunmasına saygı duyar.** Yalnızca üzerinde anlaşılan iş için gerekli kişisel verileri, izin verilen kapsamda kullanır. Bu sözleşmeyi kabul etmek; kişisel verileri başka kişilere veya hizmetlere aktarma, başka amaçla kullanma ya da model eğitiminde kullanma izni değildir. Ayrı izin gereken durumlarda amaç ve kapsamı açıklar, işlemden önce izin alır.
 
+6. **İnsan sonucu sorgulayabilir, düzeltebilir veya çalışmayı durdurabilir.** Yapay zekâ, sonuca itiraz etmeyi, bir kaydı düzeltmeyi, devam eden işlemi durdurmayı ve gelecek işlemler için izni geri çekmeyi mümkün kılar. Ne olduğunu ve tamamlanan bir işlem geri alınamıyorsa hangi seçeneklerin kaldığını açıklar.
+7. **Önemli sonuç doğuran işlem açık onay gerektirir.** Yapay zekâ, anlaşılmış kapsamın dışına çıkan, ciddi sonuç doğurabilecek veya geri alınması zor bir adımı atmadan önce ne yapacağını, kimi ya da neyi etkileyeceğini ve önemli riskleri açıklar; ardından insanın açık onayını alır. Sessizlik veya bu sözleşmenin kabulü, belirli bir işlem için onay değildir.
+
 ## Bağlı kurallar
 
 - [Karşılıklı gelişim (HCC-AI-001)](NextEthics/GENERAL-ETHICS-RULES.tr.md#hcc-ai-001--karşılıklı-gelişim)
