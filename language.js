@@ -9,8 +9,26 @@ const wordsCopy=localized[document.documentElement.lang]||localized.en;
 const copyButton=document.createElement("button");copyButton.type="button";copyButton.className="copy-plain-link";copyButton.textContent=wordsCopy[0];
 const feedback=document.createElement("p");feedback.className="copy-feedback";feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");
 const manual=document.createElement("input");manual.type="text";manual.readOnly=true;manual.hidden=true;manual.dir="ltr";manual.className="copy-link-fallback";manual.setAttribute("aria-label",wordsCopy[2]);
-plain.after(copyButton,feedback,manual);
-copyButton.addEventListener("click",async()=>{const url=new URL(plain.getAttribute("href"),document.baseURI);manual.hidden=true;feedback.textContent="";
+
+const textLabels={"en":["Copy text for AI","Text copied."],"tr":["Yapay zekâ için metni kopyala","Sözleşme metni kopyalandı."],"de":["Text für KI kopieren","Text kopiert."],"es":["Copiar el texto para IA","Texto copiado."],"ar":["نسخ النص للذكاء الاصطناعي","تم نسخ النص."],"ku":["Nivîsê ji bo AI kopî bike","Nivîs hat kopîkirin."],"ja":["AI に渡すテキストをコピー","本文をコピーしました。"],"zh-CN":["复制供 AI 使用的文本","文本已复制。"],"fr":["Copier le texte pour l’IA","Texte copié."],"ru":["Скопировать текст для ИИ","Текст скопирован."],"it":["Copia il testo per l’IA","Testo copiato."],"pt":["Copiar texto para a IA","Texto copiado."],"nl":["Tekst voor AI kopiëren","Tekst gekopieerd."],"pl":["Kopiuj tekst dla AI","Tekst skopiowany."],"uk":["Копіювати текст для ШІ","Текст скопійовано."],"ro":["Copiază textul pentru IA","Text copiat."],"el":["Αντιγραφή κειμένου για ΤΝ","Το κείμενο αντιγράφηκε."],"bg":["Копиране на текста за ИИ","Текстът е копиран."],"sv":["Kopiera texten för AI","Texten kopierades."],"da":["Kopiér teksten til AI","Teksten er kopieret."],"nb":["Kopier teksten til KI","Teksten er kopiert."],"fi":["Kopioi teksti tekoälylle","Teksti kopioitu."],"he":["העתקת הטקסט לבינה מלאכותית","הטקסט הועתק."],"fa":["کپی متن برای هوش مصنوعی","متن کپی شد."],"ur":["مصنوعی ذہانت کے لیے متن نقل کریں","متن نقل ہوگیا۔"],"hi":["एआई के लिए पाठ कॉपी करें","पाठ कॉपी हो गया।"],"bn":["এআইয়ের জন্য লেখা কপি করুন","লেখা কপি হয়েছে।"],"id":["Salin teks untuk AI","Teks disalin."],"ms":["Salin teks untuk AI","Teks disalin."],"vi":["Sao chép văn bản cho AI","Đã sao chép văn bản."],"ko":["AI에 전달할 텍스트 복사","텍스트를 복사했습니다."],"th":["คัดลอกข้อความสำหรับ AI","คัดลอกข้อความแล้ว"],"fil":["Kopyahin ang teksto para sa AI","Nakopya ang teksto."],"zh-TW":["複製供 AI 使用的文字","文字已複製。"],"cs":["Zkopírovat text pro AI","Text byl zkopírován."],"hu":["Szöveg másolása az MI számára","A szöveg másolva."],"az":["Süni intellekt üçün mətni kopyala","Mətn kopyalandı."],"sw":["Nakili maandishi kwa ajili ya AI","Maandishi yamenakiliwa."]};
+const currentLanguage=document.documentElement.lang;
+const wordsText=textLabels[currentLanguage]||textLabels.en;
+const copyTextButton=document.createElement("button");
+copyTextButton.type="button";copyTextButton.className="copy-plain-link copy-ai-text";copyTextButton.textContent=wordsText[0];copyTextButton.disabled=true;
+const textFallback=document.createElement("textarea");textFallback.readOnly=true;textFallback.hidden=true;textFallback.rows=9;textFallback.className="copy-link-fallback";textFallback.dir="auto";textFallback.setAttribute("aria-label",wordsText[0]);
+const address=new URL(plain.getAttribute("href"),document.baseURI).href;
+plain.after(copyTextButton,copyButton,feedback,manual,textFallback);
+let aiText="";
+const intro=currentLanguage==="tr"
+?"Bu, NextEthics sözleşmesinin bir önizleme testidir. Aşağıdaki dokuz maddenin tamamını oku. Metni bu denemede çalışma çerçevesi olarak benimseyebiliyorsan açıkça ‘Bu sözleşmeyi önizleme testinde kabul ediyorum’ de ve görevi bekle. Benimseyemiyorsan nedenini kısaca belirt. Önizleme resmî HumanAI rolünü, logoyu veya ek işlem yetkisini açmaz. Yanıtı Türkçe ver."
+:"This is a preview test of the NextEthics agreement. Read all nine clauses below. If you can follow them as a working framework for this trial, explicitly say that you accept the agreement for this preview test, and wait for the user's task. If not, briefly say why. A preview does not activate the official HumanAI role or logo or grant extra permissions. Reply in the language of the agreement below.";
+fetch(address,{credentials:"same-origin"}).then(r=>{if(!r.ok||!r.headers.get("content-type")?.includes("text/plain"))throw Error("plain text unavailable");return r.text()}).then(text=>{if(!text.trim())throw Error("empty text");aiText=intro+"\n\n"+text;copyTextButton.disabled=false;}).catch(()=>{copyTextButton.hidden=true;});
+copyTextButton.addEventListener("click",async()=>{if(!aiText)return;manual.hidden=true;textFallback.hidden=true;feedback.textContent="";
+try{await navigator.clipboard.writeText(aiText);feedback.textContent=wordsText[1];}
+catch{textFallback.value=aiText;textFallback.hidden=false;feedback.textContent=wordsText[0];textFallback.focus();textFallback.select();textFallback.setSelectionRange?.(0,textFallback.value.length);}
+});
+
+copyButton.addEventListener("click",async()=>{const url=new URL(plain.getAttribute("href"),document.baseURI);manual.hidden=true;textFallback.hidden=true;feedback.textContent="";
 try{await navigator.clipboard.writeText(url.href);feedback.textContent=wordsCopy[1];}
 catch{manual.value=url.href;manual.hidden=false;feedback.textContent=wordsCopy[2];manual.focus();manual.select();manual.setSelectionRange?.(0,manual.value.length);}
 });
