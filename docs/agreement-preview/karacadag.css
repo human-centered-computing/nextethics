@@ -89,3 +89,18 @@ body{background:radial-gradient(ellipse at 45% 0%,#2a2924 0%,#171918 51%,#111311
 @media screen and (forced-colors: active){
   .paper::before{background:Canvas;box-shadow:none}
 }
+
+/* Only the engraving is visible on the web tablet; the standalone seal is unchanged. */
+@media screen and (forced-colors:none){
+  .paper .universe-seal{max-width:min(74%,15rem);margin:.15rem auto .2rem}
+  .paper .universe-seal img{
+    border-radius:0;
+    filter:brightness(.79) contrast(1.06);
+    -webkit-mask-image:radial-gradient(ellipse 48% 49% at 50% 46%,#000 0 68%,rgba(0,0,0,.92) 73%,transparent 92%);
+    mask-image:radial-gradient(ellipse 48% 49% at 50% 46%,#000 0 68%,rgba(0,0,0,.92) 73%,transparent 92%);
+  }
+  .paper .universe-seal:focus-visible{outline:2px solid #f5d99b;outline-offset:.2rem}
+}
+@media screen and (forced-colors:none) and (max-width:580px){
+  .paper .universe-seal{max-width:min(67%,11.5rem)}
+}
