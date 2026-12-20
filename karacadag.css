@@ -10,3 +10,5 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 .brand img{border-radius:.32rem;object-fit:cover}
 .material-credit{font-size:.93em}
 @media print{.paper{color:#111}.paper h1,.paper .clause span{text-shadow:none}.paper .clause span{color:#28190f}}
+
+.universe-seal{max-width:min(82%,24rem)} .universe-seal img{clip-path:none;border-radius:.45rem;aspect-ratio:1;object-fit:contain}
