@@ -23,3 +23,13 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 .paper ::selection{background:#ffde92;color:#201b16;text-shadow:none}
 @media print{.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:#111;text-shadow:none;background:none}}
 @media(forced-colors:active){.paper h1,.paper h2,.paper h3,.paper .eyebrow,.paper p,.paper li,.paper strong,.paper .clause span,.paper a,.paper .plain a,.paper .renewal-guide a,.paper .renewal-guide pre{color:CanvasText;text-shadow:none}}
+
+/* Plain-text URL controls are independent of the gold inlay treatment. */
+.paper .copy-plain-link{display:inline-block;margin-inline-start:.55rem;margin-block:.24rem;padding:.35rem .75rem;min-height:2.75rem;background:#2d2b26;color:#ffe3a3;border:1px solid #bca16a;border-radius:.3rem;font:inherit;cursor:pointer}
+.paper .copy-plain-link:hover{background:#443a2b}
+.paper .copy-plain-link:focus-visible,.paper .copy-link-fallback:focus-visible{outline:2px solid #ffe3a3;outline-offset:3px}
+.paper .copy-feedback:empty{display:none}
+.paper .copy-feedback{margin:.45rem 0;font-size:.91rem}
+.paper .copy-link-fallback:not([hidden]){display:block;box-sizing:border-box;width:100%;padding:.42rem .6rem;font:inherit;background:#f5e6c6;color:#211a11;border:1px solid #a28653;border-radius:.25rem}
+@media(max-width:480px){.paper .copy-plain-link{margin-inline-start:0;margin-inline-end:.4rem}}
+@media print{.copy-plain-link,.copy-feedback,.copy-link-fallback{display:none!important}}
