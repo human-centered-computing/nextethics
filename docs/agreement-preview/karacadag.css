@@ -38,3 +38,7 @@ h1,.clause span{text-shadow:0 2px #171619bb}
 .paper .copy-ai-text:hover{background:#624827}
 .paper .copy-plain-link:disabled{opacity:.6;cursor:wait}
 .paper textarea.copy-link-fallback:not([hidden]){min-height:10rem;resize:vertical;line-height:1.5}
+
+.paper .seal-copy-control{margin:-.35rem auto 1.2rem;max-width:38rem;text-align:center}
+.paper .seal-copy-control .copy-plain-link{margin-inline:0}
+.paper .seal-copy-control .copy-link-fallback{margin:.5rem auto;text-align:start}
