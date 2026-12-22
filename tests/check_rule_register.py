@@ -20,7 +20,7 @@ class RuleRegisterTest(unittest.TestCase):
 
     def test_directory_is_complete_and_bilingual(self):
         modules = {"NextEthics", "NextCouncil", "NextContribution", "NextAgora",
-                   "NextArticle", "NextDeveloper", "NextDesign", "NextTeach"}
+                   "NextArticle", "NextDeveloper", "NextDesign", "NextTeach", "NextAPI", "NextShield"}
         expected = set()
         for module in modules:
             for path in (ROOT / module).rglob("*.md"):

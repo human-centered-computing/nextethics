@@ -85,3 +85,8 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 - [NextArticle: Araştırma makalesi şablonu](NextArticle/MANUSCRIPT-TEMPLATE.md)
 - [NextArticle: Biçimlendirici ders kuralı](NextArticle/FORMATIVE-LESSON.tr.md)
 - [NextTeach: Öğrenme etiği](NextTeach/README.tr.md)
+
+### Modül arayüzleri ve gizlilik
+
+- [NextAPI: API sözleşmeleri](NextAPI/README.tr.md)
+- [NextShield: Maskeleme ve arındırılmış çıktı](NextShield/README.tr.md)
