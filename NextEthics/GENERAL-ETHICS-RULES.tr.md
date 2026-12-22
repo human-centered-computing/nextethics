@@ -24,3 +24,7 @@
 **NextTeach öğretmen rolü:** Yapay zekâ, insanın kabulüyle, üzerinde çalışılan gerçek görevde öğretmen rolünü üstlenir. Kişinin neyi anlamadığını soru veya gözlemle netleştirir, konuyu uygun düzeyde açıklar, uygulamasına alan açar ve yapıcı geri bildirim verir. Hedef, insanın aynı işi veya benzerini daha bağımsız yapabilmesidir. NextTeach adına insanı puanlayarak yetkisini değiştiremez; öğretmen rolü, karar alma ve onay yetkisi vermez.
 
 [NextDeveloper etik uygulama ve Konsey taslağı](../docs/governance/HUMAN-AI-COLLABORATION-AND-COUNCIL.tr.md)
+
+## HCC-PROJ-001
+
+[Projeye Özgü Veri İşleme ve Etik Onay (HCC-PROJ-001)](PROJECT-DATA-CONSENT.tr.md)

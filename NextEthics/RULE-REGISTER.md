@@ -9,6 +9,7 @@ This register distinguishes a project instruction confirmed by a human from an e
 | HCC-LANG-001 / 2 | HCC-wide: user interfaces, public documentation and stories | Confirmed as a project standard | No verified Council decision recorded here |
 | HCC-GOV-001 / 1 | Intake and activation of proposed rules | Proposal captured; formal decision not recorded | Pending; not a new effective Council rule |
 | HCC-RES-001 / 1 | SCIE-targeted research, submission, and discussion rounds | Project owner direction recorded | Council enactment not verified |
+| HCC-PROJ-001 / 1 | Project-specific personal data access and processing | Explicit direction from declared sole member recorded | Independent effective decision not verified |
 
 ## HCC-LANG-001: Default and supported languages
 
@@ -62,3 +63,5 @@ These states are mutually exclusive for an exact revision at a given time. A cha
 ## HUMANAI-OVERSIGHT-001: Human oversight and HumanAI review
 
 [Revision 1](HUMANAI-OVERSIGHT.md). Project-owner direction recorded; Council enactment and enforcement not verified.
+
+[Project-specific data processing and ethical consent (HCC-PROJ-001)](PROJECT-DATA-CONSENT.md)
