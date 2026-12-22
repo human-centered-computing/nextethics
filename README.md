@@ -48,6 +48,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 ### Shared principles and AI ethics
 
 - [General ethics rules](NextEthics/GENERAL-ETHICS-RULES.md)
+- [Project-specific data processing and ethical consent (HCC-PROJ-001)](NextEthics/PROJECT-DATA-CONSENT.md)
 - [Human-Centered Computing principles](NextEthics/HUMAN-CENTERED-PRINCIPLES.md)
 - [AI assistance](NextEthics/AI-ASSISTANCE.md)
 - [Human oversight and HumanAI review (HUMANAI-OVERSIGHT-001)](NextEthics/HUMANAI-OVERSIGHT.md)

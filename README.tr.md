@@ -48,6 +48,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 ### Ortak ilkeler ve yapay zekâ etiği
 
 - [Genel etik kuralları](NextEthics/GENERAL-ETHICS-RULES.tr.md)
+- [Projeye Özgü Veri İşleme ve Etik Onay (HCC-PROJ-001)](NextEthics/PROJECT-DATA-CONSENT.tr.md)
 - [İnsan Merkezli Bilişim ilkeleri](NextEthics/HUMAN-CENTERED-PRINCIPLES.tr.md)
 - [Yapay zekâ desteği](NextEthics/AI-ASSISTANCE.tr.md)
 - [İnsan denetimi ve HumanAI doğrulaması (HUMANAI-OVERSIGHT-001)](NextEthics/HUMANAI-OVERSIGHT.tr.md)
