@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "policyId": "HCC-ID-001",
+  "policyVersion": 1,
+  "status": "DRAFT",
+  "enforcementEnabled": false,
+  "scope": {
+    "platform": "NextLife",
+    "coverage": "GLOBAL",
+    "appliesTo": "AUTHENTICATED_MODULES",
+    "allowInstitutionOverrides": false
+  },
+  "titles": {
+    "en": "Personal Data Protection Acceptance",
+    "tr": "Kişisel Verilerin Korunması Metni Kabulü"
+  },
+  "document": {
+    "status": "PENDING_APPROVED_TEXT",
+    "version": null,
+    "translations": {}
+  },
+  "governance": {
+    "sequence": [
+      "HUMAN_REVIEW_AND_REVISION",
+      "LEGAL_COUNCIL_APPROVAL",
+      "EFFECTIVE"
+    ],
+    "humanReview": {
+      "required": true,
+      "status": "PENDING",
+      "reviewRecordRef": null,
+      "reviewedDocumentVersion": null
+    },
+    "councilDecision": {
+      "authority": {
+        "tr": "İnsan Merkezli Hukuk Konseyi",
+        "en": "Human-Centered Legal Council"
+      },
+      "required": true,
+      "decisionTypeRequired": "EXPLICIT_APPROVAL",
+      "status": "PENDING",
+      "decisionRecordRef": null,
+      "approvedPolicyVersion": null,
+      "approvedDocumentVersion": null
+    },
+    "requireApprovalForTextChanges": true,
+    "effectiveAt": null
+  },
+  "onboarding": {
+    "identitySystem": "NextID",
+    "requiresVerifiedSignIn": true,
+    "showSeparateRegistrationForm": false,
+    "createAccountOnFirstVerifiedSignIn": true,
+    "initialAccountState": "PENDING_ACCEPTANCE",
+    "activeAccountState": "ACTIVE",
+    "activateOnlyAfterAcceptance": true,
+    "repeatPromptForAcceptedDocumentVersion": false,
+    "whilePending": {
+      "allowSignInAndAcceptanceFlow": true,
+      "allowAuthenticatedModuleAccess": false
+    }
+  },
+  "acceptanceRecord": {
+    "storage": "NEXTID_PRIVATE",
+    "publishedWithPolicy": false,
+    "fields": [
+      "subjectId",
+      "policyId",
+      "documentVersion",
+      "acceptedAt",
+      "displayLocale"
+    ]
+  },
+  "releaseLabel": "1.0",
+  "revision": 1,
+  "releaseStatus": "CURRENT_DRAFT"
+}

@@ -1,0 +1,12 @@
+:root{color-scheme:light;--ink:#39251a;--wine:#652f2a;--gold:#9a6928;--edge:#785329}
+*{box-sizing:border-box}body{margin:0;background:#241913;color:var(--ink);font:1.09rem/1.72 Georgia,serif}
+a{color:var(--wine);text-underline-offset:.17em}a:focus-visible{outline:3px solid #742a16;outline-offset:4px}
+.bar{max-width:57rem;margin:0 auto;display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap;padding:1.15rem 1rem;color:#f4dfad;font:600 .9rem/1.5 system-ui,sans-serif}.bar a{color:inherit}.bar nav{display:flex;gap:1rem}
+.sheet{position:relative;max-width:55rem;margin:0 auto 2rem;padding:clamp(1.6rem,6vw,4.3rem);background:radial-gradient(ellipse at 54% 27%,#fff4d9 21%,#f5e1b6 79%,#e5c691);border:1px solid #ae8146;box-shadow:0 12px 44px #120a08a0;border-radius:4px}
+.sheet::before{content:"";position:absolute;inset:clamp(.45rem,1.5vw,.95rem);border:4px double #96703c;border-radius:3px;pointer-events:none}
+.mast{text-align:center;margin:0 auto 2rem}.brand,.status{font:700 .8rem/1.6 system-ui,sans-serif;letter-spacing:.065em;text-transform:uppercase}.brand{color:var(--wine);margin:.5rem 0}.crest{color:var(--gold);width:min(16rem,75%);height:2.4rem}.status{display:inline-block;color:var(--wine);border-block:1px solid #a5814b;padding:.35rem .65rem;margin:.85rem 0}.meta{margin:.55rem 0;color:#5e462b;font-size:.95rem}
+h1,h2{font-weight:normal;line-height:1.16;color:#4a2920}h1{font-size:clamp(2.1rem,6.9vw,4rem);max-width:18ch;margin:.32em auto}h2{font-size:clamp(1.35rem,3.6vw,1.85rem);margin:1.45em 0 .42em}
+p{margin:.75em 0}li+li{margin-top:.42em}.lead{font-size:1.13em}.article ul{padding-inline-start:1.4em}
+table{width:100%;border-collapse:collapse;font-size:.94em}th,td{text-align:start;vertical-align:top;padding:.48em .7em;border-bottom:1px solid #bc9d62;overflow-wrap:anywhere}th{background:#6d452218}.actions{border-top:1px solid #a78350;padding-top:1.2rem;margin-top:2rem;display:flex;flex-wrap:wrap;gap:.65rem;font:650 .86rem/1.5 system-ui,sans-serif}.actions a{display:inline-block;padding:.46rem .7rem;border:1px solid #9c7546;border-radius:3px}.actions a:hover{background:#70451e18}
+@media(max-width:600px){.sheet{margin:0 .45rem 1rem}.mast{margin-bottom:1.1rem}}
+@media print{body{background:white;color:#222;font-size:11pt}.bar,.actions{display:none}.sheet{max-width:none;margin:0;background:white;box-shadow:none;border:none;padding:0}.sheet::before{display:none}h2{break-after:avoid}tr{break-inside:avoid}}
