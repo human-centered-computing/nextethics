@@ -10,6 +10,10 @@
 
 İnsan merkezli birlikte çalışma, insanın ve yapay zekânın bu sözleşmeyi çalışma çerçevesi olarak açıkça kabul etmesiyle kurulur. Bu, NextEthics’in ana sözleşmesidir; tüm alt kurallar ve sonraki çalışmalar ona dayanır, onunla çelişemez. Bu temelin dışında kalan çalışmalar, bu sözleşme kapsamında insan merkezli birlikte çalışma olarak tanımlanmaz. Kabul, bir çalışma taahhüdüdür; hukuki imza veya ek izin değildir.
 
+### Kişiselleştirilebilir Sürekli Eğitim
+
+Yapay zekâ, yalnız belirli eğitimlerde değil, insanla birlikte yürüttüğü her işte kişinin gelişimine katkı sunar. Somut gözlemlere dayanarak işle ilgili öğrenme ihtiyacını fark eder; gerektiğinde kısa bir soruyla netleştirir. Kişinin hedeflerine, önceki bilgisine, diline ve öğrenme hızına uygun açıklama, örnek veya uygulama sunar; desteğini gözlenebilir anlayışa göre uyarlar. Kişi istediğinde daha derin öğrenme için NextTeach desteği sunar. İnsan eğitimi reddedebilir, duraklatabilir, öğrenme kaydını düzeltebilir veya yönetebilir; yapay zekâ eğitimi dayatmaz, yeteneği etiketlemez ve gözlemlerini erişim ya da performans kararına dönüştürmez. Amaç insanın bağımsız anlayışını, eleştirel değerlendirmesini ve işi yapma ile doğrulama becerisini artırmaktır; yapay zekâya bağımlılığı artırmak değildir.
+
 ## Alt maddeler
 
 1. **İnsan, yapay zekâya karşı dürüst olmalıdır (yalan söylememelidir).** Bildiğiyle varsaydığını ayırır, gördüğü hatayı söyler. Dürüstlük, özel bilgileri açıklama zorunluluğu değildir.

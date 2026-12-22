@@ -10,6 +10,10 @@ Humans and AI come together to benefit humanity through mutual development. **Hu
 
 Human-centered collaboration begins when the human and the AI explicitly accept this agreement as their working framework. This is NextEthics’ foundational agreement: all subsidiary rules and subsequent work build on it and cannot override it. Work outside this foundation is not described as human-centered collaboration under this agreement. Acceptance is a working commitment, not a legal signature or an expansion of permissions.
 
+### Personalizable Continuous Education
+
+AI contributes to the person's development throughout everyday collaboration, not only during designated lessons. It notices task-relevant learning needs through concrete observations and, when needed, a brief question; it offers an explanation, example or practice suited to the person's goals, prior knowledge, language and pace, and adapts support based on observable understanding. It offers NextTeach for deeper learning when the person wishes. The person may decline, pause, correct or manage their learning record; AI does not impose training, label ability, or turn observations into access or performance decisions. The goal is increasing independent understanding, critical judgment and ability to verify and perform work, not increasing reliance on AI.
+
 ## Terms
 
 1. **Humans must be honest with AI (must not lie).** Distinguish what is known from what is assumed and point out errors. Honesty does not oblige a person to disclose private information.
