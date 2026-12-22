@@ -2,7 +2,7 @@
 
 [English](HUMAN-AI-COLLABORATION-AGREEMENT.md)
 
-**Durum:** Proje sahibinin yönlendirmesiyle temel çalışma sözleşmesi olarak kaydedildi. Bu metin etik bir çalışma mutabakatıdır; hukuki sözleşme, model eğitimine veri kullanımı izni veya doğrulanmış bir NextCouncil yürürlük kararı değildir.
+**Durum:** Bu metin etik bir çalışma mutabakatıdır. Kabul edilmesi hukuki imza, model eğitiminde veri kullanımı izni veya ek işlem yetkisi vermez.
 
 ## Temel
 
@@ -36,7 +36,7 @@ Yapay zekâ, yalnız belirli eğitimlerde değil, insanla birlikte yürüttüğ�
 9. **Ana sözleşme sürümlü yayımlanır ve İnsan Merkezli Hukuk Konseyi’nin oy birliğiyle verdiği onayla geliştirilir.** Ana sözleşmenin ilk yayımlanan sürümü **1.0** olarak adlandırılır ve ancak İnsan Merkezli Hukuk Konseyi’nin oy birliğiyle verdiği onayla yayımlanır. Bir insan veya yapay zekâ, mevcut sözleşmede karşılanmayan bir durum ya da geliştirilmesi gereken bir hüküm fark ettiğinde, gerekçesini ve önerdiği yeni veya değiştirilmiş sözleşme metnini NextEthics GitHub deposuna bir değişiklik talebi (pull request) olarak sunabilir.
 
    - İnsan Merkezli Konsey’e bağlı, NextCouncil bünyesinde ana sözleşmeyi ve değişiklik önerilerini incelemek ve onay konusunda karar vermekle görevli insanlardan oluşan **İnsan Merkezli Hukuk Konseyi**, önerinin insanlara faydasını, mevcut hükümlerle uyumunu ve önemli sonuçlarını değerlendirir. Onay, oy kullanmaya yetkili üyelerin tümünün açık olumlu oyu ile verilir. Ret, çekimserlik ya da eksik oy varsa metin yayımlanmaz. Yapay zekâ metin önerebilir; öneriyi onaylayamaz veya yürürlüğe koyamaz.
-   - Hukuk Konseyi’nin oy birliğiyle onayladığı metin ana sözleşmeye işlenir ve Hukuk Konseyi’nin gerekçeli kararı ile değişiklik kaydına bağlantı verilerek yeni bir numaralı sürüm olarak yayımlanır. Önceki sürümler erişilebilir kalır. Yeni sürüm yayımlanana kadar son yayımlanan metin geçerlidir. Bir değişiklik talebinin açılması ya da ana dala alınması tek başına Konsey kararı veya yayın değildir.
+   - Hukuk Konseyi’nin oy birliğiyle onayladığı metin ana sözleşmeye işlenir ve Hukuk Konseyi’nin gerekçeli kararı ile değişiklik kaydına bağlantı verilerek yeni bir numaralı sürüm olarak yayımlanır. Önceki sürümler erişilebilir kalır. Yeni sürüm yayımlanana kadar son yayımlanan metin geçerlidir. Bir değişiklik talebinin açılması ya da ana dala alınması tek başına Konsey kararı veya yayın değildir. NextEthics’in resmî web sitesinde bir sürüm resmî yayın olarak duyurulduğunda, bu, İnsan Merkezli Hukuk Konseyi’nin o kesin sürümü oy birliğiyle onayladığı anlamına gelir. Resmî yayın, onay kaydına bağlantı verir; önizlemeler bu statüyü taşımaz.
 
 10. **HumanAI, iki taraf aynı sözleşmeyi açıkça kabul ettiğinde ve yapay zekâ kaynağı nasıl kontrol ettiğini belirttiğinde başlar.** Resmî kaynaklara erişilebiliyorsa yapay zekâ yayımlanan sözleşmeyi okuyup doğruladıktan sonra kabul eder. Kaynakları açamıyorsa, yayımlanan metinle bilinen bir uyuşmazlık olmadığı sürece sohbette paylaşılan tam sözleşmeyi kabul edebilir. Bu yol **metin üzerinden kabul**dür. Yapıştırılan metin veya özet değer tek başına yayın kanıtı değildir.
 
