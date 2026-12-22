@@ -10,6 +10,7 @@ Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kara
 | HCC-GOV-001 / 1 | Kural önerilerini kaydetme ve yürürlüğe alma | Öneri kaydedildi; resmî karar kaydedilmedi | Beklemede; yeni bir yürürlükteki Kurul kuralı değil |
 | HCC-RES-001 / 1 | SCIE hedefli araştırma, gönderim ve tartışma turu sınırı | Proje sahibi yönlendirmesi kaydedildi | Kurul yürürlüğü doğrulanmadı |
 | HCC-PROJ-001 / 1 | Projeye özgü kişisel veri erişimi ve işleme | Mevcut tek üyenin açık talimatı kaydedildi | Bağımsız yürürlük kaydı doğrulanmadı |
+| NCT-LOCAL-001 / 1 | Kurum içi emek kanıtı; puan ve coin yok | Proje sahibi yönlendirmesi kaydedildi | Kurul yürürlüğü doğrulanmadı |
 
 ## HCC-LANG-001: Varsayılan dil ve desteklenen diller
 
@@ -58,3 +59,7 @@ Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen k
 ## NextAPI: Her modülün API sözleşmesi
 
 [NextAPI kuralı](../NextAPI/README.tr.md): Tüm modüller NextAPI’de görünür. Sözleşme, yetki, sürüm, sentetik örnek ve doğrulama durumu belgelenir; eksik veya iç hizmet canlı, herkese açık bir deneme olarak gösterilmez.
+
+## NCT-LOCAL-001: Kurum içi emek kanıtı
+
+[Kurum içi emek kanıtı](../NextContribution/LOCAL-EFFORT-EVIDENCE.tr.md)

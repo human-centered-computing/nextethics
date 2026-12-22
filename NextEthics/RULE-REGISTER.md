@@ -10,6 +10,7 @@ This register distinguishes a project instruction confirmed by a human from an e
 | HCC-GOV-001 / 1 | Intake and activation of proposed rules | Proposal captured; formal decision not recorded | Pending; not a new effective Council rule |
 | HCC-RES-001 / 1 | SCIE-targeted research, submission, and discussion rounds | Project owner direction recorded | Council enactment not verified |
 | HCC-PROJ-001 / 1 | Project-specific personal data access and processing | Explicit direction from declared sole member recorded | Independent effective decision not verified |
+| NCT-LOCAL-001 / 1 | Institution-local effort evidence; no points or coin | Project-owner direction recorded | Council enactment not verified |
 
 ## HCC-LANG-001: Default and supported languages
 
@@ -73,3 +74,7 @@ These states are mutually exclusive for an exact revision at a given time. A cha
 ## NextAPI: API contracts for every module
 
 [NextAPI rule](../NextAPI/README.md): Every module is represented. Document contracts, authorization, releases, synthetic examples and verification; never present missing or private APIs as public live tests.
+
+## NCT-LOCAL-001: Institution-local evidence of effort
+
+[Institution-local evidence of effort](../NextContribution/LOCAL-EFFORT-EVIDENCE.md)

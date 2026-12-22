@@ -76,6 +76,7 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 
 - [NextContribution: Katkı, emek ve paylaşım izni](NextContribution/CONTRIBUTION-ETHICS.md#tr)
 - [NextContribution: Ana dala birleşen PR’ın emek puanı (NCT-EFFORT-001)](NextContribution/MAIN-PR-EFFORT-RULE.md#tr)
+- [NextContribution: Kurum içi emek kanıtı (NCT-LOCAL-001)](NextContribution/LOCAL-EFFORT-EVIDENCE.tr.md)
 - [NextAgora: Tartışma akışı, diller, kanıt ve makale](NextAgora/README.tr.md)
 - [NextAgora: Dosya standardı](NextAgora/FILE-STANDARD.md)
 - [NextArticle: Yayın etiği](NextArticle/README.tr.md)

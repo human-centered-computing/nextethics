@@ -76,6 +76,7 @@ The full text lives in the owning module’s folder; this page is an index only.
 
 - [NextContribution: Contribution, effort and consent](NextContribution/CONTRIBUTION-ETHICS.md#en)
 - [NextContribution: Main-branch PR effort scoring (NCT-EFFORT-001)](NextContribution/MAIN-PR-EFFORT-RULE.md)
+- [NextContribution: Institution-local evidence of effort (NCT-LOCAL-001)](NextContribution/LOCAL-EFFORT-EVIDENCE.md)
 - [NextAgora: Discussion lifecycle, languages, evidence and manuscript](NextAgora/README.md)
 - [NextAgora: File standard](NextAgora/FILE-STANDARD.md)
 - [NextArticle: Publication ethics](NextArticle/README.md)
