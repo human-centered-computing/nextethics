@@ -65,3 +65,11 @@ These states are mutually exclusive for an exact revision at a given time. A cha
 [Revision 1](HUMANAI-OVERSIGHT.md). Project-owner direction recorded; Council enactment and enforcement not verified.
 
 [Project-specific data processing and ethical consent (HCC-PROJ-001)](PROJECT-DATA-CONSENT.md)
+
+## NextShield: Masking and sanitized output
+
+[NextShield rule](../NextShield/README.md): The module selects a treatment appropriate for the purpose and uses only the validated sanitized response. Failure never permits raw data to enter logging or sharing.
+
+## NextAPI: API contracts for every module
+
+[NextAPI rule](../NextAPI/README.md): Every module is represented. Document contracts, authorization, releases, synthetic examples and verification; never present missing or private APIs as public live tests.

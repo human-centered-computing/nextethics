@@ -50,3 +50,11 @@ Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen k
 [Sürüm 1](HUMANAI-OVERSIGHT.tr.md). Proje sahibinin yönlendirmesi kayıtlıdır; Kurul yürürlüğü ve yazılımda uygulama doğrulanmamıştır.
 
 [Projeye Özgü Veri İşleme ve Etik Onay (HCC-PROJ-001)](PROJECT-DATA-CONSENT.tr.md)
+
+## NextShield: Veri maskeleme ve temiz çıktı
+
+[NextShield kuralı](../NextShield/README.tr.md): Modül amaca uygun işlemi seçer; yalnız NextShield’ın doğrulanmış temiz yanıtı kullanılır. İşlem başarısızsa ham veri kayıt veya paylaşım yoluna dönmez.
+
+## NextAPI: Her modülün API sözleşmesi
+
+[NextAPI kuralı](../NextAPI/README.tr.md): Tüm modüller NextAPI’de görünür. Sözleşme, yetki, sürüm, sentetik örnek ve doğrulama durumu belgelenir; eksik veya iç hizmet canlı, herkese açık bir deneme olarak gösterilmez.

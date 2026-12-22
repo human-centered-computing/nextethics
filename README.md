@@ -86,3 +86,8 @@ The full text lives in the owning module’s folder; this page is an index only.
 - [NextArticle: Research manuscript template](NextArticle/MANUSCRIPT-TEMPLATE.md)
 - [NextArticle: Formative lesson rules](NextArticle/FORMATIVE-LESSON.md)
 - [NextTeach: Learning ethics](NextTeach/README.md)
+
+### Module interfaces and privacy
+
+- [NextAPI: API contracts](NextAPI/README.md)
+- [NextShield: Masking and sanitized output](NextShield/README.md)
