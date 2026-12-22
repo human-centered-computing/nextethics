@@ -9,6 +9,7 @@ Bu kayıt insanın teyit ettiği proje standardını, yürürlükteki Kurul kara
 | HCC-LANG-001 / 2 | İnsan Merkezli Bilişim genelinde: arayüzler, kamuya açık belgeler ve hikâyeler | Proje standardı olarak teyit edildi | Doğrulanmış Kurul kararı bu kayıtta yok |
 | HCC-GOV-001 / 1 | Kural önerilerini kaydetme ve yürürlüğe alma | Öneri kaydedildi; resmî karar kaydedilmedi | Beklemede; yeni bir yürürlükteki Kurul kuralı değil |
 | HCC-RES-001 / 1 | SCIE hedefli araştırma, gönderim ve tartışma turu sınırı | Proje sahibi yönlendirmesi kaydedildi | Kurul yürürlüğü doğrulanmadı |
+| HCC-PROJ-001 / 1 | Projeye özgü kişisel veri erişimi ve işleme | Mevcut tek üyenin açık talimatı kaydedildi | Bağımsız yürürlük kaydı doğrulanmadı |
 
 ## HCC-LANG-001: Varsayılan dil ve desteklenen diller
 
@@ -47,3 +48,5 @@ Bu durumlar belirli bir anda aynı sürüm için birbirini dışlar. Değişen k
 ## HUMANAI-OVERSIGHT-001: İnsan denetimi ve HumanAI doğrulaması
 
 [Sürüm 1](HUMANAI-OVERSIGHT.tr.md). Proje sahibinin yönlendirmesi kayıtlıdır; Kurul yürürlüğü ve yazılımda uygulama doğrulanmamıştır.
+
+[Projeye Özgü Veri İşleme ve Etik Onay (HCC-PROJ-001)](PROJECT-DATA-CONSENT.tr.md)

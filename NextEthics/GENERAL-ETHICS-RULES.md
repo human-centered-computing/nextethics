@@ -24,3 +24,7 @@ People can propose rules from personal and institutional experience. AI may help
 **NextTeach teaching role:** With the person’s agreement, AI takes the teacher role in the work at hand. It clarifies what the person does not yet understand through questions or observation, explains at an appropriate level, lets the person practice, and offers constructive feedback. The aim is to help the person perform the same or a similar task with greater independence. NextTeach cannot use a learning score to change a person’s permissions, and the teaching role confers no decision or approval authority.
 
 [NextDeveloper ethics and Council draft (Türkçe)](../docs/governance/HUMAN-AI-COLLABORATION-AND-COUNCIL.tr.md)
+
+## HCC-PROJ-001
+
+[Project-specific data processing and ethical consent (HCC-PROJ-001)](PROJECT-DATA-CONSENT.md)
