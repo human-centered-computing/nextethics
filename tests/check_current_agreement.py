@@ -28,7 +28,13 @@ for lang in HASHES:
  assert re.findall(r'<span aria-hidden="true">(\d\d)</span>',text)==[f'{n:02}' for n in range(1,11)]
  assert 'HumanAI 1.0' in text and PIN in text and HASHES[lang] in text
  assert 'Kişiselleştirilebilir Sürekli Eğitim' in text if lang=='tr' else 'Personalizable Continuous Education' in text
- assert 'bağımsız doğrulanmadı' in text if lang=='tr' else 'not independently verified' in text
+ assert 'bağımsız denetlenmedi' in text if lang=='tr' else 'not independently audited' in text
+ assert f'decisions/NEXTETHICS-1.0-2026-12-23.{lang}.html' in p.links
+ decision=(ROOT/f'decisions/NEXTETHICS-1.0-2026-12-23.{lang}.html').read_text()
+ assert PIN in decision and all(h in decision for h in HASHES.values())
+ assert '1/1' in decision and '13:10:38 UTC' in decision
+ assert 'Onaylıyorum. İnsan merkezli hukuk konseyi olarak 1.0 onaylıyorum' in decision
+ assert 'bağımsız olarak denetlenmedi' in decision if lang=='tr' else 'not independently audited' in decision
  assert 'language-current.js' in p.links and f'text/agreement.{lang}.txt' in p.links
  assert not any('1.1' in l for l in p.links),lang
  assert len(p.options)==38
@@ -48,8 +54,10 @@ js=(ROOT/'language-current.js').read_text()
 assert '1.1' not in js and 'canonicalLang=currentLanguage==="tr"?"tr":"en"' in js
 assert 'text/agreement.en.txt' in js and PIN in js
 assert 'requestedTarget' in js and 'text-based acceptance' in js
+assert 'NEXTETHICS-1.0-2026-12-23.tr.html' in js and 'NEXTETHICS-1.0-2026-12-23.en.html' in js
+assert '1/1' in js and 'not independently audited' in js
 s,p=load('translate.html')
-assert 'language-current.js' in p.links and 'translation drafts, not verified versions' in s
+assert 'language-current.js' in p.links and 'translation drafts, not verified or Council-approved translations' in s
 for p in (ROOT/'text').glob('agreement.*.txt'):
  if p.name not in {'agreement.en.txt','agreement.tr.txt'}:
   assert 'Git history' in p.read_text() or 'Git geçmişinde' in p.read_text()
