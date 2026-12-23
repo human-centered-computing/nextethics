@@ -64,6 +64,8 @@ Tam metin sorumlu modülün klasöründe bulunur; bu sayfa yalnızca dizindir. K
 
 - [NextDeveloper: Kullanımdan kalkmış bileşenleri etkin sistemlerden çıkar](NextDeveloper/RETIRE-OBSOLETE-COMPONENTS.tr.md)
 - [NextDeveloper: Geliştirme ve test](NextDeveloper/README.tr.md)
+- [NextDeveloper: Localhost modül kaynak sahipliği](NextDeveloper/localhost/MODULE-SOURCE-OWNERSHIP.md)
+- [NextDeveloper: Modül entegrasyonu kabul standardı](NextDeveloper/MODULE-INTEGRATION-ACCEPTANCE.md)
 - [NextDeveloper: Localhost çalışma kuralları](NextDeveloper/localhost/README.tr.md)
 - [NextDeveloper: PR inceleme ve ana dal korumaları](NextDeveloper/github/pull-requests.tr.md)
 - [NextDesign: Önizlemede bağlantı eksiğini işaretleme](NextDesign/README.tr.md)
