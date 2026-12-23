@@ -33,8 +33,8 @@ Türkçe özet: Tartışma künyesi kökteki `discussion.json` dosyasıdır. Ayn
 
 Türkçe: Her dilde aynı konu ve tur kimliği korunur. Seçilen dildeki karşılık önceliklidir; yoksa İngilizce kaynak olduğu açıkça belirtilir. Seçilen dildeki tur içeriği İngilizce README’den önce açılır; belge etiketleri yerelleştirilir. Tam kaynak yolları ve isteğe bağlı GitHub referansları Ayrıntılı görünümde kalır; okuma, inceleme ve katılım NextAgora içinde yürütülür. Tekrarlanabilir hatalarda kök neden kaydedilir; modülün kendi dil standardı ve uygulaması düzeltilir, gerçek katalog verisiyle tekrarını engelleyen kabul testi eklenir. NextEthics ve modül standardı tutarlı tutulur.
 
-## Continuous topics and round closure / Sürekli konu ve tur kapatma
+## Continuous topics and next-round requests / Sürekli konu ve Yeni Tur Açma Talebi
 
-A topic remains available for discussion indefinitely. A participant may submit a reasoned request to close a specific round; a request is not itself a decision and does not close the topic. Preserve the prior round and the request/decision history; where appropriate open a subsequent round. Display ongoing topics and other recorded topics without implying permanent closure.
+A topic remains open indefinitely. A participant may submit a reasoned request to open the next round, bound to the topic identity, most recent round and reviewed source revision. The request is neither approval nor automatic closure or finalization of the current round. Preserve prior rounds, requests and authorized decisions. Display ongoing topics and other recorded topics without implying permanent closure.
 
-Türkçe: Konu her zaman tartışmaya açık kalır. Katılımcı, belirli turun kapatılmasını gerekçesiyle isteyebilir; istek karar değildir ve konuyu kapatmaz. Önceki tur, gerekçeli istek ve karar geçmişi korunur; gerektiğinde yeni tur açılır. Genel Bakış devam eden konular ile diğer kayıtlı konuları gösterir; kalıcı kapanma durumu oluşturmaz.
+Türkçe: Konu her zaman tartışmaya açık kalır. Katılımcı konu kimliği, son tur ve incelenen kaynak sürümüyle bağlantılı gerekçeli “Yeni Tur Açma Talebi” verebilir. Talep onay veya mevcut turun otomatik sonuçlandırılması değildir. Önceki turlar, talepler ve yetkili karar geçmişi korunur. Genel Bakış devam eden konular ile diğer kayıtlı konuları gösterir; kalıcı kapanma durumu oluşturmaz.
