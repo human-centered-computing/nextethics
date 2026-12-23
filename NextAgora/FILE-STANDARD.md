@@ -24,3 +24,17 @@ NA-00000000001/
 - **Cross-repository navigation:** use the same identifier for the [NextArticle record](../NextArticle/FILE-STANDARD.md) and the authorized public evidence package. Use role and directory rather than a competing prefix.
 
 Türkçe özet: Tartışma künyesi kökteki `discussion.json` dosyasıdır. Aynı 11 haneli `NA-` kimliği makale ve açık kanıt kayıtlarında korunur. İngilizce temel dil, tamamlanan diğer diller ayrı klasörlerdedir. Yeni açılış önceki turları silmez; duraklatılmış tartışma kendi kendine yürütülmez.
+
+
+## Reader-language acceptance / Okuyucu dili kabul standardı
+
+- Maintain one canonical topic and round identity across languages. Select the reader’s locale first; if no equivalent translation exists, explicitly identify the English canonical fallback. Localized round content takes precedence over an English README, and visible document labels are localized. Exact paths and optional GitHub references stay in Detailed view; reading, inspection and participation remain in NextAgora.
+- Keep the rule and module-owned localization standard aligned. On repeatable defects, document the cause, correct the standard and implementation, and add a regression acceptance check with real catalogue data before release.
+
+Türkçe: Her dilde aynı konu ve tur kimliği korunur. Seçilen dildeki karşılık önceliklidir; yoksa İngilizce kaynak olduğu açıkça belirtilir. Seçilen dildeki tur içeriği İngilizce README’den önce açılır; belge etiketleri yerelleştirilir. Tam kaynak yolları ve isteğe bağlı GitHub referansları Ayrıntılı görünümde kalır; okuma, inceleme ve katılım NextAgora içinde yürütülür. Tekrarlanabilir hatalarda kök neden kaydedilir; modülün kendi dil standardı ve uygulaması düzeltilir, gerçek katalog verisiyle tekrarını engelleyen kabul testi eklenir. NextEthics ve modül standardı tutarlı tutulur.
+
+## Continuous topics and round closure / Sürekli konu ve tur kapatma
+
+A topic remains available for discussion indefinitely. A participant may submit a reasoned request to close a specific round; a request is not itself a decision and does not close the topic. Preserve the prior round and the request/decision history; where appropriate open a subsequent round. Display ongoing topics and other recorded topics without implying permanent closure.
+
+Türkçe: Konu her zaman tartışmaya açık kalır. Katılımcı, belirli turun kapatılmasını gerekçesiyle isteyebilir; istek karar değildir ve konuyu kapatmaz. Önceki tur, gerekçeli istek ve karar geçmişi korunur; gerektiğinde yeni tur açılır. Genel Bakış devam eden konular ile diğer kayıtlı konuları gösterir; kalıcı kapanma durumu oluşturmaz.
