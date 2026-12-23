@@ -1,3 +1,7 @@
+HISTORICAL RECORD ONLY / YALNIZCA TARİHSEL KAYIT
+Current HumanAI 1.0 working source / Güncel HumanAI 1.0 çalışma kaynağı: https://human-centered-computing.github.io/nextethics/releases/current-working-1.0.txt
+This historical record is not evidence of formal Council publication of the current working text.
+
 NextEthics 1.0 — Publication record / Yayın kaydı
 
 This public, project-hosted plain-text record reproduces the release metadata checked directly against GitHub's release API. It is not a new release or a separate Council decision. Cross-check the version-pinned canonical text and Council decision below. A copy pasted into a chat is not a direct read of this record.

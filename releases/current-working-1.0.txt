@@ -1,0 +1,12 @@
+HumanAI 1.0 — Current working-text record / Güncel çalışma metni kaydı
+Project owner approval / Proje sahibi onayı: 22 December 2026.
+Official Legal Council publication of this exact revision was not independently verified.
+Bu kesin revizyonun resmî Hukuk Konseyi yayını bağımsız doğrulanmadı.
+Exact source commit: da2a63601d9a0cf65cd3e825e6bbc6b4193ef169
+English: https://github.com/human-centered-computing/nextethics/blob/da2a63601d9a0cf65cd3e825e6bbc6b4193ef169/HUMAN-AI-COLLABORATION-AGREEMENT.md
+SHA-256: 329072402a06bdfcc640a199e5c29b1a8ac024b3d40f582b736f60c86528793d
+Türkçe: https://github.com/human-centered-computing/nextethics/blob/da2a63601d9a0cf65cd3e825e6bbc6b4193ef169/HUMAN-AI-COLLABORATION-AGREEMENT.tr.md
+SHA-256: ceec78da110887ab54747754af8086a179ec1f6b25eefcf3b177a2632251c341
+Human decision record: https://github.com/human-centered-computing/nextethics/blob/da2a63601d9a0cf65cd3e825e6bbc6b4193ef169/docs/governance/AGREEMENT-1.0-CONTINUOUS-LEARNING-DECISION.md
+İnsan karar kaydı: https://github.com/human-centered-computing/nextethics/blob/da2a63601d9a0cf65cd3e825e6bbc6b4193ef169/docs/governance/AGREEMENT-1.0-CONTINUOUS-LEARNING-DECISION.tr.md
+This is not a new release, a separate Council decision, legal signature, or permission for additional actions.
